@@ -1,0 +1,215 @@
+{
+ "name": "1.2.223.tape",
+ "short": "1.2.223",
+ "label": "#1@2.223",
+ "cpu": 223,
+ "id": 1,
+ "processor": "0x6586c806b192b167e3d56ad669ee60fcb16c3082",
+ "container": "0xfdba7feded2a665b3c7601bef8cdddaf162e1836",
+ "holder": "0x60fda8130b7341027147a1b88cd4c2a1af44ecd0",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 17,
+ "bytes": 2864446,
+ "lastUpdated": 1790574889,
+ "firstUploaded": 1790227132,
+ "hasIndex": true,
+ "title": "SkillPass Control Room",
+ "description": "SkillPass Agent Skill 许可证与商业路由控制台",
+ "lang": "zh-cn",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 17,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x24b95074e0ab4b06f7cce95bff116b92f2e2f45175b3a750d2aa8e98e9efb357",
+ "gateway": "https://1-2-223.tapekit.org/",
+ "host": "1-2-223",
+ "fileList": [
+  {
+   "path": "assets/index-BUC8od94.css",
+   "size": 15861,
+   "type": "text/css",
+   "sha": "0x38ef23753b064f75b2dd3ad60c9f42dedd20a45718948cbbb141a0dceca5aac7",
+   "updatedAt": 1790227132,
+   "chunks": 1,
+   "actualSha": "0x38ef23753b064f75b2dd3ad60c9f42dedd20a45718948cbbb141a0dceca5aac7",
+   "actualSize": 15861,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-DLe4B0po.js",
+   "size": 285932,
+   "type": "text/javascript",
+   "sha": "0xf6db5f958bf0c242e1b06be5283a3b28ae0aeb472e3261a103b8d0ac8d59d60e",
+   "updatedAt": 1790227168,
+   "chunks": 12,
+   "status": "ok"
+  },
+  {
+   "path": "assets/xlayer-DZbjjSt1.js",
+   "size": 239903,
+   "type": "text/javascript",
+   "sha": "0x2275e6041a1822e0f204ce3a0b6fcc5b90d976d49142a6addbd9e4ca581925f5",
+   "updatedAt": 1790227198,
+   "chunks": 10,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 681,
+   "type": "text/html",
+   "sha": "0x12f9deb8e836c44c1bda5c55e0d3312a63e23083c990ca7da77c14ccab242023",
+   "updatedAt": 1790430496,
+   "chunks": 1,
+   "actualSha": "0x12f9deb8e836c44c1bda5c55e0d3312a63e23083c990ca7da77c14ccab242023",
+   "actualSize": 681,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-BF_PyX-6.js",
+   "size": 317115,
+   "type": "text/javascript",
+   "sha": "0x45c48536337ec1d679a29d35ed449adb247181e7d27fff6862351117decd2536",
+   "updatedAt": 1790261792,
+   "chunks": 14,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-CpVvqWSL.css",
+   "size": 25331,
+   "type": "text/css",
+   "sha": "0xeb35311bf486b517af13a8fb3a838d755f6fd43eb07237210cb2c4178c648897",
+   "updatedAt": 1790261807,
+   "chunks": 2,
+   "actualSha": "0xeb35311bf486b517af13a8fb3a838d755f6fd43eb07237210cb2c4178c648897",
+   "actualSize": 25331,
+   "status": "ok"
+  },
+  {
+   "path": "assets/xlayer-NES5cxw3.js",
+   "size": 239903,
+   "type": "text/javascript",
+   "sha": "0x40aab0b135167668171806e08909322cdee0be35f73a8acef915d6cd70d4a372",
+   "updatedAt": 1790261863,
+   "chunks": 10,
+   "status": "ok"
+  },
+  {
+   "path": "demo-assets/research-to-story/v1.0.0/encrypted-content.bin",
+   "size": 1160,
+   "type": "application/octet-stream",
+   "sha": "0x0d94938bfefc193c82aabb0e66d31eabd830baf8ab51dbe175c02750d6f0c6bd",
+   "updatedAt": 1790430490,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "demo-assets/research-to-story/v1.0.0/manifest.json",
+   "size": 889,
+   "type": "application/json",
+   "sha": "0x21e0a8869f30d86f2a5ced28d749c11fb5a9216d848fd71bdc63585eb15fe36d",
+   "updatedAt": 1790430493,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-CICBPt4q.js",
+   "size": 319411,
+   "type": "text/javascript",
+   "sha": "0x0f01cd3cc1908f957a835258117f1a1dc2eca62bec3432d8fb3578ddfc826b2a",
+   "updatedAt": 1790266287,
+   "chunks": 14,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-Dt7zSrsy.css",
+   "size": 28845,
+   "type": "text/css",
+   "sha": "0xd63eafa410b9929780f8c621a72b4b34785980f93cbd15772135c87709d50dc2",
+   "updatedAt": 1790266296,
+   "chunks": 2,
+   "actualSha": "0xd63eafa410b9929780f8c621a72b4b34785980f93cbd15772135c87709d50dc2",
+   "actualSize": 28845,
+   "status": "ok"
+  },
+  {
+   "path": "assets/xlayer-C4R0iCWV.js",
+   "size": 239903,
+   "type": "text/javascript",
+   "sha": "0x65b15e1ddbe83695edd596ee105725fbf23f0500387fc61e6019faab04239d29",
+   "updatedAt": 1790266333,
+   "chunks": 10,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-B1zyes0h.css",
+   "size": 29232,
+   "type": "text/css",
+   "sha": "0x7e28895d832750fa5fe83d4959ba9a72dfbdd37d0696292676923de93cf5722a",
+   "updatedAt": 1790406929,
+   "chunks": 2,
+   "actualSha": "0x7e28895d832750fa5fe83d4959ba9a72dfbdd37d0696292676923de93cf5722a",
+   "actualSize": 29232,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-Dbzwr9HF.js",
+   "size": 320219,
+   "type": "text/javascript",
+   "sha": "0x309f9bb1fb1aed6a65ede0b4815aa083672a3e2153b1536ffc01646a22f819e4",
+   "updatedAt": 1790406971,
+   "chunks": 14,
+   "status": "ok"
+  },
+  {
+   "path": "assets/xlayer-DD3WHwjm.js",
+   "size": 239903,
+   "type": "text/javascript",
+   "sha": "0xfdb0bf6a94be87ce07505d61fa94faffb7e155b3157857645ed29ca505ac651f",
+   "updatedAt": 1790407000,
+   "chunks": 10,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-BRivpf6i.js",
+   "size": 320255,
+   "type": "text/javascript",
+   "sha": "0x0edff40f4dcc476f1f7932dcd8802d9d4d0f3ede6d31a5ec2e94a2018ec7862b",
+   "updatedAt": 1790574889,
+   "chunks": 14,
+   "status": "ok"
+  },
+  {
+   "path": "assets/xlayer-D1v7Es1d.js",
+   "size": 239903,
+   "type": "text/javascript",
+   "sha": "0xe6f9aa3b17c956a2c1c0e9a7845a45431967c426705d339af93338894a402336",
+   "updatedAt": 1790430486,
+   "chunks": 10,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Agent Standard Cells",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x24b95074e0ab4b06f7cce95bff116b92f2e2f45175b3a750d2aa8e98e9efb357"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "name": "1.2.489.tape",
+ "short": "1.2.489",
+ "label": "#1@2.489",
+ "cpu": 489,
+ "id": 1,
+ "processor": "0xc29d42b1fc443491ab4f8c7006c8552ac767b2a8",
+ "container": "0xa3cded1bc0c225aace21842274ef0523d59e38da",
+ "holder": "0x9232a782356ab526d02962491e999a78b9d26d72",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 1,
+ "bytes": 233527,
+ "lastUpdated": 1796565271,
+ "firstUploaded": 1796565271,
+ "hasIndex": true,
+ "title": "LawChip 律芯 — the law, etched into a chip",
+ "description": "",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 1,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x473d8a4c0a8e073a19a5afe495632540d174892b16db996b0dfb63c29e8b9778",
+ "gateway": "https://1-2-489.tapekit.org/",
+ "host": "1-2-489",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 233527,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x6a25d2883deea8a62e82239a0571c57e1b41456cd53ad46ca0b0a9fe83996180",
+   "updatedAt": 1796565271,
+   "chunks": 10,
+   "actualSha": "0x6a25d2883deea8a62e82239a0571c57e1b41456cd53ad46ca0b0a9fe83996180",
+   "actualSize": 233527,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "LawChip",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x473d8a4c0a8e073a19a5afe495632540d174892b16db996b0dfb63c29e8b9778"
+  }
+ ]
+}

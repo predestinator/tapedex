@@ -1,0 +1,63 @@
+{
+ "name": "29.2.272.tape",
+ "short": "29.2.272",
+ "label": "#29@2.272",
+ "cpu": 272,
+ "id": 29,
+ "processor": "0x57f319cf056f72f48cf1dbb670f2a3db007aa355",
+ "container": "0x4a64875a6c87ce29962554f80a75662fc81a65d0",
+ "holder": "0x9232a782356ab526d02962491e999a78b9d26d72",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 1,
+ "bytes": 105349,
+ "lastUpdated": 1796036599,
+ "firstUploaded": 1796036599,
+ "hasIndex": true,
+ "title": "Hardwired — a trading strategy that can't lie",
+ "description": "",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 1,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xdec13e93b5b552b18d6f27367180806f3587bd00a8feabf709247ccf1ae24685",
+ "gateway": "https://29-2-272.tapekit.org/",
+ "host": "29-2-272",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 105349,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x3f6de579e2b70b67128e0baec03f1605197ed706a7f9f30787bb0551564bb287",
+   "updatedAt": 1796036599,
+   "chunks": 5,
+   "actualSha": "0x3f6de579e2b70b67128e0baec03f1605197ed706a7f9f30787bb0551564bb287",
+   "actualSize": 105349,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "OrderGuard",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xdec13e93b5b552b18d6f27367180806f3587bd00a8feabf709247ccf1ae24685"
+  }
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "name": "1.2.477.tape",
+ "short": "1.2.477",
+ "label": "#1@2.477",
+ "cpu": 477,
+ "id": 1,
+ "processor": "0x9895e95819ac9f2f17ce8c646ba0e1081e4e677a",
+ "container": "0xa5310af55fc9db8ad07070fa08942b2ef3a8875c",
+ "holder": "0x5166d829e38e78f402c2b0be289adb086cb5d331",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 40,
+ "bytes": 611313,
+ "lastUpdated": 1796615687,
+ "firstUploaded": 1796260189,
+ "hasIndex": true,
+ "title": "社媒调度台 · 五平台内容调度与养号辅助",
+ "description": "",
+ "lang": "zh-cn",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 40,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x3af6ae7ae202c0f4dba92c11f9f55056afcbcc2615d9f85441c08d535f3459f6",
+ "gateway": "https://1-2-477.tapekit.org/",
+ "host": "1-2-477",
+ "fileList": [
+  {
+   "path": "tools/taperelay-service/package.json",
+   "size": 408,
+   "type": "application/json",
+   "sha": "0x5cbbbbef335ed200f44584dbd58192d20ce898b5b335a4efee87cf874623327f",
+   "updatedAt": 1796260189,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/taperelay-service/service.mjs",
+   "size": 19630,
+   "type": "text/javascript",
+   "sha": "0xd4177215a72f510f0a34c4120b1c1414f1a313eec49244a0465cd5598953d4dd",
+   "updatedAt": 1796260192,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/taperelay-service/circuit.mjs",
+   "size": 5624,
+   "type": "text/javascript",
+   "sha": "0x49ad3aedc1b915c116b9913d90d11ab49231b0061269245e02b137d2cc41fbf0",
+   "updatedAt": 1796260195,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/taperelay-service/README.md",
+   "size": 11118,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x5d927f7972af3b0db6ebd85b735e9067d51e65f60228b24d3552c2d81f137707",
+   "updatedAt": 1796260199,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/taperelay-service/windows/start-sidecar.cmd",
+   "size": 370,
+   "type": "application/octet-stream",
+   "sha": "0x3e2e99c760c4b56a3c6e15855b216867bc8b03c840dfc83a3f82132e4e2f8881",
+   "updatedAt": 1796260202,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/taperelay-service/windows/start-tunnel.cmd",
+   "size": 476,
+   "type": "application/octet-stream",
+   "sha": "0x9ea5c41f2f0fbe9d1dc658ae3fbffa20a0c45191a15bfc22d6c228bc468b4679",
+   "updatedAt": 1796260205,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/taperelay-service/windows/check.ps1",
+   "size": 1718,
+   "type": "application/octet-stream",
+   "sha": "0xe80ba2ad5bb0b5dbe612f9517bdbf25769f6301f4d2aa0175d6ac79e34d56bc4",
+   "updatedAt": 1796260209,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "manifest.json",
+   "size": 427,
+   "type": "application/json",
+   "sha": "0x61ccd726f0fa68eef345977fce23d959af3b11eb98757e1220aa2167a0fe83ef",
+   "updatedAt": 1796260213,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "icon.svg",
+   "size": 527,
+   "type": "image/svg+xml",
+   "sha": "0xb93d1ac0862afadee30950fb5c1dd600e063a83a164906dcb6b424bb910981a9",
+   "updatedAt": 1796260216,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/install/安装侧车.cmd",
+   "size": 2835,
+   "type": "application/octet-stream",
+   "sha": "0x761127c4bb11481a83c901f9d91733efbb9095838d998e44779515ef613beab7",
+   "updatedAt": 1796260219,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/desktop/main.js",
+   "size": 2879,
+   "type": "text/javascript",
+   "sha": "0xebba93bf8857725f7ec9db4e761bd12e5c44298999a7d8736daca80c87f3074f",
+   "updatedAt": 1796260223,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/desktop/package.json",
+   "size": 612,
+   "type": "application/json",
+   "sha": "0x19804cbc102bb3a6b448f435de3679266fd7c65f7de07cf71cd267b3a15b8c0b",
+   "updatedAt": 1796260226,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/desktop/打包桌面版.cmd",
+   "size": 759,
+   "type": "application/octet-stream",
+   "sha": "0x0e322cf6750b97d0aea9ff2abdec73ce63929ed46d4d8c623500c5ae3b577011",
+   "updatedAt": 1796260229,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/install/install-sidecar.cmd",
+   "size": 3955,
+   "type": "application/octet-stream",
+   "sha": "0x3a8ff53c9b7c3b46a28f2f1248ea7bd0f9c315ece4476a8674180f30f478d2c3",
+   "updatedAt": 1796260232,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "INSTALL.md",
+   "size": 37509,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xa415d3cbbf6844bb374576e08cea108711fa78107a1de189d9b5560a5bd1ffde",
+   "updatedAt": 1796470475,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "tools/install/README.md",
+   "size": 3271,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xfd7d1013009dc116610dce0c12c817f020bfb220a98dcdeebeaba4d5d925f462",
+   "updatedAt": 1796260242,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/desktop/build.mjs",
+   "size": 7796,
+   "type": "text/javascript",
+   "sha": "0xca93771a5e1ebc579940df4f8acb71f40c542e573db186d048a6d8944b25dd19",
+   "updatedAt": 1796260246,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/desktop/一键出包.cmd",
+   "size": 617,
+   "type": "application/octet-stream",
+   "sha": "0x29166e2142b9959e14addda8d7a56ab0edeaf3c52af162551e483e58fb5830d6",
+   "updatedAt": 1796260249,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "docs/TapeRelay-2MB上传问题-给项目方.md",
+   "size": 6348,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xa4a613aa2abb8ac6be4ea16f423d5b1c2a33312407b0e58d7f46c6232084da3a",
+   "updatedAt": 1796260253,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "service.mjs.txt",
+   "size": 19630,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0xd4177215a72f510f0a34c4120b1c1414f1a313eec49244a0465cd5598953d4dd",
+   "updatedAt": 1796260257,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "docs/产品说明.md",
+   "size": 20502,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x34e40bfeed279918a07055b95c9e5f1c2034f9034f07d67d4e45f8f097c08130",
+   "updatedAt": 1796615627,
+   "chunks": 1,
+   "actualSha": "0x34e40bfeed279918a07055b95c9e5f1c2034f9034f07d67d4e45f8f097c08130",
+   "actualSize": 20502,
+   "status": "ok"
+  },
+  {
+   "path": "docs/工作流程说明.md",
+   "size": 13582,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x11b194d0331fb7fdac107e1504a375f7887bb6ab784780c6a9d5066307196eb8",
+   "updatedAt": 1796459499,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "docs/账号填写模版.md",
+   "size": 9189,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xab0f3abfb1a58c53ad1ccd7b48ad1c3fa057108b283bce9059519e55f9e6e4f0",
+   "updatedAt": 1796260268,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "docs/部署成本与XLayer方案.md",
+   "size": 15059,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xbdb34a1e06db07f340dd562b4bdb0396dbf7ec795c91e1f9f41bea9c46a2d727",
+   "updatedAt": 1796260271,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 352059,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xa4465c13647abf661930964d855c4882ed0a8d2ef88b0e6d93fee2474874241f",
+   "updatedAt": 1796615687,
+   "chunks": 15,
+   "actualSha": "0xa4465c13647abf661930964d855c4882ed0a8d2ef88b0e6d93fee2474874241f",
+   "actualSize": 352059,
+   "status": "ok"
+  },
+  {
+   "path": "tools/domain/proxy-worker.js",
+   "size": 4271,
+   "type": "text/javascript",
+   "sha": "0x3ac121da59697fb4c12ef44b491212c89322d445a6164685fd6bf98fa5abccf5",
+   "updatedAt": 1796282981,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "docs/域名绑定步骤.md",
+   "size": 11946,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xc5809166e18bd60e751e5e9b8dbb8ffc1025e0be619361e701c3c381251b8680",
+   "updatedAt": 1796371198,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "docs/产品说明.md.tmp",
+   "size": 0,
+   "type": "application/octet-stream",
+   "sha": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "updatedAt": 1796282990,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/domain/proxy-worker-ready.js",
+   "size": 4121,
+   "type": "text/javascript",
+   "sha": "0x8b41ca2f417ca73e8f9a8eb59490bb194f2c6862df49ce36902f35faf19f5dcd",
+   "updatedAt": 1796371202,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/domain/proxy-worker-min.js",
+   "size": 1986,
+   "type": "text/javascript",
+   "sha": "0xee6fb88eb069b8bfec1ba91eb774aca893dd199ef1bdfe61b3d16375975167c3",
+   "updatedAt": 1796371206,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/domain/proxy-worker-probe.js",
+   "size": 3185,
+   "type": "text/javascript",
+   "sha": "0x8e9f98e296f58c8c984f368ed62cc93f141825e0a4611c586b5f351cc6429d0f",
+   "updatedAt": 1796371210,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/domain/redirect-worker.js",
+   "size": 1194,
+   "type": "text/javascript",
+   "sha": "0xbb064514be40017788457630b4f139ff701aa940d3335a022c93f024c62c4410",
+   "updatedAt": 1796371214,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/video/render.mjs",
+   "size": 20973,
+   "type": "text/javascript",
+   "sha": "0xf20274cfbf89855015a8e10df70c8fe35a8f5a5d48bd5b43ad61f84aab1e961d",
+   "updatedAt": 1796547710,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/video/成片.cmd",
+   "size": 1093,
+   "type": "application/octet-stream",
+   "sha": "0x471b5b5f54d1f530d85c2889b0d114f2b3ce84bcaf97b44ed3591c5e5e51e9e9",
+   "updatedAt": 1796459507,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/video/成片一次.cmd",
+   "size": 242,
+   "type": "application/octet-stream",
+   "sha": "0xa42c46c85f434309f747f8af739466dc4264d6f3bfd5318730aaf35af4fe087a",
+   "updatedAt": 1796459510,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/video/README.md",
+   "size": 6410,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xfe171d659f31c3672ff37c3a0fb2dce04828b60a1304ad0b8b0655f605343561",
+   "updatedAt": 1796470478,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/video/成片-后台.cmd",
+   "size": 428,
+   "type": "application/octet-stream",
+   "sha": "0xe54a36d01e78b0f7cbe3a09219b9d95d3686279362107ddb77c8fe61140c793c",
+   "updatedAt": 1796470481,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/video/hide.vbs",
+   "size": 341,
+   "type": "application/octet-stream",
+   "sha": "0xc7688d5dc0535ee8276bc73e8e46333afb330b9479b16f8fbb6b8977674bd0cf",
+   "updatedAt": 1796607903,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/video/watch.vbs",
+   "size": 571,
+   "type": "application/octet-stream",
+   "sha": "0x1e170a844c4fa745690be3847b010a1fcba5f749e827dea50f92333c44e8a8dc",
+   "updatedAt": 1796607907,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "docs/报表与手机端方案.md",
+   "size": 17652,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x35671d1e97549e76fa95f39cfcadac1564fea2d75023d8288ce9009a16419055",
+   "updatedAt": 1796615631,
+   "chunks": 1,
+   "actualSha": "0x35671d1e97549e76fa95f39cfcadac1564fea2d75023d8288ce9009a16419055",
+   "actualSize": 17652,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "testd331",
+ "changes": 1,
+ "changedAt": 1796616299,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "changed",
+   "block": 77847263,
+   "at": 1796616299,
+   "manifest": "0x3af6ae7ae202c0f4dba92c11f9f55056afcbcc2615d9f85441c08d535f3459f6",
+   "from": "0x5ce2125b3d62f86009a4767ec483a367e7ccbe821c2132fe6c787eac90e986aa",
+   "added": [],
+   "removed": [],
+   "changed": [
+    "docs/产品说明.md",
+    "docs/报表与手机端方案.md",
+    "index.html"
+   ]
+  },
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x5ce2125b3d62f86009a4767ec483a367e7ccbe821c2132fe6c787eac90e986aa"
+  }
+ ]
+}

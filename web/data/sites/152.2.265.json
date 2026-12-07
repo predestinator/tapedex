@@ -1,0 +1,240 @@
+{
+ "name": "152.2.265.tape",
+ "short": "152.2.265",
+ "label": "#152@2.265",
+ "cpu": 265,
+ "id": 152,
+ "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+ "container": "0xc94440dfc3008d585e0afec5327d66b95fa346e9",
+ "holder": "0xf8745573e9e0193db8a75c843c4f58a877a21621",
+ "active": true,
+ "paidVia": "container",
+ "fallback": "index.html",
+ "files": 20,
+ "bytes": 1624964,
+ "lastUpdated": 1796107206,
+ "firstUploaded": 1792455937,
+ "hasIndex": true,
+ "title": "哔咔网盘",
+ "description": "哔咔网盘：网页在容器、文件在 TapeRelay 的去中心化影视与内容站。无需注册，边下边播，链接即凭证。",
+ "lang": "zh-cn",
+ "services": [
+  "taperelay"
+ ],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 20,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x275c445da8a1ec3948d7307c2bca35b687ae0fdcafd50e30cdbabca3875b8901",
+ "gateway": "https://152-2-265.tapekit.org/",
+ "host": "152-2-265",
+ "fileList": [
+  {
+   "path": "GAME_LOGIC.md",
+   "size": 15499,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xbe4086092978446f37d051374e5585a3f6a4bdf49c85b22fdbd0ce9904749e26",
+   "updatedAt": 1792455937,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "PROMPT_DESIGN.md",
+   "size": 9439,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x10ce962ddceb71c6cb11a6ff27c9d199b61157bafb6264653148ac59fb15f5bb",
+   "updatedAt": 1792455943,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "scripts/distribute.js",
+   "size": 2178,
+   "type": "text/javascript",
+   "sha": "0xff422093b528a00567bf0d12a68a7bd40ca0fbdc5e2944525b05b90e258be4aa",
+   "updatedAt": 1792455948,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "server/worker.js",
+   "size": 2852,
+   "type": "text/javascript",
+   "sha": "0x3dc3efe466f377c055fa69d4cc536c79ae4d5a1a43bf6e814e26ec779dfecbde",
+   "updatedAt": 1792455951,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "server/package.json",
+   "size": 253,
+   "type": "application/json",
+   "sha": "0x4dd701219294df088d1263583b068937354ddee625029cea1aac3c021a198ebf",
+   "updatedAt": 1792455953,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "server/server.js",
+   "size": 3212,
+   "type": "text/javascript",
+   "sha": "0x569fe1000867650b4de3aedc6613cf3a1edc679f189ea4b64331d4dc6cedec49",
+   "updatedAt": 1792455956,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "server/README.md",
+   "size": 1982,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x5c4b0d32e46892cc139643db73046fee5299387adb8cbef194135069191e29b3",
+   "updatedAt": 1792455962,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 3648,
+   "type": "text/html",
+   "sha": "0x51ca418245dbda3c424ff3fd14a93f8c17cad2e9ffa3e44b90f0161e32af282d",
+   "updatedAt": 1796099889,
+   "chunks": 1,
+   "actualSha": "0x51ca418245dbda3c424ff3fd14a93f8c17cad2e9ffa3e44b90f0161e32af282d",
+   "actualSize": 3648,
+   "status": "ok"
+  },
+  {
+   "path": "DEPLOY_LOG.md",
+   "size": 2750,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x0385ba3076868b3995e093170fdc92704543c60a10862260b3f5f3c6ccb8e238",
+   "updatedAt": 1792633946,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index-original (1).html",
+   "size": 765033,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xf671faba545c4b14eb7dcbca7d0b9869f2eb2c527251731a3c1c9e51fef0bfc3",
+   "updatedAt": 1793408541,
+   "chunks": 32,
+   "actualSha": "0xf671faba545c4b14eb7dcbca7d0b9869f2eb2c527251731a3c1c9e51fef0bfc3",
+   "actualSize": 765033,
+   "status": "ok"
+  },
+  {
+   "path": ".well-known/taperelay.json",
+   "size": 482,
+   "type": "application/json",
+   "sha": "0x6ffa0d8f404100dbff35a07181502781833eab3f71611c685fa6285c031aea3d",
+   "updatedAt": 1796029104,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/tape.mjs",
+   "size": 1791,
+   "type": "text/javascript",
+   "sha": "0x8da54f817be23587ef4543a6153d91891aa455414112fb4a78403590703e5642",
+   "updatedAt": 1795698076,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/README.md",
+   "size": 1763,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xc63eb41eb7dfcc1cb81e8cef58c59c94f80f84951ddade7da4f5d75854fcfc3f",
+   "updatedAt": 1795698078,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "app.js",
+   "size": 426719,
+   "type": "text/javascript",
+   "sha": "0xd68f8fd1e7f11951bf05668af0794bc0a90d97568e3f5ceb8ae9c51e3f6a5c3b",
+   "updatedAt": 1796107203,
+   "chunks": 18,
+   "status": "ok"
+  },
+  {
+   "path": "style.css",
+   "size": 15594,
+   "type": "text/css",
+   "sha": "0x9dfa55d4fe87d8586a246dbc294094a2e6275c1591390d2164c7c85fa6f7dbce",
+   "updatedAt": 1796099887,
+   "chunks": 1,
+   "actualSha": "0x9dfa55d4fe87d8586a246dbc294094a2e6275c1591390d2164c7c85fa6f7dbce",
+   "actualSize": 15594,
+   "status": "ok"
+  },
+  {
+   "path": "sdk.bundle.js",
+   "size": 245188,
+   "type": "text/javascript",
+   "sha": "0x335d0417a0cd647e4079c91df5d6d03345b716a9663d9a62d6f3995030679b12",
+   "updatedAt": 1795958957,
+   "chunks": 11,
+   "status": "ok"
+  },
+  {
+   "path": "site-config.json",
+   "size": 60,
+   "type": "application/json",
+   "sha": "0xe7a37edcfec87278f609e38562168a3ff67cb4ac9804b8693c311da2445436f5",
+   "updatedAt": 1795958962,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "catalog.json",
+   "size": 3473,
+   "type": "application/json",
+   "sha": "0x1de6d46bf9ddd285382a8d16b80d061112b29621585513415fd5237936ad27d6",
+   "updatedAt": 1796107206,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "robots.txt",
+   "size": 23,
+   "type": "text/plain",
+   "sha": "0x16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
+   "updatedAt": 1796099894,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "og.png",
+   "size": 123025,
+   "type": "image/png",
+   "sha": "0x239a480518bb171e9b76b1498034f4b96813aa5648ef87c026de8f4ee9549414",
+   "updatedAt": 1796099908,
+   "chunks": 6,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TAPELIQUID",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x275c445da8a1ec3948d7307c2bca35b687ae0fdcafd50e30cdbabca3875b8901"
+  }
+ ]
+}

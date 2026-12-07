@@ -1,0 +1,342 @@
+{
+ "name": "150.2.323.tape",
+ "short": "150.2.323",
+ "label": "#150@2.323",
+ "cpu": 323,
+ "id": 150,
+ "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+ "container": "0x139d28ddd62af4621bbda2e3a626e7ea57e800e4",
+ "holder": "0xf2d7422470a7f1c6f37ac9285a54f4254c9b7a7e",
+ "active": false,
+ "paidVia": null,
+ "fallback": "",
+ "files": 32,
+ "bytes": 196414,
+ "lastUpdated": 1792826928,
+ "firstUploaded": 1792634472,
+ "hasIndex": true,
+ "title": "EmberWorld Pass · Mint Test",
+ "description": "",
+ "lang": "zh",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 32,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x8a22332be03228d067052a03637fa9a90881167dfd929c13af4e03e36e871b17",
+ "gateway": "https://150-2-323.tapekit.org/",
+ "host": "150-2-323",
+ "fileList": [
+  {
+   "path": "code/action-flow.5f69e1aed295420a.mjs.gz.bin",
+   "size": 1455,
+   "type": "application/octet-stream",
+   "sha": "0x5f69e1aed295420ab2b4763b893ac4affebcaf38f2b73f7d42edac9020fc0461",
+   "updatedAt": 1792634472,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/ai-circuit-runtime.ab778c501738de9e.mjs.gz.bin",
+   "size": 2359,
+   "type": "application/octet-stream",
+   "sha": "0xab778c501738de9e9909a9ec97e918402062e04ce1d35cc2c01886904ba6da37",
+   "updatedAt": 1792634480,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/ally-boards.fdc5cbf6354426fa.mjs.gz.bin",
+   "size": 2640,
+   "type": "application/octet-stream",
+   "sha": "0xfdc5cbf6354426fa1461d419381d778fc65dace68b514dd32a1a174f4dd23621",
+   "updatedAt": 1792634491,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/ally-brain.c57eebbccb018f33.mjs.gz.bin",
+   "size": 1491,
+   "type": "application/octet-stream",
+   "sha": "0xc57eebbccb018f33ab704351b2314c7b2329667c5b05a23d3d66fa90c2e93944",
+   "updatedAt": 1792637031,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/ally-circuits.4bb15a8334d337e5.mjs.gz.bin",
+   "size": 2202,
+   "type": "application/octet-stream",
+   "sha": "0x4bb15a8334d337e53d49db663461d9c341558babc28244d08e3569ae521b3c9a",
+   "updatedAt": 1792637037,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/ally-copy.96c2558b89f7d0b4.mjs.gz.bin",
+   "size": 1363,
+   "type": "application/octet-stream",
+   "sha": "0x96c2558b89f7d0b44ab578a9c4b1597d1e42f58f1a7881a27f71a6c895f74033",
+   "updatedAt": 1792637043,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/ally-design.aebcbc345f74d161.mjs.gz.bin",
+   "size": 3001,
+   "type": "application/octet-stream",
+   "sha": "0xaebcbc345f74d1615b0365656a03c8d3161a77bfd25f007622c958b8298e7e62",
+   "updatedAt": 1792637049,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/ally-loadout.2bc5f3e71d1bfbbd.mjs.gz.bin",
+   "size": 2258,
+   "type": "application/octet-stream",
+   "sha": "0x2bc5f3e71d1bfbbdae063c6d697f0c754db5359e850e52ab1905200aa10e0bdd",
+   "updatedAt": 1792637056,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/arena.5fc0b3852a1eceb3.mjs.gz.bin",
+   "size": 23387,
+   "type": "application/octet-stream",
+   "sha": "0x5fc0b3852a1eceb32a52e5b3dcdec3099727274e02daf0b19fc0d1b5b25edf27",
+   "updatedAt": 1792637062,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/attack-art.05d3c7aec404e73d.mjs.gz.bin",
+   "size": 2342,
+   "type": "application/octet-stream",
+   "sha": "0x05d3c7aec404e73d9901f6b92d76d028e4343caad112a1770dc9d5519c0b26a1",
+   "updatedAt": 1792637068,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/audio-events.27db4c17479abadd.mjs.gz.bin",
+   "size": 1160,
+   "type": "application/octet-stream",
+   "sha": "0x27db4c17479abadd8da29739d4f923fbf511c6daf6ba2fcdb59a815263d3895f",
+   "updatedAt": 1792637073,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/audio.b804cdebceeb746b.mjs.gz.bin",
+   "size": 5947,
+   "type": "application/octet-stream",
+   "sha": "0xb804cdebceeb746bc792b53413d40d4de6e83ee481dd588055d51e8aaaca7f0d",
+   "updatedAt": 1792637079,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/authored-motion.e7a6b1392af030e5.mjs.gz.bin",
+   "size": 1792,
+   "type": "application/octet-stream",
+   "sha": "0xe7a6b1392af030e5d6bd9efa163f2296b896c99ac7ca6291bf78c5d22e8ec9c8",
+   "updatedAt": 1792637085,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/burn-anchors.1a69e94836f69803.mjs.gz.bin",
+   "size": 6857,
+   "type": "application/octet-stream",
+   "sha": "0x1a69e94836f69803c534e887cb195872100eab80a8f0909a2d5cfeeac04df7b1",
+   "updatedAt": 1792637090,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/burn-attachment.9e7af7fe4eecbdab.mjs.gz.bin",
+   "size": 1125,
+   "type": "application/octet-stream",
+   "sha": "0x9e7af7fe4eecbdabb9eb03110c0c66ea8ee4860d8d5f58a9e3e32f9ca47e0666",
+   "updatedAt": 1792637096,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/camera.a58d3f10b0a4aaa0.mjs.gz.bin",
+   "size": 1084,
+   "type": "application/octet-stream",
+   "sha": "0xa58d3f10b0a4aaa04842ff4a356f2752776365b64c6a7cabcc4f75ed9d9ab422",
+   "updatedAt": 1792637102,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/campaign-art.3050faf99108b54d.mjs.gz.bin",
+   "size": 3246,
+   "type": "application/octet-stream",
+   "sha": "0x3050faf99108b54d504e824cbb6b980b8f452574629216b87178dcff813fbe5f",
+   "updatedAt": 1792637108,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/campaign-atlas.975e3a5f27bc6de9.mjs.gz.bin",
+   "size": 2211,
+   "type": "application/octet-stream",
+   "sha": "0x975e3a5f27bc6de93737648865d1adb31e80550c04fed047719a3639ef00247c",
+   "updatedAt": 1792637114,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/campaign-city-atlas.d7da217d02b175ed.mjs.gz.bin",
+   "size": 2437,
+   "type": "application/octet-stream",
+   "sha": "0xd7da217d02b175edc3fb2dee65fd2a565e70c156981ac4488dc7d30617c64d14",
+   "updatedAt": 1792637120,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/campaign-data.606e621e0b1c127c.mjs.gz.bin",
+   "size": 5895,
+   "type": "application/octet-stream",
+   "sha": "0x606e621e0b1c127cdf5b342ec62506bbb5c6fcac26506a143ee18b69ef0cdff9",
+   "updatedAt": 1792637127,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/campaign-extra-atlas.80544cd773765e8f.mjs.gz.bin",
+   "size": 1027,
+   "type": "application/octet-stream",
+   "sha": "0x80544cd773765e8f0bb702926fe8f5d5917798ee8ce87d8e9ed43f3dab1b0114",
+   "updatedAt": 1792637133,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/campaign-party.30d04b3edce47ae2.mjs.gz.bin",
+   "size": 8848,
+   "type": "application/octet-stream",
+   "sha": "0x30d04b3edce47ae209c9c14d30367e8ff40b0bb6c2c7ad9936f08165bfab9afc",
+   "updatedAt": 1792637138,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/campaign.44175cbc228d17da.mjs.gz.bin",
+   "size": 6440,
+   "type": "application/octet-stream",
+   "sha": "0x44175cbc228d17da3169863bed6fbf4572eb3cfcf884fc62e50bb0771b29f273",
+   "updatedAt": 1792637143,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/character-hits.b6d8193289e173a2.mjs.gz.bin",
+   "size": 1401,
+   "type": "application/octet-stream",
+   "sha": "0xb6d8193289e173a224926892210b8e045269976a024be94d94e696492820e176",
+   "updatedAt": 1792637149,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/character-stats.91845371814de136.mjs.gz.bin",
+   "size": 216,
+   "type": "application/octet-stream",
+   "sha": "0x91845371814de136599eec6c168a87e1862cfcd7209d2d06d713bea00d979a58",
+   "updatedAt": 1792637154,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/city-art.4de82b5c2093d3ba.mjs.gz.bin",
+   "size": 3028,
+   "type": "application/octet-stream",
+   "sha": "0x4de82b5c2093d3ba86c7f14112a56b7573ef9b5198b035fe4cf46ed9e3fe0fba",
+   "updatedAt": 1792637168,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/city-campaign.64b1dd44f008895f.mjs.gz.bin",
+   "size": 118,
+   "type": "application/octet-stream",
+   "sha": "0x64b1dd44f008895fd8948f89d5f10264ab4efb15305ba9aa0e8115a40a4d10c4",
+   "updatedAt": 1792637188,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/test-mint.2525d8ae30ed6097ac5f.js.gz.bin",
+   "size": 46650,
+   "type": "application/octet-stream",
+   "sha": "0x2525d8ae30ed6097ac5fc1bd4688e78761337451d3ffb915c56abf98c55b1495",
+   "updatedAt": 1792824257,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "runtime/loader.0121dfd0727d3bff2c1e.js",
+   "size": 836,
+   "type": "text/javascript",
+   "sha": "0x0121dfd0727d3bff2c1e7663d9efb237254aa9c1982e47a33f2a85fb7ed6340b",
+   "updatedAt": 1792824279,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 5836,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x7b073451471c1c0bc73bea74cc8188c956bdecc5a4dbffa8d21b44952244b1e5",
+   "updatedAt": 1792826928,
+   "chunks": 1,
+   "actualSha": "0x7b073451471c1c0bc73bea74cc8188c956bdecc5a4dbffa8d21b44952244b1e5",
+   "actualSize": 5836,
+   "status": "ok"
+  },
+  {
+   "path": "code/test-mint.982a00df71970279bc13.js.gz.bin",
+   "size": 46926,
+   "type": "application/octet-stream",
+   "sha": "0x982a00df71970279bc13e6658d5fc122f488ca495d8bd3fd6eabfa38e3e100fd",
+   "updatedAt": 1792826878,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "runtime/loader.a047a3edb02aef17a670.js",
+   "size": 836,
+   "type": "text/javascript",
+   "sha": "0xa047a3edb02aef17a67028fd75510bd3831544d8909ff559a92abcc6b59fbbc0",
+   "updatedAt": 1792826901,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "FAB-Genisis",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x8a22332be03228d067052a03637fa9a90881167dfd929c13af4e03e36e871b17"
+  }
+ ]
+}

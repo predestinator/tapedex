@@ -1,0 +1,452 @@
+{
+ "name": "1.2.410.tape",
+ "short": "1.2.410",
+ "label": "#1@2.410",
+ "cpu": 410,
+ "id": 1,
+ "processor": "0x423446eefaa885b804c7bd9b0bdd130ce2ee00b5",
+ "container": "0xfc470cee12c00a950021fddcdec3e3a11a4535f8",
+ "holder": "0x3feec56d9c919df5ce32ea481269b1a726819ae8",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 44,
+ "bytes": 3324954,
+ "lastUpdated": 1794302916,
+ "firstUploaded": 1793867575,
+ "hasIndex": true,
+ "title": "TapeReel",
+ "description": "",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 44,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xa366968b48beda03c070a48b098b10b8141ad9687258577720c037a8777cedc8",
+ "gateway": "https://1-2-410.tapekit.org/",
+ "host": "1-2-410",
+ "fileList": [
+  {
+   "path": "ads/adA.webm",
+   "size": 267408,
+   "type": "video/webm",
+   "sha": "0x95a96d5c250bb420a3a93b0248e90ee941a87ed6cdfa0fdcebb3e0a8f405a4e8",
+   "updatedAt": 1793867575,
+   "chunks": 12,
+   "status": "ok"
+  },
+  {
+   "path": "ads/adB.webm",
+   "size": 241877,
+   "type": "video/webm",
+   "sha": "0x92c46c201dde1c351b94f4f735a4df60ab5f5e1840bb08c891d85fa30f22b103",
+   "updatedAt": 1793867594,
+   "chunks": 11,
+   "status": "ok"
+  },
+  {
+   "path": "deweb.json",
+   "size": 223,
+   "type": "application/json",
+   "sha": "0xd60460122a344d5a137d139024778d53ec10df73afdb63f6b5a8b11901e0cc92",
+   "updatedAt": 1793947824,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "logo.png",
+   "size": 20680,
+   "type": "image/png",
+   "sha": "0xdf492b54fd3e8769d4989a8b935666d77f031f3ddb878f26598198f329f313d9",
+   "updatedAt": 1793869140,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "posters/a00.jpg",
+   "size": 48745,
+   "type": "image/jpeg",
+   "sha": "0x0cb6a761ba9594fbb5cbf0eac83b6cba91467b1c9b8a7b0f1a4b64d0549b940f",
+   "updatedAt": 1793867612,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/a01.jpg",
+   "size": 55159,
+   "type": "image/jpeg",
+   "sha": "0x271f85bfb64d141f291b430bf9bba040bd7b70c054b0b92e2bf80981160ad907",
+   "updatedAt": 1793867618,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/a02.jpg",
+   "size": 53321,
+   "type": "image/jpeg",
+   "sha": "0x2668a9e038189fa04b68aeb932cec4b0d5160aa1008b35c413b69e4cd8195b9e",
+   "updatedAt": 1793867626,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/a03.jpg",
+   "size": 46761,
+   "type": "image/jpeg",
+   "sha": "0xf738ef8a301f9efe82fad5949682622361e05e0da296a43ab082a86865e9652d",
+   "updatedAt": 1793867638,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "posters/a04.jpg",
+   "size": 59562,
+   "type": "image/jpeg",
+   "sha": "0x42cd490a9db538312fe85a48a24945dc26f550df7699b3eaa66bc29a12834f69",
+   "updatedAt": 1793867645,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/a10.jpg",
+   "size": 56212,
+   "type": "image/jpeg",
+   "sha": "0x988262f90873018ab28f30055dc917d59a615699b1e344f786760f13a9dac6e1",
+   "updatedAt": 1793867651,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/a11.jpg",
+   "size": 50763,
+   "type": "image/jpeg",
+   "sha": "0x35cfb22e8f748886716f3844336a47b55f932a50481334b04d6e3e4786c77c91",
+   "updatedAt": 1793867657,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/a12.jpg",
+   "size": 67026,
+   "type": "image/jpeg",
+   "sha": "0x56fcde57cfd5418556889b8083783118601a13e9682d67002b7de7a1e8151f27",
+   "updatedAt": 1793867663,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/a13.jpg",
+   "size": 54864,
+   "type": "image/jpeg",
+   "sha": "0x50e3a4b19c89ec506eeedd9bee7b70e606dfc50b6763f121ee8f3a2cc6a94b46",
+   "updatedAt": 1793867667,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/a14.jpg",
+   "size": 66519,
+   "type": "image/jpeg",
+   "sha": "0xce9184ad884f3a1339a2c4f089c0ddc6d531ccf73ded9ef852c25eb2ed2b2975",
+   "updatedAt": 1793867671,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/b01.jpg",
+   "size": 62219,
+   "type": "image/jpeg",
+   "sha": "0x144bb5123580bd544bbe0d2343102fae495aac85abed58375fc18ab73f5697aa",
+   "updatedAt": 1793867679,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/b02.jpg",
+   "size": 64232,
+   "type": "image/jpeg",
+   "sha": "0x59e63a5c43090955737d92d2402b5911d995a537ae8aba3bdd6d55e104ce05a8",
+   "updatedAt": 1793867684,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/b03.jpg",
+   "size": 62370,
+   "type": "image/jpeg",
+   "sha": "0xb1e6066bc480fe230deb8dfe945e3d0ec00b9a9f8efeedf45c886b612ce84d55",
+   "updatedAt": 1793867690,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/b10.jpg",
+   "size": 62112,
+   "type": "image/jpeg",
+   "sha": "0x0603d9f9b01cd75d92809f5ed920f4668b7c4f215c8cc3cd3e58cb1faa334d3b",
+   "updatedAt": 1793867696,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/b11.jpg",
+   "size": 64911,
+   "type": "image/jpeg",
+   "sha": "0x03c3b3e388ec2741da63d0e04e2a94ea88430d3d28dc4136d47325c10f874553",
+   "updatedAt": 1793867701,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/b12.jpg",
+   "size": 59157,
+   "type": "image/jpeg",
+   "sha": "0x62cc1dda1ffeb8d005113c0370b5e81271f44cd555e72eb501d46df3066e8e5d",
+   "updatedAt": 1793867708,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/b13.jpg",
+   "size": 65853,
+   "type": "image/jpeg",
+   "sha": "0xcba1b78c28611e539326c4ee9dd8be854dbf2db1960e1ccc13bad3d3a21674d2",
+   "updatedAt": 1793867714,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/b14.jpg",
+   "size": 56633,
+   "type": "image/jpeg",
+   "sha": "0x3dd2b6d84e036b6c23d6c923f7f85394801c9e71345ce3df66d88462155498e8",
+   "updatedAt": 1793867721,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 186522,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x8e7ae71256d7438dae9ffacda224228090c4197b3a18b62a0f3ab07a3088270f",
+   "updatedAt": 1794302916,
+   "chunks": 8,
+   "actualSha": "0x8e7ae71256d7438dae9ffacda224228090c4197b3a18b62a0f3ab07a3088270f",
+   "actualSize": 186522,
+   "status": "ok"
+  },
+  {
+   "path": "ads/en/adA.webm",
+   "size": 350464,
+   "type": "video/webm",
+   "sha": "0x9dd394207e9b7f038a465422d422dff963cec647a2981a3ae7115bec46b7a6a1",
+   "updatedAt": 1793947850,
+   "chunks": 15,
+   "status": "ok"
+  },
+  {
+   "path": "ads/en/adB.webm",
+   "size": 163694,
+   "type": "video/webm",
+   "sha": "0xfd0dd68ace4ad363400feb42ea932b1e06e2adb1d80b4a6afcc6c45c6ede64e4",
+   "updatedAt": 1793947865,
+   "chunks": 7,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/a00.jpg",
+   "size": 34893,
+   "type": "image/jpeg",
+   "sha": "0xf978acf0dc58c81e1f74acf9b32d55ef7ef210cdd8c734c23fe302c371bc0058",
+   "updatedAt": 1793947869,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/a01.jpg",
+   "size": 48358,
+   "type": "image/jpeg",
+   "sha": "0x86171161f5272be482794e70eab25ef161df7254506065e15ab9097a1f767a92",
+   "updatedAt": 1793947875,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/a02.jpg",
+   "size": 37741,
+   "type": "image/jpeg",
+   "sha": "0x32f8ef1af3e40924d89fcfdf2e10c3f5bc762a7f3f78d7d0cfa995b3d50d962b",
+   "updatedAt": 1793947879,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/a03.jpg",
+   "size": 41772,
+   "type": "image/jpeg",
+   "sha": "0xe8f04873f6bbf7302bb17ff990e74d46463a6549b7fb3485b83ec02c810092cb",
+   "updatedAt": 1793947883,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/a04.jpg",
+   "size": 47859,
+   "type": "image/jpeg",
+   "sha": "0xe41beab1dca61c669618e9c5e5e9eedafc6836dda738dccde0913ab8f0975692",
+   "updatedAt": 1793947887,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/a10.jpg",
+   "size": 44882,
+   "type": "image/jpeg",
+   "sha": "0x5d463603de624fb6be99c6df141b2cf5647f390f9d4ad1db0374b0e7680b3935",
+   "updatedAt": 1793947891,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/a11.jpg",
+   "size": 41274,
+   "type": "image/jpeg",
+   "sha": "0x1cd87abcfcb63290609ed27e4c4dc8a9a3f549e048348e388c3c58bc7258c995",
+   "updatedAt": 1793947893,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/a12.jpg",
+   "size": 54411,
+   "type": "image/jpeg",
+   "sha": "0xcaed69947543ec4b44713a770324c9a322a91d5587348cc03e2c27e8547834f9",
+   "updatedAt": 1793947898,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/a13.jpg",
+   "size": 49858,
+   "type": "image/jpeg",
+   "sha": "0x6990369360e34780d1ac1f6ffa15507d9abc5fc8d28a471569141e2d5b000b8d",
+   "updatedAt": 1793947904,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/a14.jpg",
+   "size": 49848,
+   "type": "image/jpeg",
+   "sha": "0x3d6cdd3cd641b17800765d588d0adb34124613f8add195685b42edd34246dd8d",
+   "updatedAt": 1793947911,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/b01.jpg",
+   "size": 47930,
+   "type": "image/jpeg",
+   "sha": "0x2b67d454e30e07fa4aabd9d9af78a89ae8e62bfcce36b7667bd3f55058770768",
+   "updatedAt": 1793947915,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/b02.jpg",
+   "size": 52496,
+   "type": "image/jpeg",
+   "sha": "0xbef28c0b1a09c1bd516d21389516c89f0c7b5f933c87d1470c0508b78b75315e",
+   "updatedAt": 1793947921,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/b03.jpg",
+   "size": 47516,
+   "type": "image/jpeg",
+   "sha": "0xca483f7377204ddbd93bcc8cfa3db1cea69400ff6bef998d1e954c73235ca78f",
+   "updatedAt": 1793947924,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/b10.jpg",
+   "size": 49667,
+   "type": "image/jpeg",
+   "sha": "0xdbfeb21d0c8960f91f4254f43af8702a68d1b3ea90d404ebb80ca963fbf0002e",
+   "updatedAt": 1793947932,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/b11.jpg",
+   "size": 52413,
+   "type": "image/jpeg",
+   "sha": "0xed7e41210088237c2e1601329294f1d981b2b82228a836f2465ffeb8fffbbdac",
+   "updatedAt": 1793947939,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/b12.jpg",
+   "size": 46436,
+   "type": "image/jpeg",
+   "sha": "0x35e6860300d87590be7911e49deb88a21e8818ec777c61c24e4a28b77abdacfb",
+   "updatedAt": 1793947943,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/b13.jpg",
+   "size": 51889,
+   "type": "image/jpeg",
+   "sha": "0xf40dd9ddf29bc1109421b6fa31f72a9ea1697c33460c7e35f7271569d5f4e11e",
+   "updatedAt": 1793947949,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "posters/en/b14.jpg",
+   "size": 52424,
+   "type": "image/jpeg",
+   "sha": "0xd5799a7380a855177a752f4946ea927dcfe882eb70d061f5c9e83eb98ed3cb67",
+   "updatedAt": 1793947956,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "zh.html",
+   "size": 186000,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xac9b128040e414457072cd03f7870bed5d9f3598a42646725dbf59fbedb3ee16",
+   "updatedAt": 1794302898,
+   "chunks": 8,
+   "actualSha": "0xac9b128040e414457072cd03f7870bed5d9f3598a42646725dbf59fbedb3ee16",
+   "actualSize": 186000,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TapeReel",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xa366968b48beda03c070a48b098b10b8141ad9687258577720c037a8777cedc8"
+  }
+ ]
+}

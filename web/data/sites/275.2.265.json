@@ -1,0 +1,72 @@
+{
+ "name": "275.2.265.tape",
+ "short": "275.2.265",
+ "label": "#275@2.265",
+ "cpu": 265,
+ "id": 275,
+ "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+ "container": "0x78a9f3940487212da37f50c9df118d1006ea97d6",
+ "holder": "0x8409b9b0acb9d821b742b3145fb05fb82dd9316b",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 2,
+ "bytes": 25227,
+ "lastUpdated": 1796092848,
+ "firstUploaded": 1796032118,
+ "hasIndex": true,
+ "title": "TapeForge — Agent 钱包零 Gas 发布静态站点",
+ "description": "",
+ "lang": "zh",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 2,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xc1d243b42d6a7da2f616ed6d838edfcae9d0bea97d1748001bfb712ed4607e0d",
+ "gateway": "https://275-2-265.tapekit.org/",
+ "host": "275-2-265",
+ "fileList": [
+  {
+   "path": "g0.tpk",
+   "size": 19950,
+   "type": "application/octet-stream",
+   "sha": "0x6abcd6fba80c957818f01c590e2a82a3bd972a704ed29a45c3a19fd1f2820506",
+   "updatedAt": 1796092848,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 5277,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xf6b97db61609696eed12b4c418e8ed360ebc7c94092607f922064c81df3b2e4a",
+   "updatedAt": 1796032118,
+   "chunks": 1,
+   "actualSha": "0xf6b97db61609696eed12b4c418e8ed360ebc7c94092607f922064c81df3b2e4a",
+   "actualSize": 5277,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TAPELIQUID",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xc1d243b42d6a7da2f616ed6d838edfcae9d0bea97d1748001bfb712ed4607e0d"
+  }
+ ]
+}

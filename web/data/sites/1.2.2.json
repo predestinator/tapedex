@@ -1,0 +1,74 @@
+{
+ "name": "1.2.2.tape",
+ "short": "1.2.2",
+ "label": "#1@2.2",
+ "cpu": 2,
+ "id": 1,
+ "processor": "0xe0ef4fffd869cbd24b2f83e6d2d83109937e05ff",
+ "container": "0xfe3218367d05c32654cf9b60c82c39c2bef448f2",
+ "holder": "0x1cc445da5d717fe8648b0d161dd8ba395a75077a",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 2,
+ "bytes": 37734,
+ "lastUpdated": 1794989625,
+ "firstUploaded": 1792051413,
+ "hasIndex": true,
+ "title": "星空守卫 · 太空塔防射击",
+ "description": "星空守卫 · 太空塔防射击：按住屏幕瞄准自动连发，守住只有 5 格血的城市。散射、速射、修复、全屏清除四种道具，每 5 波母舰来袭，连击最高 5 倍得分，积分解锁冰霜、熔岩、虚空皮肤，每日首局 +50 积分。手机电脑打开即玩。",
+ "lang": "zh-cn",
+ "services": [
+  "taperelay"
+ ],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 2,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x4e043bfb8bfe28a825c7b55617e543c1289194bc88b79bae7472812d045d8d05",
+ "gateway": "https://1-2-2.tapekit.org/",
+ "host": "1-2-2",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 37514,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x945cdb28ed21348169616d8514ccbb059eada4741c1b3a296cc1dba23f78b2d2",
+   "updatedAt": 1792051413,
+   "chunks": 2,
+   "actualSha": "0x945cdb28ed21348169616d8514ccbb059eada4741c1b3a296cc1dba23f78b2d2",
+   "actualSize": 37514,
+   "status": "ok"
+  },
+  {
+   "path": ".well-known/taperelay.json",
+   "size": 220,
+   "type": "application/json",
+   "sha": "0x8f4693d38e46c6fe8be849c8dde9d9c125bf7be268b667dbfd3dbdfb9747a9d0",
+   "updatedAt": 1794989625,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Xehemoth",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x4e043bfb8bfe28a825c7b55617e543c1289194bc88b79bae7472812d045d8d05"
+  }
+ ]
+}

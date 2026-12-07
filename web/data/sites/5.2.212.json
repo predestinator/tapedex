@@ -1,0 +1,119 @@
+{
+ "name": "5.2.212.tape",
+ "short": "5.2.212",
+ "label": "#5@2.212",
+ "cpu": 212,
+ "id": 5,
+ "processor": "0xaa13ae45b0b2d52f210ad7ef12997113a0ebaf21",
+ "container": "0x670b5c500a57d18f154e281fe6630ca694aba9d1",
+ "holder": "0x6d64ee62738f462121a66c3a23e0210b708bde3f",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 7,
+ "bytes": 1757429,
+ "lastUpdated": 1795682223,
+ "firstUploaded": 1795267236,
+ "hasIndex": true,
+ "title": "Voxro — Attention Escrow on X Layer",
+ "description": "Voxro, a ShieldSuite product — attention escrow and hardware surge-pricing priority inbox on X Layer.",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 7,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x80376d3cbf0d1c726410f5c0a77e92a01c343d412b9f056d1e844a94d0d44b2d",
+ "gateway": "https://5-2-212.tapekit.org/",
+ "host": "5-2-212",
+ "fileList": [
+  {
+   "path": ".well-known/tape-channel.json",
+   "size": 554,
+   "type": "application/json",
+   "sha": "0x52281adefcaa0b3ef6d09f64f79b9e28ffa1c1b7312f07f0b6aa423f4f7854aa",
+   "updatedAt": 1795267236,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ccip-hijMPGbB.js",
+   "size": 2835,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x7ffad9aefb476fca0dd7b51d4c9297fa0cd7ea770dbd8146b2408f1e2403031d",
+   "updatedAt": 1795680873,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-_1GWOOd0.js",
+   "size": 931747,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x2963a27d53cffcb973a5de2861cebf239ffdba2bb5a690b0e9722f5234c1edb7",
+   "updatedAt": 1795681049,
+   "chunks": 39,
+   "status": "ok"
+  },
+  {
+   "path": "assets/shieldsuite-mark-BQLU_PHB.png",
+   "size": 45190,
+   "type": "image/png",
+   "sha": "0xdc68f1c3a2d492a94cd61f337f65a6a07584cc75e25a73be543dfb1a6912584d",
+   "updatedAt": 1795681059,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/src-CQE_R0jR.js",
+   "size": 606229,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x16289efd400bfb85907082149c2dfa6c68e377ff335871f5cefd8cd91ae1121a",
+   "updatedAt": 1795681181,
+   "chunks": 26,
+   "status": "ok"
+  },
+  {
+   "path": "assets/style-C3rm0Vrt.css",
+   "size": 170133,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x3add4f1621783fd75205dae125936f7060ed25d179189a68d8b2ead633f071e5",
+   "updatedAt": 1795681217,
+   "chunks": 8,
+   "actualSha": "0x3add4f1621783fd75205dae125936f7060ed25d179189a68d8b2ead633f071e5",
+   "actualSize": 170133,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 741,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x70655b5dc8cfff507117f9936cf36ba67b105be2fed3787ec13e7553e13dc0db",
+   "updatedAt": 1795682223,
+   "chunks": 1,
+   "actualSha": "0x70655b5dc8cfff507117f9936cf36ba67b105be2fed3787ec13e7553e13dc0db",
+   "actualSize": 741,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "LoteGate",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x80376d3cbf0d1c726410f5c0a77e92a01c343d412b9f056d1e844a94d0d44b2d"
+  }
+ ]
+}

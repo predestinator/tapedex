@@ -1,0 +1,346 @@
+{
+ "name": "1.2.245.tape",
+ "short": "1.2.245",
+ "label": "#1@2.245",
+ "cpu": 245,
+ "id": 1,
+ "processor": "0xa93e807fab41431827ebba57443fb687a95e2aa3",
+ "container": "0x75c6e2d063963561c08c838476111adda7a1a6cd",
+ "holder": "0xc9059e0f59f40920e5bd24307eaa4defd81df145",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 31,
+ "bytes": 11752185,
+ "lastUpdated": 1794992855,
+ "firstUploaded": 1790415975,
+ "hasIndex": true,
+ "title": "TapeID · X Layer",
+ "description": "把你在 X Layer 上流片的 TapeOut 电路，一键在 IGNIX 发成币；交易税 80% 进电路容器、20% 进回购 Safe，发币时锁死。",
+ "lang": "zh-cn",
+ "services": [
+  "taperelay"
+ ],
+ "pure": false,
+ "external": [
+  "nand.aihashrate.stream",
+  "www.tapeout.net"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 31,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xf8676f5db2eb978829e6d1f257b09f349df7ea4d11f556e135824102183ce1ed",
+ "gateway": "https://1-2-245.tapekit.org/",
+ "host": "1-2-245",
+ "fileList": [
+  {
+   "path": "21-nand-driver.png",
+   "size": 50451,
+   "type": "image/png",
+   "sha": "0xe9886f65d5486a1b33125bd0539cea81125fba52735d0a2da278c405be6c182b",
+   "updatedAt": 1790415975,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "app.js.gz",
+   "size": 231186,
+   "type": "application/gzip",
+   "sha": "0xbae6b357f8b9b83c6998b985c327a2506f3b831bc79942ad1114ea7072b3543d",
+   "updatedAt": 1790416007,
+   "chunks": 10,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 12702,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x41c00f6f3477a839d3820b5aefef688afdfe3f3925051cd399b5c53596eca4d6",
+   "updatedAt": 1791992417,
+   "chunks": 1,
+   "actualSha": "0x41c00f6f3477a839d3820b5aefef688afdfe3f3925051cd399b5c53596eca4d6",
+   "actualSize": 12702,
+   "status": "ok"
+  },
+  {
+   "path": "tapeid-default.png",
+   "size": 49882,
+   "type": "image/png",
+   "sha": "0xc878d825ef2896ada9a5860cd9df8b539035234ae51a6a585af40f7ce73b3bac",
+   "updatedAt": 1790416021,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "tapeid-default.svg",
+   "size": 10016,
+   "type": "image/svg+xml",
+   "sha": "0xabac0a29831b136888323df2f2e94f28d776dff7d57b09c02449e33f9d8263ac",
+   "updatedAt": 1790416024,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "claim.html",
+   "size": 10677,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x160e27dd821f036d9c46d92b07100b9e846ad031935bc420ab552350fbf77728",
+   "updatedAt": 1791992383,
+   "chunks": 1,
+   "actualSha": "0x160e27dd821f036d9c46d92b07100b9e846ad031935bc420ab552350fbf77728",
+   "actualSize": 10677,
+   "status": "ok"
+  },
+  {
+   "path": "claim.js.gz",
+   "size": 118943,
+   "type": "application/gzip",
+   "sha": "0xcb25b709218428ec59b97f2bac637f7d09885933a6c12949382312efbddd75cf",
+   "updatedAt": 1790419610,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "path": "flipbook/flip.js",
+   "size": 9253,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x9093ae316a95c85dfcb34e0449f65d98d7a890fd41a7edba639646777a0c9cac",
+   "updatedAt": 1790771850,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "flipbook/flipbook.css",
+   "size": 817,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xff6d9fccf5211ef30c06bfeb5db7e47e8828177c9b16d8ef58f7e1989ec5d51c",
+   "updatedAt": 1790771853,
+   "chunks": 1,
+   "actualSha": "0xff6d9fccf5211ef30c06bfeb5db7e47e8828177c9b16d8ef58f7e1989ec5d51c",
+   "actualSize": 817,
+   "status": "ok"
+  },
+  {
+   "path": "flipbook/i18n.js",
+   "size": 61333,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x266f4b1541b703476d26b8e3ffede415aaa694663416aef9725787681b088c9c",
+   "updatedAt": 1790771865,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "flipbook/index.html",
+   "size": 1454,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xdd27a084a1a72b4ef5342886f0ae5a36f3eded3a2b1b8ca5cadfe2bd9dd9afb6",
+   "updatedAt": 1790771869,
+   "chunks": 1,
+   "actualSha": "0xdd27a084a1a72b4ef5342886f0ae5a36f3eded3a2b1b8ca5cadfe2bd9dd9afb6",
+   "actualSize": 1454,
+   "status": "ok"
+  },
+  {
+   "path": "flipbook/tapeout.js",
+   "size": 27230,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb6a795942a1ab30596a472100ce65c7d1ac3fee6b38eb8be3a1ece8a4562ea26",
+   "updatedAt": 1790771876,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "flipbook/viewer.js",
+   "size": 2369,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xabb97e5aa73065c86758815871b9698b26e8b718c49e733043ec2ab79fd37993",
+   "updatedAt": 1790771879,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "flipbook/frame.svg",
+   "size": 292,
+   "type": "image/svg+xml",
+   "sha": "0x7a320257ae59d8d974abc5bf2ef72997456aaf0b8de57f492d3dfaf3a2bd90e8",
+   "updatedAt": 1790805352,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": ".flip/f/1.json",
+   "size": 263,
+   "type": "application/json",
+   "sha": "0xb136487be393a5ad25977907c7e74f6b2207c45aa1e7df641fc7fcae2350e63a",
+   "updatedAt": 1790771910,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": ".flip/head.json",
+   "size": 89,
+   "type": "application/json",
+   "sha": "0x257bb3cd0ecd6f8ce7124cde878a86675bd75df7ae12347ccf27a4422442205a",
+   "updatedAt": 1790805363,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": ".flip/f/2.json",
+   "size": 327,
+   "type": "application/json",
+   "sha": "0xfa0ecb33e8388766104abff721d8db10be2b6a5f4663c11be933cfcd3df19dae",
+   "updatedAt": 1790771925,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": ".flip/k/3/flipbook/frame.svg",
+   "size": 271,
+   "type": "image/svg+xml",
+   "sha": "0x0c9b82d6025f581f1376f84d88df0c0f96399242a8f978dab0af25635a5ae4fb",
+   "updatedAt": 1790771941,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": ".flip/f/3.json",
+   "size": 365,
+   "type": "application/json",
+   "sha": "0x04069ba0089760a73a3a6290fe987da015e6e5cbb90013a267eaceda7a318a4d",
+   "updatedAt": 1790771947,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": ".flip/f/4.json",
+   "size": 327,
+   "type": "application/json",
+   "sha": "0x8dee451a412bd20261b6143ed98196ea23c700f0f77cb2790235e73e8a434dee",
+   "updatedAt": 1790771979,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": ".flip/f/5.json",
+   "size": 327,
+   "type": "application/json",
+   "sha": "0x3a7a527beca4f9c510a6136dbb6af6959ca88d2d225ab04983e1ad4d0428bb97",
+   "updatedAt": 1790771993,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": ".flip/f/6.json",
+   "size": 327,
+   "type": "application/json",
+   "sha": "0xfad17a9e49704b203db78d1e5002d65e8095ec3ef98c954884729e73df35d7ea",
+   "updatedAt": 1790772393,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "flipbook/about.txt",
+   "size": 123,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0xc6c0b9b0545f3ff970a1b6bd778deb4404ec6e6e353886ec99ea385f18ac746c",
+   "updatedAt": 1790805348,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": ".flip/f/7.json",
+   "size": 548,
+   "type": "application/json",
+   "sha": "0x9d173cdf00312206fc73ed8864b049a0907fe1b921b156c94c87f6b752632111",
+   "updatedAt": 1790805358,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "bard/v8g/SHA256SUMS.txt",
+   "size": 1121,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0x15c13ecc5df519e00526b2765db301bc107a654fba860430d8b155b8c8e16d63",
+   "updatedAt": 1791786297,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "bard/v8g/get.js",
+   "size": 1275,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xbc3d9f2732e1940c65baf2fbd29aa546cc1874006e9d74a48e95fd9faca6f116",
+   "updatedAt": 1791786300,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "bard/v8g/index.html",
+   "size": 1959,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x0b2b5c39c3cc7a8302474ed47965704575ad4062e84da9f980a99c2717e9d4bb",
+   "updatedAt": 1791786303,
+   "chunks": 1,
+   "actualSha": "0x0b2b5c39c3cc7a8302474ed47965704575ad4062e84da9f980a99c2717e9d4bb",
+   "actualSize": 1959,
+   "status": "ok"
+  },
+  {
+   "path": "bard/v8g/int_c16_machine.oas.part1",
+   "size": 5577816,
+   "type": "application/octet-stream",
+   "sha": "0x714c384d9d39e4639dd4ed53c2f744db2b3c4754614ec64a826a484c0b87c9fa",
+   "updatedAt": 1791787017,
+   "chunks": 233,
+   "status": "ok"
+  },
+  {
+   "path": "bard/v8g/int_c16_machine.oas.part2",
+   "size": 5577814,
+   "type": "application/octet-stream",
+   "sha": "0xf2bc44baa5cb101a12985ee1f196f3e4077d9d29e2f1b38ccc74504d9584b7b7",
+   "updatedAt": 1791787665,
+   "chunks": 233,
+   "status": "ok"
+  },
+  {
+   "path": "bard/v8g/manifest.json",
+   "size": 1870,
+   "type": "application/json; charset=utf-8",
+   "sha": "0xf88bc2234de19e9624341fe2aafe2a35bc3312fc22ffd8eb47ca03a1de501bdd",
+   "updatedAt": 1791787668,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": ".well-known/taperelay.json",
+   "size": 758,
+   "type": "application/json",
+   "sha": "0xeb47f38f76645b255e9d55c1e8903dc01117b6a2e74d934a42baebb9f3b6e6bb",
+   "updatedAt": 1794992855,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TapeID",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xf8676f5db2eb978829e6d1f257b09f349df7ea4d11f556e135824102183ce1ed"
+  }
+ ]
+}

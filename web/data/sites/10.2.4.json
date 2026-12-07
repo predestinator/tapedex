@@ -1,0 +1,1460 @@
+{
+ "name": "10.2.4.tape",
+ "short": "10.2.4",
+ "label": "#10@2.4",
+ "cpu": 4,
+ "id": 10,
+ "processor": "0x68f65046fdeab90d8db376c27b5e6ae159d240cc",
+ "container": "0xc0b4900262d0bc13f2c67c0fc4cf92c04e0ab814",
+ "holder": "0x25063c2210a0bccce3e15d250573179483275f22",
+ "active": false,
+ "paidVia": null,
+ "fallback": "",
+ "files": 142,
+ "bytes": 1507490,
+ "lastUpdated": 1795139019,
+ "firstUploaded": 1792856266,
+ "hasIndex": true,
+ "title": "How-To-Pi · How-To-Pi",
+ "description": "",
+ "lang": "zh-cn",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "incomplete",
+ "fileCounts": {
+  "ok": 141,
+  "noHash": 0,
+  "incomplete": 1,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x5aa555bd6cc47b0745149ed5daae704d5497dae4d4eeb1d23f5749440e229d00",
+ "gateway": "https://10-2-4.tapekit.org/",
+ "host": "10-2-4",
+ "fileList": [
+  {
+   "path": "releases/r-677c530e6635-ba4c03f4/style.css",
+   "size": 208,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xc94263aaf1273716533e77e913593c3f7df1297427cc52d543b32465ab45f5af",
+   "updatedAt": 1792856266,
+   "chunks": 1,
+   "actualSha": "0xc94263aaf1273716533e77e913593c3f7df1297427cc52d543b32465ab45f5af",
+   "actualSize": 208,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 12340,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xa116a0da97920272971cb19304b112d4505519d99635dce76b8315517b51609f",
+   "updatedAt": 1792925459,
+   "chunks": 1,
+   "actualSha": "0xa116a0da97920272971cb19304b112d4505519d99635dce76b8315517b51609f",
+   "actualSize": 12340,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-147c0d8533c8-0ad76bec/assets/app.js",
+   "size": 37,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xfb647824c6c62602240db30db2ac9eb67a7b4542a2aec2e090cfd1ca2b948a9e",
+   "updatedAt": 1792862844,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-d695898f000f-78d3338a/assets/app.js",
+   "size": 49,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x581d8d425c0cb3d37eb9e6cf17f6c5c8c6a82ea5c4003a8533560537f643ba88",
+   "updatedAt": 1792865188,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/Preface.md",
+   "size": 2425,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x70128596e8e0670eed2a94978905a71562cfdef8ae76c9c06e34c379606b421e",
+   "updatedAt": 1792892838,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/README.md",
+   "size": 7837,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x33847f7a67887219a484a7ada5e4266c0ac8d4f4661ac17d69287efde71137f4",
+   "updatedAt": 1792892841,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/_sidebar.md",
+   "size": 1760,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xd496f5a33ad1b4fd32030c20d97bcd0512bad6efc854e32e4333078ff5a58e87",
+   "updatedAt": 1792892844,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter1/第一章 初识 Pi Agent.md",
+   "size": 8424,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x6130050cc902571aa7615757ad99af7657d3c09e61f329d0350874d2ed52534c",
+   "updatedAt": 1792892847,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter10/第十章 Skills 与 Prompt Templates.md",
+   "size": 4566,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x08862d2c0e987e50cc95a50e502fa3f01cb3e48699e79354f323bd51d3aa8b4b",
+   "updatedAt": 1792892851,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter11/第十一章 Pi Packages.md",
+   "size": 5242,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x50a771a711b7d11ebd39f43dfd93d8464cc055fdf7a898dbc15d332ae165ba38",
+   "updatedAt": 1792892854,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter12/第十二章 SDK 实战.md",
+   "size": 5213,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x4a2b6c330b67b6fe6eaf8089c969e6d24fc2bc3da4eae1435c9e8fc19a2a0a0d",
+   "updatedAt": 1792893357,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter13/第十三章 JSON 与 RPC 模式.md",
+   "size": 6024,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x5a62fb873a0832ebcdfe642c4e772c23d90463ff696b171e55d879756e061c89",
+   "updatedAt": 1792893359,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter14/第十四章 调试测试与可观测性.md",
+   "size": 13972,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x1348f4caa475ca24aa3e18b535012b022150dc90947e34bfcafd2bdce61dfa67",
+   "updatedAt": 1792893361,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter15/第十五章 综合案例 Repo Workflow Agent.md",
+   "size": 8605,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x70b09c52838c34370526613f04e3d574b324a9979d163b447674539649473687",
+   "updatedAt": 1792893364,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter16/第十六章 毕业设计.md",
+   "size": 11571,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xae7ed2081ae753e7f88e6be81f46c50d3b34684ba8c2f1f59d2d747be6359afc",
+   "updatedAt": 1792893366,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter2/第二章 Coding Agent 发展脉络.md",
+   "size": 6118,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x92b850160408f31030923509b600456a509b8814604b5f3d5a1396d8519ea336",
+   "updatedAt": 1792893369,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter3/第三章 Pi 生态与安装配置.md",
+   "size": 6147,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xcf19077942c72ed043b74ee4d2d4dbbd28dd9d5388aee9a0d9d703a22df6af51",
+   "updatedAt": 1792893372,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter4/第四章 第一个 Pi Session.md",
+   "size": 3885,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xee4514f731ca59c4b31b8ab11acd7d34385940bcbeac34ec3dd4322e729794c9",
+   "updatedAt": 1792893374,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter5/第五章 Agent Loop.md",
+   "size": 7369,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xbd36024e7a3f1a5e77fdd6f1af364e3c2bf0e3c64afd38f146a553fe095cf080",
+   "updatedAt": 1792893376,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter6/第六章 Context 工程.md",
+   "size": 6095,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x28575eeb480800fe354cacc8fc808b51a4a4c0a1b81f713e76f5cbec438736ac",
+   "updatedAt": 1792893379,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter7/第七章 Session Tree.md",
+   "size": 4756,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x15db41db9e4b233b6db7bd08538f1da34ddd67ddab74aefe8ebee943ff338cd5",
+   "updatedAt": 1792893382,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter8/第八章 Tools 与安全边界.md",
+   "size": 4819,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xc55ec07b5dce71466b606688e3f342298155459100bf64d2f653706a2595f5b1",
+   "updatedAt": 1792894828,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/chapter9/第九章 Extensions 实战.md",
+   "size": 7019,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x324ea2b6cc5997df7ae2afe60ff2f7209985c35656f50de55c8671946e9a1923",
+   "updatedAt": 1792894831,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/home.md",
+   "size": 7837,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x33847f7a67887219a484a7ada5e4266c0ac8d4f4661ac17d69287efde71137f4",
+   "updatedAt": 1792895460,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/superpowers/plans/2026-06-01-pi-agent-course.md",
+   "size": 5421,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x1a09c83c67fe1c12db618e92182183c214889af11717e155dc6edb5eff476b82",
+   "updatedAt": 1792895466,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/vendor/copy-code.min.js",
+   "size": 3635,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf1133b4ffab816a791a87aaf4484c35053c5accb85c84f8fa5e685a5d2ccd05c",
+   "updatedAt": 1792895469,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-23e0bf10/vendor/docsify.min.js",
+   "size": 96000,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x9123f808d3f6ad736b4a8f99944a611f87c5d4f9328030080a5c029ed5f450a5",
+   "updatedAt": 1792895480,
+   "chunks": 4,
+   "actualSha": "0xac85a2f5f4d78627fe1b4da0b1169d0beaab3af9e2eefae64435da289c9ea125",
+   "actualSize": 96000,
+   "status": "incomplete"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/Preface.md",
+   "size": 2425,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x70128596e8e0670eed2a94978905a71562cfdef8ae76c9c06e34c379606b421e",
+   "updatedAt": 1792912694,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/README.md",
+   "size": 7837,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x33847f7a67887219a484a7ada5e4266c0ac8d4f4661ac17d69287efde71137f4",
+   "updatedAt": 1792912701,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/_sidebar.md",
+   "size": 1760,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xd496f5a33ad1b4fd32030c20d97bcd0512bad6efc854e32e4333078ff5a58e87",
+   "updatedAt": 1792912704,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter1/第一章 初识 Pi Agent.md",
+   "size": 8424,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x6130050cc902571aa7615757ad99af7657d3c09e61f329d0350874d2ed52534c",
+   "updatedAt": 1792912707,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter10/第十章 Skills 与 Prompt Templates.md",
+   "size": 4566,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x08862d2c0e987e50cc95a50e502fa3f01cb3e48699e79354f323bd51d3aa8b4b",
+   "updatedAt": 1792912711,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter11/第十一章 Pi Packages.md",
+   "size": 5242,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x50a771a711b7d11ebd39f43dfd93d8464cc055fdf7a898dbc15d332ae165ba38",
+   "updatedAt": 1792912715,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter12/第十二章 SDK 实战.md",
+   "size": 5213,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x4a2b6c330b67b6fe6eaf8089c969e6d24fc2bc3da4eae1435c9e8fc19a2a0a0d",
+   "updatedAt": 1792912718,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter13/第十三章 JSON 与 RPC 模式.md",
+   "size": 6024,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x5a62fb873a0832ebcdfe642c4e772c23d90463ff696b171e55d879756e061c89",
+   "updatedAt": 1792912723,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter14/第十四章 调试测试与可观测性.md",
+   "size": 13972,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x1348f4caa475ca24aa3e18b535012b022150dc90947e34bfcafd2bdce61dfa67",
+   "updatedAt": 1792912729,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter15/第十五章 综合案例 Repo Workflow Agent.md",
+   "size": 8605,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x70b09c52838c34370526613f04e3d574b324a9979d163b447674539649473687",
+   "updatedAt": 1792912734,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter16/第十六章 毕业设计.md",
+   "size": 11571,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xae7ed2081ae753e7f88e6be81f46c50d3b34684ba8c2f1f59d2d747be6359afc",
+   "updatedAt": 1792912738,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter2/第二章 Coding Agent 发展脉络.md",
+   "size": 6118,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x92b850160408f31030923509b600456a509b8814604b5f3d5a1396d8519ea336",
+   "updatedAt": 1792912742,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter3/第三章 Pi 生态与安装配置.md",
+   "size": 6147,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xcf19077942c72ed043b74ee4d2d4dbbd28dd9d5388aee9a0d9d703a22df6af51",
+   "updatedAt": 1792912747,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter4/第四章 第一个 Pi Session.md",
+   "size": 3885,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xee4514f731ca59c4b31b8ab11acd7d34385940bcbeac34ec3dd4322e729794c9",
+   "updatedAt": 1792912750,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter5/第五章 Agent Loop.md",
+   "size": 7369,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xbd36024e7a3f1a5e77fdd6f1af364e3c2bf0e3c64afd38f146a553fe095cf080",
+   "updatedAt": 1792912757,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter6/第六章 Context 工程.md",
+   "size": 6095,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x28575eeb480800fe354cacc8fc808b51a4a4c0a1b81f713e76f5cbec438736ac",
+   "updatedAt": 1792912761,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter7/第七章 Session Tree.md",
+   "size": 4756,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x15db41db9e4b233b6db7bd08538f1da34ddd67ddab74aefe8ebee943ff338cd5",
+   "updatedAt": 1792912764,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter8/第八章 Tools 与安全边界.md",
+   "size": 4819,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xc55ec07b5dce71466b606688e3f342298155459100bf64d2f653706a2595f5b1",
+   "updatedAt": 1792912769,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/chapter9/第九章 Extensions 实战.md",
+   "size": 7019,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x324ea2b6cc5997df7ae2afe60ff2f7209985c35656f50de55c8671946e9a1923",
+   "updatedAt": 1792912774,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/home.md",
+   "size": 7837,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x33847f7a67887219a484a7ada5e4266c0ac8d4f4661ac17d69287efde71137f4",
+   "updatedAt": 1792912779,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/superpowers/plans/2026-06-01-pi-agent-course.md",
+   "size": 5421,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x1a09c83c67fe1c12db618e92182183c214889af11717e155dc6edb5eff476b82",
+   "updatedAt": 1792912782,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/vendor/docsify.min.js",
+   "size": 160920,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x9123f808d3f6ad736b4a8f99944a611f87c5d4f9328030080a5c029ed5f450a5",
+   "updatedAt": 1792912804,
+   "chunks": 7,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-ea9084f6/vendor/vue.css",
+   "size": 12966,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x153f8a221cba65ab9c4bcfabe97f692e7539c54572d8b75262e924bee7ab6feb",
+   "updatedAt": 1792912809,
+   "chunks": 1,
+   "actualSha": "0x153f8a221cba65ab9c4bcfabe97f692e7539c54572d8b75262e924bee7ab6feb",
+   "actualSize": 12966,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/Preface.md",
+   "size": 2425,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x70128596e8e0670eed2a94978905a71562cfdef8ae76c9c06e34c379606b421e",
+   "updatedAt": 1792921395,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/README.md",
+   "size": 7837,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x33847f7a67887219a484a7ada5e4266c0ac8d4f4661ac17d69287efde71137f4",
+   "updatedAt": 1792921399,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/_sidebar.md",
+   "size": 1760,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xd496f5a33ad1b4fd32030c20d97bcd0512bad6efc854e32e4333078ff5a58e87",
+   "updatedAt": 1792921402,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter1/第一章 初识 Pi Agent.md",
+   "size": 8424,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x6130050cc902571aa7615757ad99af7657d3c09e61f329d0350874d2ed52534c",
+   "updatedAt": 1792921405,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter10/第十章 Skills 与 Prompt Templates.md",
+   "size": 4566,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x08862d2c0e987e50cc95a50e502fa3f01cb3e48699e79354f323bd51d3aa8b4b",
+   "updatedAt": 1792921409,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter11/第十一章 Pi Packages.md",
+   "size": 5242,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x50a771a711b7d11ebd39f43dfd93d8464cc055fdf7a898dbc15d332ae165ba38",
+   "updatedAt": 1792921412,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter12/第十二章 SDK 实战.md",
+   "size": 5213,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x4a2b6c330b67b6fe6eaf8089c969e6d24fc2bc3da4eae1435c9e8fc19a2a0a0d",
+   "updatedAt": 1792921415,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter13/第十三章 JSON 与 RPC 模式.md",
+   "size": 6024,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x5a62fb873a0832ebcdfe642c4e772c23d90463ff696b171e55d879756e061c89",
+   "updatedAt": 1792921419,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter14/第十四章 调试测试与可观测性.md",
+   "size": 13972,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x1348f4caa475ca24aa3e18b535012b022150dc90947e34bfcafd2bdce61dfa67",
+   "updatedAt": 1792921422,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter15/第十五章 综合案例 Repo Workflow Agent.md",
+   "size": 8605,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x70b09c52838c34370526613f04e3d574b324a9979d163b447674539649473687",
+   "updatedAt": 1792921425,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter16/第十六章 毕业设计.md",
+   "size": 11571,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xae7ed2081ae753e7f88e6be81f46c50d3b34684ba8c2f1f59d2d747be6359afc",
+   "updatedAt": 1792921428,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter2/第二章 Coding Agent 发展脉络.md",
+   "size": 6118,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x92b850160408f31030923509b600456a509b8814604b5f3d5a1396d8519ea336",
+   "updatedAt": 1792921432,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter3/第三章 Pi 生态与安装配置.md",
+   "size": 6147,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xcf19077942c72ed043b74ee4d2d4dbbd28dd9d5388aee9a0d9d703a22df6af51",
+   "updatedAt": 1792921438,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter4/第四章 第一个 Pi Session.md",
+   "size": 3885,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xee4514f731ca59c4b31b8ab11acd7d34385940bcbeac34ec3dd4322e729794c9",
+   "updatedAt": 1792921441,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter5/第五章 Agent Loop.md",
+   "size": 7369,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xbd36024e7a3f1a5e77fdd6f1af364e3c2bf0e3c64afd38f146a553fe095cf080",
+   "updatedAt": 1792921445,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter6/第六章 Context 工程.md",
+   "size": 6095,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x28575eeb480800fe354cacc8fc808b51a4a4c0a1b81f713e76f5cbec438736ac",
+   "updatedAt": 1792921448,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter7/第七章 Session Tree.md",
+   "size": 4756,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x15db41db9e4b233b6db7bd08538f1da34ddd67ddab74aefe8ebee943ff338cd5",
+   "updatedAt": 1792921451,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter8/第八章 Tools 与安全边界.md",
+   "size": 4819,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xc55ec07b5dce71466b606688e3f342298155459100bf64d2f653706a2595f5b1",
+   "updatedAt": 1792921455,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/chapter9/第九章 Extensions 实战.md",
+   "size": 7019,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x324ea2b6cc5997df7ae2afe60ff2f7209985c35656f50de55c8671946e9a1923",
+   "updatedAt": 1792921458,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/home.md",
+   "size": 7837,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x33847f7a67887219a484a7ada5e4266c0ac8d4f4661ac17d69287efde71137f4",
+   "updatedAt": 1792921461,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/superpowers/plans/2026-06-01-pi-agent-course.md",
+   "size": 5421,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x1a09c83c67fe1c12db618e92182183c214889af11717e155dc6edb5eff476b82",
+   "updatedAt": 1792921465,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/vendor/docsify.min.js",
+   "size": 160920,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x9123f808d3f6ad736b4a8f99944a611f87c5d4f9328030080a5c029ed5f450a5",
+   "updatedAt": 1792921486,
+   "chunks": 7,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-bffc6691/vendor/vue.css",
+   "size": 12966,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x153f8a221cba65ab9c4bcfabe97f692e7539c54572d8b75262e924bee7ab6feb",
+   "updatedAt": 1792921491,
+   "chunks": 1,
+   "actualSha": "0x153f8a221cba65ab9c4bcfabe97f692e7539c54572d8b75262e924bee7ab6feb",
+   "actualSize": 12966,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/Preface.html",
+   "size": 6214,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x5aac9eb6d7fb9546386d401250b0dca8f6302e01f436b401cfba36c27c6b60c7",
+   "updatedAt": 1792923183,
+   "chunks": 1,
+   "actualSha": "0x5aac9eb6d7fb9546386d401250b0dca8f6302e01f436b401cfba36c27c6b60c7",
+   "actualSize": 6214,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/README.html",
+   "size": 12637,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x829dd19c3e7fff26ebf5e742775c87f7da2ebe66caf4f79b5d579ca3345e3fc1",
+   "updatedAt": 1792923186,
+   "chunks": 1,
+   "actualSha": "0x829dd19c3e7fff26ebf5e742775c87f7da2ebe66caf4f79b5d579ca3345e3fc1",
+   "actualSize": 12637,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/assets.css",
+   "size": 2013,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x2c39acc0e8f818b385772e929e805c525349c43dc9508a8945187ce28c3038cf",
+   "updatedAt": 1792923189,
+   "chunks": 1,
+   "actualSha": "0x2c39acc0e8f818b385772e929e805c525349c43dc9508a8945187ce28c3038cf",
+   "actualSize": 2013,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter1/第一章 初识 Pi Agent.html",
+   "size": 13052,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x7f002d46903be4279bbb1c946e608de7ccd58d8316223a1af60f8b51463e958e",
+   "updatedAt": 1792923192,
+   "chunks": 1,
+   "actualSha": "0x7f002d46903be4279bbb1c946e608de7ccd58d8316223a1af60f8b51463e958e",
+   "actualSize": 13052,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter10/第十章 Skills 与 Prompt Templates.html",
+   "size": 9038,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x319882e5f5e38496623a590fad335136eff9436c1dd16ba145144b51f3d170fb",
+   "updatedAt": 1792923195,
+   "chunks": 1,
+   "actualSha": "0x319882e5f5e38496623a590fad335136eff9436c1dd16ba145144b51f3d170fb",
+   "actualSize": 9038,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter11/第十一章 Pi Packages.html",
+   "size": 9775,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x66f8764ce80f52f847b0a1a262229f8ab3dc789370ae8e08dbdbe95038493a3c",
+   "updatedAt": 1792923199,
+   "chunks": 1,
+   "actualSha": "0x66f8764ce80f52f847b0a1a262229f8ab3dc789370ae8e08dbdbe95038493a3c",
+   "actualSize": 9775,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter12/第十二章 SDK 实战.html",
+   "size": 9672,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xddb54526c72d91a406f63059b64089a56795d9cd0ac39882e5c05d18527fd634",
+   "updatedAt": 1792923202,
+   "chunks": 1,
+   "actualSha": "0xddb54526c72d91a406f63059b64089a56795d9cd0ac39882e5c05d18527fd634",
+   "actualSize": 9672,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter13/第十三章 JSON 与 RPC 模式.html",
+   "size": 11065,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xf90837848b9c7ffef3591c777fce4d883132e811b3f869fa22f92163870637a3",
+   "updatedAt": 1792923206,
+   "chunks": 1,
+   "actualSha": "0xf90837848b9c7ffef3591c777fce4d883132e811b3f869fa22f92163870637a3",
+   "actualSize": 11065,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter14/第十四章 调试测试与可观测性.html",
+   "size": 19954,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x6be2c1cfac9b679209df0d3c2925c93990ce2554fc43872d20218398a65530c8",
+   "updatedAt": 1792923209,
+   "chunks": 1,
+   "actualSha": "0x6be2c1cfac9b679209df0d3c2925c93990ce2554fc43872d20218398a65530c8",
+   "actualSize": 19954,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter15/第十五章 综合案例 Repo Workflow Agent.html",
+   "size": 13761,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xbf7927fd2f9f99dbc3604fe9c981f8242df693453cb467d6a9009691c6c10e3a",
+   "updatedAt": 1792923212,
+   "chunks": 1,
+   "actualSha": "0xbf7927fd2f9f99dbc3604fe9c981f8242df693453cb467d6a9009691c6c10e3a",
+   "actualSize": 13761,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter16/第十六章 毕业设计.html",
+   "size": 16580,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xfaa87e96ed4e9ca429f538a80de4fb25029af55d79dba18c94e468e5eeb95076",
+   "updatedAt": 1792923216,
+   "chunks": 1,
+   "actualSha": "0xfaa87e96ed4e9ca429f538a80de4fb25029af55d79dba18c94e468e5eeb95076",
+   "actualSize": 16580,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter2/第二章 Coding Agent 发展脉络.html",
+   "size": 10529,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xc9348661715605bd822d67f39af3d9ea78420774c82588de618cccd0be1b4b22",
+   "updatedAt": 1792923220,
+   "chunks": 1,
+   "actualSha": "0xc9348661715605bd822d67f39af3d9ea78420774c82588de618cccd0be1b4b22",
+   "actualSize": 10529,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter3/第三章 Pi 生态与安装配置.html",
+   "size": 11175,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xa07a1db7398d6f5e60766831b6a7bed9102896ac367da99a87dc94567bac16d7",
+   "updatedAt": 1792923223,
+   "chunks": 1,
+   "actualSha": "0xa07a1db7398d6f5e60766831b6a7bed9102896ac367da99a87dc94567bac16d7",
+   "actualSize": 11175,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter4/第四章 第一个 Pi Session.html",
+   "size": 8610,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x1272ef35978493f3c744133eaa1a598f5a935441899ee8d7ae0133016005c64b",
+   "updatedAt": 1792923226,
+   "chunks": 1,
+   "actualSha": "0x1272ef35978493f3c744133eaa1a598f5a935441899ee8d7ae0133016005c64b",
+   "actualSize": 8610,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter5/第五章 Agent Loop.html",
+   "size": 12127,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x3fde754f909e77134622dca676f26f841b2989c07aa7a17afb36a4a2839074b9",
+   "updatedAt": 1792923229,
+   "chunks": 1,
+   "actualSha": "0x3fde754f909e77134622dca676f26f841b2989c07aa7a17afb36a4a2839074b9",
+   "actualSize": 12127,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter6/第六章 Context 工程.html",
+   "size": 10703,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x9f61c6204b84a00ce3490e1d1fa6c230a8a84e1186af7efca114b9fc02b9a6b3",
+   "updatedAt": 1792923235,
+   "chunks": 1,
+   "actualSha": "0x9f61c6204b84a00ce3490e1d1fa6c230a8a84e1186af7efca114b9fc02b9a6b3",
+   "actualSize": 10703,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter7/第七章 Session Tree.html",
+   "size": 9393,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x1e7f82db662ac181b795eb27fe6e8fd8fc2232e1c7ed871c5d56198bbfbd9904",
+   "updatedAt": 1792923239,
+   "chunks": 1,
+   "actualSha": "0x1e7f82db662ac181b795eb27fe6e8fd8fc2232e1c7ed871c5d56198bbfbd9904",
+   "actualSize": 9393,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter8/第八章 Tools 与安全边界.html",
+   "size": 9388,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xbc2ee619e4e2b88d6c6dd8d970bc68437337a42fd38378c3f46d18daf48525ae",
+   "updatedAt": 1792923242,
+   "chunks": 1,
+   "actualSha": "0xbc2ee619e4e2b88d6c6dd8d970bc68437337a42fd38378c3f46d18daf48525ae",
+   "actualSize": 9388,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/chapter9/第九章 Extensions 实战.html",
+   "size": 11957,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x7147da2df61d835b3d6b0e6f9f4e85f9053a51b456778eb4395eab4850bed45f",
+   "updatedAt": 1792923247,
+   "chunks": 1,
+   "actualSha": "0x7147da2df61d835b3d6b0e6f9f4e85f9053a51b456778eb4395eab4850bed45f",
+   "actualSize": 11957,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-5c7d99bd/home.html",
+   "size": 12597,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xff29768856ae6d037419a79b505517530cfaa4c94dc66cea4e0aae7e2c2f41b9",
+   "updatedAt": 1792923256,
+   "chunks": 1,
+   "actualSha": "0xff29768856ae6d037419a79b505517530cfaa4c94dc66cea4e0aae7e2c2f41b9",
+   "actualSize": 12597,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/Preface.html",
+   "size": 5542,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xcf159d9364908e36c05e73d654fa31f925670e09b6698cb49bc2d2c301ee92f4",
+   "updatedAt": 1792924277,
+   "chunks": 1,
+   "actualSha": "0xcf159d9364908e36c05e73d654fa31f925670e09b6698cb49bc2d2c301ee92f4",
+   "actualSize": 5542,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/README.html",
+   "size": 11318,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xad345146f9826dc4c5a66daed7fc272f527454a85759584bec40840271ca5405",
+   "updatedAt": 1792924281,
+   "chunks": 1,
+   "actualSha": "0xad345146f9826dc4c5a66daed7fc272f527454a85759584bec40840271ca5405",
+   "actualSize": 11318,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/assets.css",
+   "size": 2013,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x2c39acc0e8f818b385772e929e805c525349c43dc9508a8945187ce28c3038cf",
+   "updatedAt": 1792924285,
+   "chunks": 1,
+   "actualSha": "0x2c39acc0e8f818b385772e929e805c525349c43dc9508a8945187ce28c3038cf",
+   "actualSize": 2013,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter1/第一章 初识 Pi Agent.html",
+   "size": 12380,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x352da44acce37b05c54e70a76ed6562919760afa4b2f36a195b8eca7167d0586",
+   "updatedAt": 1792924289,
+   "chunks": 1,
+   "actualSha": "0x352da44acce37b05c54e70a76ed6562919760afa4b2f36a195b8eca7167d0586",
+   "actualSize": 12380,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter10/第十章 Skills 与 Prompt Templates.html",
+   "size": 8366,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x20517a1fd5fc9e278e452c9684671842f7bad3f69d872637befbc463befa900a",
+   "updatedAt": 1792924294,
+   "chunks": 1,
+   "actualSha": "0x20517a1fd5fc9e278e452c9684671842f7bad3f69d872637befbc463befa900a",
+   "actualSize": 8366,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter11/第十一章 Pi Packages.html",
+   "size": 9103,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x6122f54f04537a8b8930a36872befc3c59e5f746c20cb825be3fd96f34f69b6a",
+   "updatedAt": 1792924298,
+   "chunks": 1,
+   "actualSha": "0x6122f54f04537a8b8930a36872befc3c59e5f746c20cb825be3fd96f34f69b6a",
+   "actualSize": 9103,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter12/第十二章 SDK 实战.html",
+   "size": 9000,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x3917ee4fd21477077ac1ce09e3f88794c6eae9716f5378af762b2c9aef2ed6fc",
+   "updatedAt": 1792924301,
+   "chunks": 1,
+   "actualSha": "0x3917ee4fd21477077ac1ce09e3f88794c6eae9716f5378af762b2c9aef2ed6fc",
+   "actualSize": 9000,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter13/第十三章 JSON 与 RPC 模式.html",
+   "size": 10393,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x31e13439af4bd35c467d747a4d5fa364603ff0fd517d34caf99956a81adf1e88",
+   "updatedAt": 1792924305,
+   "chunks": 1,
+   "actualSha": "0x31e13439af4bd35c467d747a4d5fa364603ff0fd517d34caf99956a81adf1e88",
+   "actualSize": 10393,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter14/第十四章 调试测试与可观测性.html",
+   "size": 19282,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xbf8216ae657a94e3cb0d8488fc3727d04ae384c108f7a1dd3d257a3df96bfe19",
+   "updatedAt": 1792924309,
+   "chunks": 1,
+   "actualSha": "0xbf8216ae657a94e3cb0d8488fc3727d04ae384c108f7a1dd3d257a3df96bfe19",
+   "actualSize": 19282,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter15/第十五章 综合案例 Repo Workflow Agent.html",
+   "size": 13089,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x24b81db6cb789d1674100615cb4d783d65a13c232afc1b797dd56234f7b78bbc",
+   "updatedAt": 1792924313,
+   "chunks": 1,
+   "actualSha": "0x24b81db6cb789d1674100615cb4d783d65a13c232afc1b797dd56234f7b78bbc",
+   "actualSize": 13089,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter16/第十六章 毕业设计.html",
+   "size": 15908,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x603fab082109475112e472c2dff2d330c57d35e090fc5f3336db353bddb1e5c9",
+   "updatedAt": 1792924318,
+   "chunks": 1,
+   "actualSha": "0x603fab082109475112e472c2dff2d330c57d35e090fc5f3336db353bddb1e5c9",
+   "actualSize": 15908,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter2/第二章 Coding Agent 发展脉络.html",
+   "size": 9857,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x01037234b885a49581769d36cc0589e6d240609ecfad338511e6aa19d7923fc2",
+   "updatedAt": 1792924323,
+   "chunks": 1,
+   "actualSha": "0x01037234b885a49581769d36cc0589e6d240609ecfad338511e6aa19d7923fc2",
+   "actualSize": 9857,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter3/第三章 Pi 生态与安装配置.html",
+   "size": 10503,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xfd5fe10e9a8ec250ac5859b7cc87bec4c8dda76d036c0a11372f0870b6cbf3a3",
+   "updatedAt": 1792924327,
+   "chunks": 1,
+   "actualSha": "0xfd5fe10e9a8ec250ac5859b7cc87bec4c8dda76d036c0a11372f0870b6cbf3a3",
+   "actualSize": 10503,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter4/第四章 第一个 Pi Session.html",
+   "size": 7938,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x57d4ad07dc3fbb46558643ace3aa2e72a8c2e4cd01cc29ea03c192e0755571b0",
+   "updatedAt": 1792924331,
+   "chunks": 1,
+   "actualSha": "0x57d4ad07dc3fbb46558643ace3aa2e72a8c2e4cd01cc29ea03c192e0755571b0",
+   "actualSize": 7938,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter5/第五章 Agent Loop.html",
+   "size": 11455,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x6c916f699e80e1e030401b4b13e6c9decfeb5570f7eea98829de4d0f027fbd10",
+   "updatedAt": 1792924336,
+   "chunks": 1,
+   "actualSha": "0x6c916f699e80e1e030401b4b13e6c9decfeb5570f7eea98829de4d0f027fbd10",
+   "actualSize": 11455,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter6/第六章 Context 工程.html",
+   "size": 10031,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x62cf3d7a79107101efe2d7653f3773b4461fd734182c819b11a26ca30c810a09",
+   "updatedAt": 1792924340,
+   "chunks": 1,
+   "actualSha": "0x62cf3d7a79107101efe2d7653f3773b4461fd734182c819b11a26ca30c810a09",
+   "actualSize": 10031,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter7/第七章 Session Tree.html",
+   "size": 8721,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xb6ac4580c80c3f5b037e3ca98eb4dd21e160356d6e153d9afe7ea03690f178ed",
+   "updatedAt": 1792924344,
+   "chunks": 1,
+   "actualSha": "0xb6ac4580c80c3f5b037e3ca98eb4dd21e160356d6e153d9afe7ea03690f178ed",
+   "actualSize": 8721,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter8/第八章 Tools 与安全边界.html",
+   "size": 8716,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xc1cd3eb651174c4807d8ec9e0937886f0d552a3fbfcaac6ce2d23c08314a66cb",
+   "updatedAt": 1792924347,
+   "chunks": 1,
+   "actualSha": "0xc1cd3eb651174c4807d8ec9e0937886f0d552a3fbfcaac6ce2d23c08314a66cb",
+   "actualSize": 8716,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/chapter9/第九章 Extensions 实战.html",
+   "size": 11285,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x1245d6161801880dd0892b32853411918f73c815aa9cee3ebf7c10826be8b29c",
+   "updatedAt": 1792924351,
+   "chunks": 1,
+   "actualSha": "0x1245d6161801880dd0892b32853411918f73c815aa9cee3ebf7c10826be8b29c",
+   "actualSize": 11285,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-2f2af846/home.html",
+   "size": 11278,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x27760341f9790326e2f685eeb6bf198ae765c9248a5ac3e2da2a4acb9701c8b7",
+   "updatedAt": 1792924355,
+   "chunks": 1,
+   "actualSha": "0x27760341f9790326e2f685eeb6bf198ae765c9248a5ac3e2da2a4acb9701c8b7",
+   "actualSize": 11278,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/Preface.html",
+   "size": 5542,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xcf159d9364908e36c05e73d654fa31f925670e09b6698cb49bc2d2c301ee92f4",
+   "updatedAt": 1792925387,
+   "chunks": 1,
+   "actualSha": "0xcf159d9364908e36c05e73d654fa31f925670e09b6698cb49bc2d2c301ee92f4",
+   "actualSize": 5542,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/README.html",
+   "size": 11318,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xad345146f9826dc4c5a66daed7fc272f527454a85759584bec40840271ca5405",
+   "updatedAt": 1792925390,
+   "chunks": 1,
+   "actualSha": "0xad345146f9826dc4c5a66daed7fc272f527454a85759584bec40840271ca5405",
+   "actualSize": 11318,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/assets.css",
+   "size": 2013,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x2c39acc0e8f818b385772e929e805c525349c43dc9508a8945187ce28c3038cf",
+   "updatedAt": 1792925393,
+   "chunks": 1,
+   "actualSha": "0x2c39acc0e8f818b385772e929e805c525349c43dc9508a8945187ce28c3038cf",
+   "actualSize": 2013,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter1/第一章 初识 Pi Agent.html",
+   "size": 12401,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xe3eb93099447af5797e71e8679a8fe24e511b8b8f09ad782271e06182b264fee",
+   "updatedAt": 1792925396,
+   "chunks": 1,
+   "actualSha": "0xe3eb93099447af5797e71e8679a8fe24e511b8b8f09ad782271e06182b264fee",
+   "actualSize": 12401,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter10/第十章 Skills 与 Prompt Templates.html",
+   "size": 8387,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x379c625cd3b2493c593ef8d3502af3f80bcf3f47a1ef5bfc3e6ea79669dac283",
+   "updatedAt": 1792925402,
+   "chunks": 1,
+   "actualSha": "0x379c625cd3b2493c593ef8d3502af3f80bcf3f47a1ef5bfc3e6ea79669dac283",
+   "actualSize": 8387,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter11/第十一章 Pi Packages.html",
+   "size": 9124,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x769bc8fd84c375b172c79c1fc9f80c3750e5b9f4f9cbbef1450c1447fdb74c08",
+   "updatedAt": 1792925405,
+   "chunks": 1,
+   "actualSha": "0x769bc8fd84c375b172c79c1fc9f80c3750e5b9f4f9cbbef1450c1447fdb74c08",
+   "actualSize": 9124,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter12/第十二章 SDK 实战.html",
+   "size": 9021,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xcafa527b398611d13c4df034b60986c08f07e34cf8b7748f9db0bd117eff8484",
+   "updatedAt": 1792925411,
+   "chunks": 1,
+   "actualSha": "0xcafa527b398611d13c4df034b60986c08f07e34cf8b7748f9db0bd117eff8484",
+   "actualSize": 9021,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter13/第十三章 JSON 与 RPC 模式.html",
+   "size": 10414,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x537bb351c1a103fd5467412b760af28f84f49e5067f55855109bb0e1220763c6",
+   "updatedAt": 1792925414,
+   "chunks": 1,
+   "actualSha": "0x537bb351c1a103fd5467412b760af28f84f49e5067f55855109bb0e1220763c6",
+   "actualSize": 10414,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter14/第十四章 调试测试与可观测性.html",
+   "size": 19303,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x07ecfd9960072d48bd28c3b037f147ec7c572eaed2f4f780412cc6ba5c56735d",
+   "updatedAt": 1792925417,
+   "chunks": 1,
+   "actualSha": "0x07ecfd9960072d48bd28c3b037f147ec7c572eaed2f4f780412cc6ba5c56735d",
+   "actualSize": 19303,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter15/第十五章 综合案例 Repo Workflow Agent.html",
+   "size": 13110,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x801b3dd34ea66c21c1831129952a2f190f859a83d71e499312d7d4aa0cf70302",
+   "updatedAt": 1792925420,
+   "chunks": 1,
+   "actualSha": "0x801b3dd34ea66c21c1831129952a2f190f859a83d71e499312d7d4aa0cf70302",
+   "actualSize": 13110,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter16/第十六章 毕业设计.html",
+   "size": 15929,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xf8dcc0d026739c7b2b06f0ab8faf8691cfb7ff51854f34590cb6144ec5ea99b5",
+   "updatedAt": 1792925423,
+   "chunks": 1,
+   "actualSha": "0xf8dcc0d026739c7b2b06f0ab8faf8691cfb7ff51854f34590cb6144ec5ea99b5",
+   "actualSize": 15929,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter2/第二章 Coding Agent 发展脉络.html",
+   "size": 9878,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x916ff395133e80574641e1199660179b69c203a7765ab7cb21d911df1a7c091a",
+   "updatedAt": 1792925426,
+   "chunks": 1,
+   "actualSha": "0x916ff395133e80574641e1199660179b69c203a7765ab7cb21d911df1a7c091a",
+   "actualSize": 9878,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter3/第三章 Pi 生态与安装配置.html",
+   "size": 10524,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x85ad0dcd3af00019c993dc804c308c0a368e135bed36495ed4dffb965a7ae71d",
+   "updatedAt": 1792925432,
+   "chunks": 1,
+   "actualSha": "0x85ad0dcd3af00019c993dc804c308c0a368e135bed36495ed4dffb965a7ae71d",
+   "actualSize": 10524,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter4/第四章 第一个 Pi Session.html",
+   "size": 7959,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xd24ba9e3ce4953d46dbc17f9df4f63d45733130864ba3900a2e5d68c5b87912d",
+   "updatedAt": 1792925435,
+   "chunks": 1,
+   "actualSha": "0xd24ba9e3ce4953d46dbc17f9df4f63d45733130864ba3900a2e5d68c5b87912d",
+   "actualSize": 7959,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter5/第五章 Agent Loop.html",
+   "size": 11476,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x8e9bd7472c1512b9f86dc919f49ff5e7418e32b11e91d4c0e2e0d44fe6ccc7fe",
+   "updatedAt": 1792925438,
+   "chunks": 1,
+   "actualSha": "0x8e9bd7472c1512b9f86dc919f49ff5e7418e32b11e91d4c0e2e0d44fe6ccc7fe",
+   "actualSize": 11476,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter6/第六章 Context 工程.html",
+   "size": 10052,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x3657d55b14d8a0e8e7136937a223a63869fa50b8a33e6c21e3c4be97006db70c",
+   "updatedAt": 1792925441,
+   "chunks": 1,
+   "actualSha": "0x3657d55b14d8a0e8e7136937a223a63869fa50b8a33e6c21e3c4be97006db70c",
+   "actualSize": 10052,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter7/第七章 Session Tree.html",
+   "size": 8742,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xc7998d36dcbd5d3a9b84907f562197752ab435440066dcb9dd0b80efb31f5361",
+   "updatedAt": 1792925447,
+   "chunks": 1,
+   "actualSha": "0xc7998d36dcbd5d3a9b84907f562197752ab435440066dcb9dd0b80efb31f5361",
+   "actualSize": 8742,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter8/第八章 Tools 与安全边界.html",
+   "size": 8737,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x404dc7286a8a007abe9b667ab69c10f42703715b0f4b9c0e73ed503a3c12bb36",
+   "updatedAt": 1792925449,
+   "chunks": 1,
+   "actualSha": "0x404dc7286a8a007abe9b667ab69c10f42703715b0f4b9c0e73ed503a3c12bb36",
+   "actualSize": 8737,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/chapter9/第九章 Extensions 实战.html",
+   "size": 11306,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x6cf2519f6b5efb565830ea20b4625b7c6d40a7f1f2d878e473e7099cc2cc1ec6",
+   "updatedAt": 1792925452,
+   "chunks": 1,
+   "actualSha": "0x6cf2519f6b5efb565830ea20b4625b7c6d40a7f1f2d878e473e7099cc2cc1ec6",
+   "actualSize": 11306,
+   "status": "ok"
+  },
+  {
+   "path": "releases/r-bb49d8168acb-0b08cd19/home.html",
+   "size": 11278,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x27760341f9790326e2f685eeb6bf198ae765c9248a5ac3e2da2a4acb9701c8b7",
+   "updatedAt": 1792925455,
+   "chunks": 1,
+   "actualSha": "0x27760341f9790326e2f685eeb6bf198ae765c9248a5ac3e2da2a4acb9701c8b7",
+   "actualSize": 11278,
+   "status": "ok"
+  },
+  {
+   "path": "records/f54c21c2fe3065b9091da5420e0f9b8b1e07262a7a58893ec54b08662777e4c7.json",
+   "size": 238,
+   "type": "application/json",
+   "sha": "0xf54c21c2fe3065b9091da5420e0f9b8b1e07262a7a58893ec54b08662777e4c7",
+   "updatedAt": 1794536657,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "records/7b017ac4da362d17d7e326909e26f169cffc0c4366914c53dcd7a3df6292d7c3.json",
+   "size": 1681,
+   "type": "application/json",
+   "sha": "0x7b017ac4da362d17d7e326909e26f169cffc0c4366914c53dcd7a3df6292d7c3",
+   "updatedAt": 1795073638,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "records/834883884cfabb6dffb662589c43ec180c5efcd013455f0575fcd7ac47b788dd.json",
+   "size": 618,
+   "type": "application/json",
+   "sha": "0x834883884cfabb6dffb662589c43ec180c5efcd013455f0575fcd7ac47b788dd",
+   "updatedAt": 1795074215,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "records/a31949aaa80342d3e2d12c042b3a7cf7c812a996ec22f010113eb4147b246483.json",
+   "size": 1753,
+   "type": "application/json",
+   "sha": "0xa31949aaa80342d3e2d12c042b3a7cf7c812a996ec22f010113eb4147b246483",
+   "updatedAt": 1795139019,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "records/4fdd3e5885ef1373ea1a107cfa75723a505df1b6f86163967a965ceea96f9251.json",
+   "size": 841,
+   "type": "application/json",
+   "sha": "0x4fdd3e5885ef1373ea1a107cfa75723a505df1b6f86163967a965ceea96f9251",
+   "updatedAt": 1795139019,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "records/766d15497b592bd45bf053d9b4fed128703e2f76c77185badc026fbcd8351b81.json",
+   "size": 903,
+   "type": "application/json",
+   "sha": "0x766d15497b592bd45bf053d9b4fed128703e2f76c77185badc026fbcd8351b81",
+   "updatedAt": 1795139019,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "snapshots/ce10f089b9ad1fd1f156cb3c6c5965db181a85c0abbe4a0438f608dfee43d2e7.json",
+   "size": 1894,
+   "type": "application/json",
+   "sha": "0xce10f089b9ad1fd1f156cb3c6c5965db181a85c0abbe4a0438f608dfee43d2e7",
+   "updatedAt": 1795139019,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "indices/d1a410b7dfc7be3954377ff48207211ef42dac37266223a7a67a6b1be566742a.json",
+   "size": 591,
+   "type": "application/json",
+   "sha": "0xd1a410b7dfc7be3954377ff48207211ef42dac37266223a7a67a6b1be566742a",
+   "updatedAt": 1795139019,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "manifest.json",
+   "size": 683,
+   "type": "application/json",
+   "sha": "0x74115b676833282ab9c85b8a0f1e5011d10600fbcf021c30972bf0c375cc26bb",
+   "updatedAt": 1795139019,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "RTX",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x5aa555bd6cc47b0745149ed5daae704d5497dae4d4eeb1d23f5749440e229d00"
+  }
+ ]
+}

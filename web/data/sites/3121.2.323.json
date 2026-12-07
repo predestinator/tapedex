@@ -1,0 +1,371 @@
+{
+ "name": "3121.2.323.tape",
+ "short": "3121.2.323",
+ "label": "#3121@2.323",
+ "cpu": 323,
+ "id": 3121,
+ "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+ "container": "0x8201845829200fe4e3a3384853b3cd3fffcf81fe",
+ "holder": "0xa70c8789c1a47d5d54f35b342166a07e3e63595e",
+ "active": false,
+ "paidVia": null,
+ "fallback": "index.html",
+ "files": 35,
+ "bytes": 438975,
+ "lastUpdated": 1792468383,
+ "firstUploaded": 1792466952,
+ "hasIndex": true,
+ "title": "FabVerse 芯宇宙",
+ "description": "",
+ "lang": "zh",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 35,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x204d0c4f69e1e16cb8ceb15ee6479fbde42b15cb7c8815963311c4f31858baf0",
+ "gateway": "https://3121-2-323.tapekit.org/",
+ "host": "3121-2-323",
+ "fileList": [
+  {
+   "path": "css/app.css",
+   "size": 19972,
+   "type": "text/css",
+   "sha": "0x78c6ad56ec98c181249701e19afac74430f85cd5670eebcc322b1718e25286a3",
+   "updatedAt": 1792466952,
+   "chunks": 1,
+   "actualSha": "0x78c6ad56ec98c181249701e19afac74430f85cd5670eebcc322b1718e25286a3",
+   "actualSize": 19972,
+   "status": "ok"
+  },
+  {
+   "path": "deweb-icon.png",
+   "size": 81434,
+   "type": "image/png",
+   "sha": "0x4730c32aee06c464cfb64efce4c933a2efc501569b898034c3ea588430e0c469",
+   "updatedAt": 1792467837,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "js/app.js",
+   "size": 10502,
+   "type": "text/javascript",
+   "sha": "0x574e169892e238af91c80a902587550ed1e43568e01c602ed3ed2d7caa7ee0a2",
+   "updatedAt": 1792467845,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/cards.js",
+   "size": 29573,
+   "type": "text/javascript",
+   "sha": "0x5a46676cc533f56e79f664ad629f7ab0023ed7368722791943a4e4643627c2bc",
+   "updatedAt": 1792467862,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "js/chain.js",
+   "size": 21275,
+   "type": "text/javascript",
+   "sha": "0x31b7a0897ea340707904e01ffa9cc1934bf0381623059a7265426c34242bb953",
+   "updatedAt": 1792467870,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/config.js",
+   "size": 2151,
+   "type": "text/javascript",
+   "sha": "0x452e4057753d0e8b1c5b69de0f0979d9d8fd927053e41e9210663aed01952733",
+   "updatedAt": 1792467877,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/drafts.js",
+   "size": 2067,
+   "type": "text/javascript",
+   "sha": "0x8255661f7b0563f5fa6122aed9fb78a56e346d2960c95edd0d8134688945ea38",
+   "updatedAt": 1792467884,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/hubs.js",
+   "size": 1383,
+   "type": "text/javascript",
+   "sha": "0xfc76b7866f81da2a828cb6060018611f98b4bd3c09387abf6cb3b4ccd5c98844",
+   "updatedAt": 1792467891,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/i18n.js",
+   "size": 5025,
+   "type": "text/javascript",
+   "sha": "0x19d44e8d9159858c97ab6e2766b69565612c120ad07f260bf30ca300ff477ee6",
+   "updatedAt": 1792467898,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/keccak.js",
+   "size": 4471,
+   "type": "text/javascript",
+   "sha": "0x7925accc91a3a8fd970aa4d57dedfb388c9fdfc1e83a7415280c2ae9b04c1490",
+   "updatedAt": 1792467907,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/meta.js",
+   "size": 6791,
+   "type": "text/javascript",
+   "sha": "0x5fc7ab974aa2618091ce26c50386a02fab7a0f3051eb92a3ac99450ad2e25e75",
+   "updatedAt": 1792467917,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/sched.js",
+   "size": 13342,
+   "type": "text/javascript",
+   "sha": "0xb1c8e5aca6b6da91ceb6ec274fa9de5f9476130b5d6b7bbcb938bccc7a58408f",
+   "updatedAt": 1792468036,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/selectors.js",
+   "size": 5118,
+   "type": "text/javascript",
+   "sha": "0xd82e300cc6516b8c5ba7f9444b8c37367b0e55919687dc06cea05687b7ac289a",
+   "updatedAt": 1792468044,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/share.js",
+   "size": 7440,
+   "type": "text/javascript",
+   "sha": "0x7fb1864f0435ae6baadb37df8e436e8e3f54581ec87c3ef76fd7f44c625515b6",
+   "updatedAt": 1792468053,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/shot.js",
+   "size": 8895,
+   "type": "text/javascript",
+   "sha": "0xab43b55e60f3c6c165b7e5e06bd9f4f6d5c5daae5927e4213536b821b1631ce5",
+   "updatedAt": 1792468106,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/bottles.js",
+   "size": 11398,
+   "type": "text/javascript",
+   "sha": "0x81cd26ee95a33c0128dd88e9460530e68cdaf8479dc66772dc881855e1b8ee3e",
+   "updatedAt": 1792468114,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/burn.js",
+   "size": 15458,
+   "type": "text/javascript",
+   "sha": "0x9f2eed8d8be4a6e298b477eec7c70ed16258653b42f6ba96540cae4466dcd53d",
+   "updatedAt": 1792468154,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/capsules.js",
+   "size": 17813,
+   "type": "text/javascript",
+   "sha": "0x8a91759c1f0991cc74588d4d2a864179d95e292b722af1c7a9b62ddbb3691265",
+   "updatedAt": 1792468174,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/dm.js",
+   "size": 2389,
+   "type": "text/javascript",
+   "sha": "0x8a922a2a252501028169f4ba9444624ca574a3c548b2d70386a65e4f3b1c2af6",
+   "updatedAt": 1792468185,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/drafts.js",
+   "size": 4034,
+   "type": "text/javascript",
+   "sha": "0x51c2bdc2b4336d1f07afc8607bc88c3dc478aa1a12d3beaa3fa854c9c0d614c5",
+   "updatedAt": 1792468198,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/favs.js",
+   "size": 2826,
+   "type": "text/javascript",
+   "sha": "0xd80f686ea8cf4f32638906b5f6831c8a27000b05a3d4ff3f183c0e6a5e132742",
+   "updatedAt": 1792468208,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/feed.js",
+   "size": 23261,
+   "type": "text/javascript",
+   "sha": "0x5c9c41c423e21b6650146a01ea577bcd727e46876a827f0025a6ae7946caa5a8",
+   "updatedAt": 1792468216,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/market.js",
+   "size": 14181,
+   "type": "text/javascript",
+   "sha": "0x81cf40f42df5c59d5b1c1dddfcf43cfc0952dfc3b74fae744df0764adca7f183",
+   "updatedAt": 1792468238,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/notify.js",
+   "size": 11920,
+   "type": "text/javascript",
+   "sha": "0x03b19c1f9b22c3b654596c4bf7b2b349c8957acb7829d721f2c2fe7d1206107a",
+   "updatedAt": 1792468264,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/post.js",
+   "size": 1966,
+   "type": "text/javascript",
+   "sha": "0xa4afe46664815847e5273fee1f732275280fce1f8566a23230b9a6386369080d",
+   "updatedAt": 1792468287,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/predictions.js",
+   "size": 14131,
+   "type": "text/javascript",
+   "sha": "0x2b6d5c1bb3eceee39b04193f348889a32b773541b57355371aa144b5eb81ae0c",
+   "updatedAt": 1792468296,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/profile.js",
+   "size": 11460,
+   "type": "text/javascript",
+   "sha": "0xf00a7cb5ccea0088d7ed5d72d088bbaf60aeeb6944fc8722626fefab66a59a11",
+   "updatedAt": 1792468305,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/redpacket.js",
+   "size": 17872,
+   "type": "text/javascript",
+   "sha": "0xb202e63595a98a40910bfcb4c521c293f3b2eb318a74a5ddbeee8ae561ecc7c3",
+   "updatedAt": 1792468321,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/search.js",
+   "size": 10197,
+   "type": "text/javascript",
+   "sha": "0x3903676ecbbf6ce0e230311a3940d96d86d2815da6cd43bb5fa4aac80da74cae",
+   "updatedAt": 1792468328,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/settings.js",
+   "size": 17614,
+   "type": "text/javascript",
+   "sha": "0x804b4c43c04235de3168f5f82b2217d3679794a31e941ed0312615ec0f553018",
+   "updatedAt": 1792468335,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/wishes.js",
+   "size": 13413,
+   "type": "text/javascript",
+   "sha": "0xdb6f65862335c1dd781a48d116cad1b4800be254d5abf74fb57f02e97f1bd8f5",
+   "updatedAt": 1792468349,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/tabs/witnesses.js",
+   "size": 9717,
+   "type": "text/javascript",
+   "sha": "0x676dfc50a514e3e2b7499e7589913752001bc029e2e184cdc7d79b3413f2cacc",
+   "updatedAt": 1792468360,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/ui.js",
+   "size": 6693,
+   "type": "text/javascript",
+   "sha": "0xbb43c919cb6909b00650147ccc4f2e2bc82be17efa9df2c6d35650b9cff37f67",
+   "updatedAt": 1792468367,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "js/users.js",
+   "size": 9502,
+   "type": "text/javascript",
+   "sha": "0xeab084b08391fea36f4f32a4164c442a840f14965a8340da16acb6a4ad58d6bd",
+   "updatedAt": 1792468376,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 3691,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xd370735ea9141251f95b63cecad1bb03eead21c5b783fe09479a5c2516ea7cba",
+   "updatedAt": 1792468383,
+   "chunks": 1,
+   "actualSha": "0xd370735ea9141251f95b63cecad1bb03eead21c5b783fe09479a5c2516ea7cba",
+   "actualSize": 3691,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "FAB-Genisis",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x204d0c4f69e1e16cb8ceb15ee6479fbde42b15cb7c8815963311c4f31858baf0"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "name": "1415.2.265.tape",
+ "short": "1415.2.265",
+ "label": "#1415@2.265",
+ "cpu": 265,
+ "id": 1415,
+ "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+ "container": "0x8bf283dc779f61c7192ef89280af2cc60d24b95d",
+ "holder": "0x8cad7753411ac6e734d113c82a5ac67219ad6732",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 7,
+ "bytes": 347065,
+ "lastUpdated": 1796365976,
+ "firstUploaded": 1795940322,
+ "hasIndex": true,
+ "title": "YouTape｜开源去中心化影视系统",
+ "description": "YouTape 是基于 DeWEB 和 TapeRelay 的开源去中心化影视系统。观众无需注册或连接钱包即可观看。",
+ "lang": "zh-cn",
+ "services": [
+  "taperelay"
+ ],
+ "pure": false,
+ "external": [
+  "fonts.googleapis.com"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 7,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xc0b268481dd25b07cf4cfc898db01d6508b5a58bf4f99d0924d52d0447e8acba",
+ "gateway": "https://1415-2-265.tapekit.org/",
+ "host": "1415-2-265",
+ "fileList": [
+  {
+   "path": ".well-known/taperelay.json",
+   "size": 311,
+   "type": "application/json",
+   "sha": "0xe19d78fcb35c6d45f58f9cde8062de6e114f70be3a068aa7dd3af3d0e1cd2e0a",
+   "updatedAt": 1795940322,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "app.js",
+   "size": 60032,
+   "type": "text/javascript",
+   "sha": "0x404c5a630b951013d7c52f60bdd838c9693edc6b429eece8fa7049a1a221163c",
+   "updatedAt": 1796027036,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "style.css",
+   "size": 23409,
+   "type": "text/css",
+   "sha": "0x4b703c76e28f1e24cc37f3674dd0579df49bfc3f82b14521224fa7459ce30ea8",
+   "updatedAt": 1795942269,
+   "chunks": 1,
+   "actualSha": "0x4b703c76e28f1e24cc37f3674dd0579df49bfc3f82b14521224fa7459ce30ea8",
+   "actualSize": 23409,
+   "status": "ok"
+  },
+  {
+   "path": "sdk.bundle.js",
+   "size": 245188,
+   "type": "text/javascript",
+   "sha": "0x335d0417a0cd647e4079c91df5d6d03345b716a9663d9a62d6f3995030679b12",
+   "updatedAt": 1795942429,
+   "chunks": 11,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 3620,
+   "type": "text/html",
+   "sha": "0xe1153de10136b32bbae29e4e1ff58d70baff921ec0a4114403cdb3a0bc89cadf",
+   "updatedAt": 1796027039,
+   "chunks": 1,
+   "actualSha": "0xe1153de10136b32bbae29e4e1ff58d70baff921ec0a4114403cdb3a0bc89cadf",
+   "actualSize": 3620,
+   "status": "ok"
+  },
+  {
+   "path": "site-config.json",
+   "size": 61,
+   "type": "application/json",
+   "sha": "0xad6d148ff3a66a1dcc96cdba6385e62d826c72eb14e6b3b14c5a1dab6a71588c",
+   "updatedAt": 1795942445,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "catalog.json",
+   "size": 14444,
+   "type": "application/json",
+   "sha": "0x929b0e6a245611f0ebfa4ec8146f56c6d2161c25f8be48bb186ea3f10a7a8885",
+   "updatedAt": 1796365976,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TAPELIQUID",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xc0b268481dd25b07cf4cfc898db01d6508b5a58bf4f99d0924d52d0447e8acba"
+  }
+ ]
+}

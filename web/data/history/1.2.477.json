@@ -1,0 +1,22 @@
+[
+ {
+  "kind": "changed",
+  "block": 77847263,
+  "at": 1796616299,
+  "manifest": "0x3af6ae7ae202c0f4dba92c11f9f55056afcbcc2615d9f85441c08d535f3459f6",
+  "from": "0x5ce2125b3d62f86009a4767ec483a367e7ccbe821c2132fe6c787eac90e986aa",
+  "added": [],
+  "removed": [],
+  "changed": [
+   "docs/产品说明.md",
+   "docs/报表与手机端方案.md",
+   "index.html"
+  ]
+ },
+ {
+  "kind": "first-seen",
+  "block": 77845672,
+  "at": 1796614708,
+  "manifest": "0x5ce2125b3d62f86009a4767ec483a367e7ccbe821c2132fe6c787eac90e986aa"
+ }
+]

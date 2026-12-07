@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TapeDex · on-chain websites on X Layer</title>
+<meta name="description" content="Find, check and watch the TapeOut on-chain websites on X Layer. Every file hashed and compared with SiteRegistry through two independent node operators.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2311151c'/><path d='M8 10h16M16 10v13' stroke='%2334d399' stroke-width='4' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><span class="logo">T</span>TapeDex</a>
+  <nav>
+    <a href="#/">Directory</a>
+    <a href="#/changes">Changes</a>
+    <a href="#/check">Check a site</a>
+    <a href="#/developers">Developers</a>
+  </nav>
+</header>
+<main id="app"><p class="muted">Loading…</p></main>
+<footer>
+  <span>Read-only. No wallet, no keys, no gas. Data from X Layer (chain 196) via OKX and dRPC nodes; a read counts only when both return the same answer.</span>
+  <span id="foot-block"></span>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

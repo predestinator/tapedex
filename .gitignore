@@ -1,0 +1,4 @@
+node_modules/
+web/data/verify-cache.json
+demo/work/
+*.log

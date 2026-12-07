@@ -1,0 +1,1157 @@
+{
+ "name": "1.2.231.tape",
+ "short": "1.2.231",
+ "label": "#1@2.231",
+ "cpu": 231,
+ "id": 1,
+ "processor": "0x57e9e1111f42f448126a9f12b2b3f99a79dd1a44",
+ "container": "0x12775c86bd6f9871c7891ee693fe80bc68cb8fe7",
+ "holder": "0xb5c09b3322e21d459570c9c882d56f5b0769559e",
+ "active": false,
+ "paidVia": null,
+ "fallback": "",
+ "files": 121,
+ "bytes": 9632667,
+ "lastUpdated": 1791536802,
+ "firstUploaded": 1791385448,
+ "hasIndex": true,
+ "title": "Neon Reliquary · Nandverse",
+ "description": "",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "incomplete",
+ "fileCounts": {
+  "ok": 120,
+  "noHash": 0,
+  "incomplete": 1,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x6fc9a4e905de0f0d29f734eb901d6ca0c0eb64d5612af43098116cf4dadd154c",
+ "gateway": "https://1-2-231.tapekit.org/",
+ "host": "1-2-231",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 602,
+   "type": "text/html",
+   "sha": "0x914366d68ef79f4482b10f7b1a5ff280a5fcbe6854af2a6dadac8666e1e9cbb6",
+   "updatedAt": 1791452749,
+   "chunks": 1,
+   "actualSha": "0x914366d68ef79f4482b10f7b1a5ff280a5fcbe6854af2a6dadac8666e1e9cbb6",
+   "actualSize": 602,
+   "status": "ok"
+  },
+  {
+   "path": "archive/pre-competition-84f7e7fe34da45a4.html",
+   "size": 931833,
+   "type": "text/html",
+   "sha": "0x84f7e7fe34da45a40c85e093d6ccc3a19644b39d2d23a2bdfd89e42fc68a51ba",
+   "updatedAt": 1791385448,
+   "chunks": 39,
+   "actualSha": "0x84f7e7fe34da45a40c85e093d6ccc3a19644b39d2d23a2bdfd89e42fc68a51ba",
+   "actualSize": 931833,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/licenses/ASSET-NOTICE.md",
+   "size": 1255,
+   "type": "text/plain",
+   "sha": "0xe95ee88eb9a9411dcdb79fe3cb76e236b02ccf267b0ca7755f9a0fe8b64837c3",
+   "updatedAt": 1791385456,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/licenses/ethers.LICENSE.md",
+   "size": 1075,
+   "type": "text/plain",
+   "sha": "0x44eea86637405118248327fbe9d9fa95d04c7a57221c7e8c155f736db9f1b612",
+   "updatedAt": 1791385464,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/vendor/three/LICENSE",
+   "size": 1081,
+   "type": "text/plain",
+   "sha": "0x8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+   "updatedAt": 1791385470,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/vendor/three/build/three.core.js",
+   "size": 1458113,
+   "type": "text/javascript",
+   "sha": "0x9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6",
+   "updatedAt": 1791385994,
+   "chunks": 61,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/vendor/three/build/three.module.js",
+   "size": 662772,
+   "type": "text/javascript",
+   "sha": "0x9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea",
+   "updatedAt": 1791386230,
+   "chunks": 28,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/vendor/three/examples/jsm/environments/RoomEnvironment.js",
+   "size": 4960,
+   "type": "text/javascript",
+   "sha": "0x55f466192cc84298755a424c5e040345006b2ee1455589b3b54126c2ea4123f4",
+   "updatedAt": 1791386238,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/vendor/three/examples/jsm/loaders/GLTFLoader.js",
+   "size": 117570,
+   "type": "text/javascript",
+   "sha": "0x131c0f78c01d19368ae495caa65b3adaa10487810a36a05bb5901b769a35ac16",
+   "updatedAt": 1791386281,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/vendor/three/examples/jsm/postprocessing/EffectComposer.js",
+   "size": 8501,
+   "type": "text/javascript",
+   "sha": "0x4e079a5886152d7e529a59aef644e968ab4d32c6a33ce016b36bf29b2eac26f7",
+   "updatedAt": 1791386293,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/vendor/three/examples/jsm/postprocessing/MaskPass.js",
+   "size": 4694,
+   "type": "text/javascript",
+   "sha": "0x7cd08eee9d5d6f5578beaddbdcbe9c384f6873810af27f22ab7db3ceeb127aa3",
+   "updatedAt": 1791386301,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/vendor/three/examples/jsm/postprocessing/Pass.js",
+   "size": 4218,
+   "type": "text/javascript",
+   "sha": "0x444b409c235ead986893c472e720da1b779a56985c7d10b279c7944b52bd61c5",
+   "updatedAt": 1791386309,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/vendor/three/examples/jsm/postprocessing/RenderPass.js",
+   "size": 4280,
+   "type": "text/javascript",
+   "sha": "0x817f6c3cdcd0fd41515d112359ea0532568eefb5aabd3b33903957ebca1b8a6a",
+   "updatedAt": 1791386319,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/vendor/three/examples/jsm/postprocessing/ShaderPass.js",
+   "size": 3228,
+   "type": "text/javascript",
+   "sha": "0xe2500a5913b26bbf5148ceaae644c6edcff06a18b01494ee37bf856353d2ab9d",
+   "updatedAt": 1791386326,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js",
+   "size": 15397,
+   "type": "text/javascript",
+   "sha": "0xba8f2fcadfa6588384c9473498f974d81d120f02f0e63a0e59c265202a006b5a",
+   "updatedAt": 1791386335,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/vendor/three/examples/jsm/shaders/CopyShader.js",
+   "size": 729,
+   "type": "text/javascript",
+   "sha": "0xa33057d5ac91c43304c186ac0e8816e62bb2ed471d3a00ff3018dfd5c0389718",
+   "updatedAt": 1791386342,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js",
+   "size": 1291,
+   "type": "text/javascript",
+   "sha": "0x5044f780b6e6cf863947f64c36fe1587132f7fbe395ada863cd1e5f0388dcf1e",
+   "updatedAt": 1791386350,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+   "size": 37712,
+   "type": "text/javascript",
+   "sha": "0x9fb63427ce6641fa14fd0baff9cc4d1b5f9c3d85fd084bf2e90e803c44ec1797",
+   "updatedAt": 1791386366,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/vendor/three/examples/jsm/utils/SkeletonUtils.js",
+   "size": 11535,
+   "type": "text/javascript",
+   "sha": "0xb1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f",
+   "updatedAt": 1791386374,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/arena-ambient.js",
+   "size": 14614,
+   "type": "text/javascript",
+   "sha": "0x0fa221b55cde723955fde91568404721e5cdf486a2ca46709f81028da6664759",
+   "updatedAt": 1791386382,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/arena-env.js",
+   "size": 8299,
+   "type": "text/javascript",
+   "sha": "0x667d48a15953e2cfbbe30a7aa753d2daa3225b24b45be39f8fb5acb748e75f62",
+   "updatedAt": 1791386390,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/arena-heat.js",
+   "size": 7521,
+   "type": "text/javascript",
+   "sha": "0x30512d5ef59ec58196e2e4edc6ab4defead60c8f716cb11df592a728d4002cb9",
+   "updatedAt": 1791386397,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/arena-reflections.mjs",
+   "size": 6652,
+   "type": "text/javascript",
+   "sha": "0xeb36188948eda26d109be0625ca4626568bb587b22a21df1513180721b7d0799",
+   "updatedAt": 1791386405,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/arena-surface.mjs",
+   "size": 4490,
+   "type": "text/javascript",
+   "sha": "0x273f79c3dc4e230897cbe6210e8e378c205d87de3b312d162eaf997ce476be6a",
+   "updatedAt": 1791386413,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/asset-loading.mjs",
+   "size": 6312,
+   "type": "text/javascript",
+   "sha": "0xe7b8fb009c01de18f17fc3fef3fa017ad8a22b78e032925e2d58795528644089",
+   "updatedAt": 1791386420,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/boss-effects/boss-0.mjs",
+   "size": 4864,
+   "type": "text/javascript",
+   "sha": "0x21803a6d7d0b3cbb1109f0cf2a691dc3b3ce39debc062d6b1dab8c5fa17a5e57",
+   "updatedAt": 1791386427,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/boss-effects/boss-1.mjs",
+   "size": 3747,
+   "type": "text/javascript",
+   "sha": "0x6d4c1ba37a39def1e5ed18d28e48136d7b1b5bfbfa7be74f020f88d129cb6be1",
+   "updatedAt": 1791386435,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/boss-effects/boss-2.mjs",
+   "size": 4786,
+   "type": "text/javascript",
+   "sha": "0xe7baba4fa6706bfe4c32c2097b4b3dcdf7b34e049ea2fdbdbd2e2face69981c0",
+   "updatedAt": 1791386442,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/boss-effects/boss-3.mjs",
+   "size": 2809,
+   "type": "text/javascript",
+   "sha": "0x97432daa60c477f4bfd24173e1a8d3cc7cf5f4bd2ffbf9d2b9696cb65a918562",
+   "updatedAt": 1791386449,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/boss-effects/boss-4.mjs",
+   "size": 3486,
+   "type": "text/javascript",
+   "sha": "0x1369e9dd99090a85d8aeab23b2681a6fc91e415f29b27c40509613dd821babb6",
+   "updatedAt": 1791386456,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/boss-effects/boss-5.mjs",
+   "size": 3565,
+   "type": "text/javascript",
+   "sha": "0x1fd48aa0bf1bd71e314bce8d2930bdbf19ede8abce4d4f0e3a86ead5f456e50a",
+   "updatedAt": 1791386463,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/boss-effects/boss-6.mjs",
+   "size": 3856,
+   "type": "text/javascript",
+   "sha": "0x3ea925df21a48e6bbdaca94d3460d90aa6b6d935503ffd18e2d385a51e3c1b5f",
+   "updatedAt": 1791386472,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/boss-effects/boss-7.mjs",
+   "size": 4657,
+   "type": "text/javascript",
+   "sha": "0x8213403903fc1f8d307991eca56959b1ad8cfd510c8a17000bd8783c3226e71b",
+   "updatedAt": 1791386479,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/boss-effects/common.mjs",
+   "size": 860,
+   "type": "text/javascript",
+   "sha": "0xa3936d08d2d65e6efde660f66a8fa26f1f4a3f2aecd8051e5faea667fcb2a03a",
+   "updatedAt": 1791386487,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/boss-effects/index.mjs",
+   "size": 1389,
+   "type": "text/javascript",
+   "sha": "0x6f252a320d5edc4e87cbb15aeec9543ed9a7be3120369c097ab7533b74ad8b50",
+   "updatedAt": 1791386495,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/boss-fx.mjs",
+   "size": 3737,
+   "type": "text/javascript",
+   "sha": "0x7ae016da5a220556a13c1d802b083dcaa23e9ce7d6ab55c6ac8c6a950cf42820",
+   "updatedAt": 1791386503,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/boss-projectiles.mjs",
+   "size": 9383,
+   "type": "text/javascript",
+   "sha": "0xd2410a055fbf6f50811ef8b32008c44d68891f1855cf9fa6aa7bf7eee278afa9",
+   "updatedAt": 1791386511,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/bridge.js",
+   "size": 16727,
+   "type": "text/javascript",
+   "sha": "0xc9daa8d11dec9ff89bee4c597517904775e6ce867a9a81e1255c75399816cfb9",
+   "updatedAt": 1791386518,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/chest-rewards.mjs",
+   "size": 13804,
+   "type": "text/javascript",
+   "sha": "0xb6f98b15beee5dc6a7ce491ab57d3bb96508c5b3a1e422d266f0a22378b56c50",
+   "updatedAt": 1791386526,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/glow.js",
+   "size": 7738,
+   "type": "text/javascript",
+   "sha": "0x1701994157050a1ec24d50d18d7f8be95e26d07d0f48e4762ef83e08e4a21fda",
+   "updatedAt": 1791386533,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/hero-skills/aurelian.mjs",
+   "size": 6219,
+   "type": "text/javascript",
+   "sha": "0x6b9469e2c024852c06e3d9ac2c6c8d5899f2fa7f73d1899b867e5cae9e703e69",
+   "updatedAt": 1791386541,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/hero-skills/index.mjs",
+   "size": 1247,
+   "type": "text/javascript",
+   "sha": "0xd82b09daec730b6592e735e4ec5e8e32495cc1e9c2d7b1507116088c78341e33",
+   "updatedAt": 1791386548,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/hero-skills/isolde.mjs",
+   "size": 7467,
+   "type": "text/javascript",
+   "sha": "0x8b7cfd007ed9ec1ab163f8419aadb6728d008c2837e0c07c45dfc4f1530a1072",
+   "updatedAt": 1791386556,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/hero-skills/mordred.mjs",
+   "size": 7347,
+   "type": "text/javascript",
+   "sha": "0x6a6d2d9010c62a3ba2d4534c853442e0b89b66683ba988f38f0ed7c4e21ec4f7",
+   "updatedAt": 1791386563,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/hero-skills/nyx.mjs",
+   "size": 7501,
+   "type": "text/javascript",
+   "sha": "0x6372617db0d85715360db693c053aac2321526c8a6a2756d8824f99f9e2f9c31",
+   "updatedAt": 1791386569,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/hero-skills/seraph.mjs",
+   "size": 8554,
+   "type": "text/javascript",
+   "sha": "0xf71494695d86c220e7407557ae47b6ff2786bf8ec43eeea1a6119b3f0f41e88a",
+   "updatedAt": 1791386577,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/hero-skills/volt.mjs",
+   "size": 6933,
+   "type": "text/javascript",
+   "sha": "0x7c4f0b3400884dce35d36337742a3b58bef2c239604c75ea7f55a7ceabb1dd39",
+   "updatedAt": 1791386584,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/hero-weapon-fx.mjs",
+   "size": 22352,
+   "type": "text/javascript",
+   "sha": "0xc5077f2511d8b6cdcc813e084ed2200f324f1133fa33c4c835d1c213e8c5d662",
+   "updatedAt": 1791386593,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/pickup-fx-data.mjs",
+   "size": 2784,
+   "type": "text/javascript",
+   "sha": "0xb7705cb0f060b0c58a689462574b2dfca94e7958444520fbea3eef45f9934ab1",
+   "updatedAt": 1791386600,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/pickup-fx.mjs",
+   "size": 8642,
+   "type": "text/javascript",
+   "sha": "0x97fada8984094b55897e474a9aa61ac1adaf5b04a060cab061d7c59ae6d5e5c0",
+   "updatedAt": 1791386614,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/presentation.mjs",
+   "size": 3392,
+   "type": "text/javascript",
+   "sha": "0x378fc0109964ba270c63c5970aca6f13b77408ec0379391d3d977b9e91ac27e3",
+   "updatedAt": 1791386621,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/roster-bridge.js",
+   "size": 64725,
+   "type": "text/javascript",
+   "sha": "0x738b2fa9a29136900ed511a35d96cd8dfd4d0755034e0964a1f6784383041ce6",
+   "updatedAt": 1791386648,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/skill-fx-timeline.mjs",
+   "size": 7884,
+   "type": "text/javascript",
+   "sha": "0xe02f942af76b5803a0ced5093da36091b410be5679c30b2b64187ed2a0178f37",
+   "updatedAt": 1791386656,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/skill-fx.mjs",
+   "size": 28018,
+   "type": "text/javascript",
+   "sha": "0xa16bfa4158140f1f825024b0d478017b9a9b59b9ec3b9154f55b30366f88088c",
+   "updatedAt": 1791386673,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-ae019f0ef821fa55/visual-game/warning-decals.mjs",
+   "size": 6181,
+   "type": "text/javascript",
+   "sha": "0x72b8ee2ce578469640eb063f836cce8aaa3a54b7fa00fa8c4334da2195e44179",
+   "updatedAt": 1791386681,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/nr-92bf31cdcc068661/index.html",
+   "size": 1107252,
+   "type": "text/html",
+   "sha": "0x8693033c5d43033131fe7858b86e63f500f1b7e291382e667222fa9f31812905",
+   "updatedAt": 1791387071,
+   "chunks": 47,
+   "actualSha": "0x8693033c5d43033131fe7858b86e63f500f1b7e291382e667222fa9f31812905",
+   "actualSize": 1107252,
+   "status": "ok"
+  },
+  {
+   "path": "releases/nr-92bf31cdcc068661/release-manifest.json",
+   "size": 8688,
+   "type": "application/json",
+   "sha": "0x6bb3e4693ef6f7771122b2f91c18c38ffed48d7628f79a65a3c564f9eabb120b",
+   "updatedAt": 1791387079,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/nr-3fda53bf51b0aa1d/index.html",
+   "size": 1107732,
+   "type": "text/html",
+   "sha": "0x1fd8d2cfcec60bd930cbcd8306e8bfb1d0e05d956e27f0431395f8440d6c9527",
+   "updatedAt": 1791390641,
+   "chunks": 47,
+   "actualSha": "0x1fd8d2cfcec60bd930cbcd8306e8bfb1d0e05d956e27f0431395f8440d6c9527",
+   "actualSize": 1107732,
+   "status": "ok"
+  },
+  {
+   "path": "releases/nr-3fda53bf51b0aa1d/release-manifest.json",
+   "size": 8688,
+   "type": "application/json",
+   "sha": "0x58fadf8d326f4038c7df3d3b708e9a3ca34783116b38fc5bfa3436223fe98b5f",
+   "updatedAt": 1791390649,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "archive/launcher-nr-3fda53bf51b0aa1d-dd16ba701ac1748d.html",
+   "size": 602,
+   "type": "text/html",
+   "sha": "0xdd16ba701ac1748dbe5b5bb993078d6a9caf191ab6cb50b2f7a2fa94a828b45b",
+   "updatedAt": 1791450252,
+   "chunks": 1,
+   "actualSha": "0xdd16ba701ac1748dbe5b5bb993078d6a9caf191ab6cb50b2f7a2fa94a828b45b",
+   "actualSize": 602,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/licenses/ASSET-NOTICE.md",
+   "size": 1255,
+   "type": "text/plain",
+   "sha": "0xe95ee88eb9a9411dcdb79fe3cb76e236b02ccf267b0ca7755f9a0fe8b64837c3",
+   "updatedAt": 1791450300,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/licenses/ethers.LICENSE.md",
+   "size": 1075,
+   "type": "text/plain",
+   "sha": "0x44eea86637405118248327fbe9d9fa95d04c7a57221c7e8c155f736db9f1b612",
+   "updatedAt": 1791450308,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/vendor/three/LICENSE",
+   "size": 1081,
+   "type": "text/plain",
+   "sha": "0x8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+   "updatedAt": 1791450316,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/vendor/three/build/three.core.js",
+   "size": 1458113,
+   "type": "text/javascript",
+   "sha": "0x9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6",
+   "updatedAt": 1791451048,
+   "chunks": 61,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/vendor/three/build/three.module.js",
+   "size": 662772,
+   "type": "text/javascript",
+   "sha": "0x9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea",
+   "updatedAt": 1791451302,
+   "chunks": 28,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/vendor/three/examples/jsm/environments/RoomEnvironment.js",
+   "size": 4960,
+   "type": "text/javascript",
+   "sha": "0x55f466192cc84298755a424c5e040345006b2ee1455589b3b54126c2ea4123f4",
+   "updatedAt": 1791451310,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/vendor/three/examples/jsm/loaders/GLTFLoader.js",
+   "size": 117570,
+   "type": "text/javascript",
+   "sha": "0x131c0f78c01d19368ae495caa65b3adaa10487810a36a05bb5901b769a35ac16",
+   "updatedAt": 1791451357,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/vendor/three/examples/jsm/postprocessing/EffectComposer.js",
+   "size": 8501,
+   "type": "text/javascript",
+   "sha": "0x4e079a5886152d7e529a59aef644e968ab4d32c6a33ce016b36bf29b2eac26f7",
+   "updatedAt": 1791451370,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/vendor/three/examples/jsm/postprocessing/MaskPass.js",
+   "size": 4694,
+   "type": "text/javascript",
+   "sha": "0x7cd08eee9d5d6f5578beaddbdcbe9c384f6873810af27f22ab7db3ceeb127aa3",
+   "updatedAt": 1791451379,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/vendor/three/examples/jsm/postprocessing/Pass.js",
+   "size": 4218,
+   "type": "text/javascript",
+   "sha": "0x444b409c235ead986893c472e720da1b779a56985c7d10b279c7944b52bd61c5",
+   "updatedAt": 1791451387,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/vendor/three/examples/jsm/postprocessing/RenderPass.js",
+   "size": 4280,
+   "type": "text/javascript",
+   "sha": "0x817f6c3cdcd0fd41515d112359ea0532568eefb5aabd3b33903957ebca1b8a6a",
+   "updatedAt": 1791451395,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/vendor/three/examples/jsm/postprocessing/ShaderPass.js",
+   "size": 3228,
+   "type": "text/javascript",
+   "sha": "0xe2500a5913b26bbf5148ceaae644c6edcff06a18b01494ee37bf856353d2ab9d",
+   "updatedAt": 1791451403,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js",
+   "size": 15397,
+   "type": "text/javascript",
+   "sha": "0xba8f2fcadfa6588384c9473498f974d81d120f02f0e63a0e59c265202a006b5a",
+   "updatedAt": 1791451410,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/vendor/three/examples/jsm/shaders/CopyShader.js",
+   "size": 729,
+   "type": "text/javascript",
+   "sha": "0xa33057d5ac91c43304c186ac0e8816e62bb2ed471d3a00ff3018dfd5c0389718",
+   "updatedAt": 1791451416,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js",
+   "size": 1291,
+   "type": "text/javascript",
+   "sha": "0x5044f780b6e6cf863947f64c36fe1587132f7fbe395ada863cd1e5f0388dcf1e",
+   "updatedAt": 1791451423,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+   "size": 37712,
+   "type": "text/javascript",
+   "sha": "0x9fb63427ce6641fa14fd0baff9cc4d1b5f9c3d85fd084bf2e90e803c44ec1797",
+   "updatedAt": 1791451441,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/vendor/three/examples/jsm/utils/SkeletonUtils.js",
+   "size": 11535,
+   "type": "text/javascript",
+   "sha": "0xb1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f",
+   "updatedAt": 1791451449,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/arena-ambient.js",
+   "size": 14614,
+   "type": "text/javascript",
+   "sha": "0x0fa221b55cde723955fde91568404721e5cdf486a2ca46709f81028da6664759",
+   "updatedAt": 1791451459,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/arena-env.js",
+   "size": 8299,
+   "type": "text/javascript",
+   "sha": "0x667d48a15953e2cfbbe30a7aa753d2daa3225b24b45be39f8fb5acb748e75f62",
+   "updatedAt": 1791451468,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/arena-heat.js",
+   "size": 7521,
+   "type": "text/javascript",
+   "sha": "0x30512d5ef59ec58196e2e4edc6ab4defead60c8f716cb11df592a728d4002cb9",
+   "updatedAt": 1791451475,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/arena-reflections.mjs",
+   "size": 6652,
+   "type": "text/javascript",
+   "sha": "0xeb36188948eda26d109be0625ca4626568bb587b22a21df1513180721b7d0799",
+   "updatedAt": 1791451487,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/arena-surface.mjs",
+   "size": 4490,
+   "type": "text/javascript",
+   "sha": "0x273f79c3dc4e230897cbe6210e8e378c205d87de3b312d162eaf997ce476be6a",
+   "updatedAt": 1791451494,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/asset-loading.mjs",
+   "size": 6312,
+   "type": "text/javascript",
+   "sha": "0xe7b8fb009c01de18f17fc3fef3fa017ad8a22b78e032925e2d58795528644089",
+   "updatedAt": 1791451503,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/boss-effects/boss-0.mjs",
+   "size": 4864,
+   "type": "text/javascript",
+   "sha": "0x21803a6d7d0b3cbb1109f0cf2a691dc3b3ce39debc062d6b1dab8c5fa17a5e57",
+   "updatedAt": 1791451511,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/boss-effects/boss-1.mjs",
+   "size": 3747,
+   "type": "text/javascript",
+   "sha": "0x6d4c1ba37a39def1e5ed18d28e48136d7b1b5bfbfa7be74f020f88d129cb6be1",
+   "updatedAt": 1791451518,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/boss-effects/boss-2.mjs",
+   "size": 4786,
+   "type": "text/javascript",
+   "sha": "0xe7baba4fa6706bfe4c32c2097b4b3dcdf7b34e049ea2fdbdbd2e2face69981c0",
+   "updatedAt": 1791451526,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/boss-effects/boss-3.mjs",
+   "size": 2809,
+   "type": "text/javascript",
+   "sha": "0x97432daa60c477f4bfd24173e1a8d3cc7cf5f4bd2ffbf9d2b9696cb65a918562",
+   "updatedAt": 1791451533,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/boss-effects/boss-4.mjs",
+   "size": 3486,
+   "type": "text/javascript",
+   "sha": "0x1369e9dd99090a85d8aeab23b2681a6fc91e415f29b27c40509613dd821babb6",
+   "updatedAt": 1791451542,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/boss-effects/boss-5.mjs",
+   "size": 3565,
+   "type": "text/javascript",
+   "sha": "0x1fd48aa0bf1bd71e314bce8d2930bdbf19ede8abce4d4f0e3a86ead5f456e50a",
+   "updatedAt": 1791451550,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/boss-effects/boss-6.mjs",
+   "size": 3856,
+   "type": "text/javascript",
+   "sha": "0x3ea925df21a48e6bbdaca94d3460d90aa6b6d935503ffd18e2d385a51e3c1b5f",
+   "updatedAt": 1791451559,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/boss-effects/boss-7.mjs",
+   "size": 4657,
+   "type": "text/javascript",
+   "sha": "0x8213403903fc1f8d307991eca56959b1ad8cfd510c8a17000bd8783c3226e71b",
+   "updatedAt": 1791451566,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/boss-effects/common.mjs",
+   "size": 860,
+   "type": "text/javascript",
+   "sha": "0xa3936d08d2d65e6efde660f66a8fa26f1f4a3f2aecd8051e5faea667fcb2a03a",
+   "updatedAt": 1791451575,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/boss-effects/index.mjs",
+   "size": 1389,
+   "type": "text/javascript",
+   "sha": "0x6f252a320d5edc4e87cbb15aeec9543ed9a7be3120369c097ab7533b74ad8b50",
+   "updatedAt": 1791451583,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/boss-fx.mjs",
+   "size": 3737,
+   "type": "text/javascript",
+   "sha": "0x7ae016da5a220556a13c1d802b083dcaa23e9ce7d6ab55c6ac8c6a950cf42820",
+   "updatedAt": 1791451591,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/boss-projectiles.mjs",
+   "size": 9383,
+   "type": "text/javascript",
+   "sha": "0xd2410a055fbf6f50811ef8b32008c44d68891f1855cf9fa6aa7bf7eee278afa9",
+   "updatedAt": 1791451602,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/bridge.js",
+   "size": 16727,
+   "type": "text/javascript",
+   "sha": "0xc9daa8d11dec9ff89bee4c597517904775e6ce867a9a81e1255c75399816cfb9",
+   "updatedAt": 1791451610,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/chest-rewards.mjs",
+   "size": 13804,
+   "type": "text/javascript",
+   "sha": "0xb6f98b15beee5dc6a7ce491ab57d3bb96508c5b3a1e422d266f0a22378b56c50",
+   "updatedAt": 1791451618,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/glow.js",
+   "size": 7738,
+   "type": "text/javascript",
+   "sha": "0x1701994157050a1ec24d50d18d7f8be95e26d07d0f48e4762ef83e08e4a21fda",
+   "updatedAt": 1791451625,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/hero-skills/aurelian.mjs",
+   "size": 6219,
+   "type": "text/javascript",
+   "sha": "0x6b9469e2c024852c06e3d9ac2c6c8d5899f2fa7f73d1899b867e5cae9e703e69",
+   "updatedAt": 1791451631,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/hero-skills/index.mjs",
+   "size": 1247,
+   "type": "text/javascript",
+   "sha": "0xd82b09daec730b6592e735e4ec5e8e32495cc1e9c2d7b1507116088c78341e33",
+   "updatedAt": 1791451638,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/hero-skills/isolde.mjs",
+   "size": 7467,
+   "type": "text/javascript",
+   "sha": "0x8b7cfd007ed9ec1ab163f8419aadb6728d008c2837e0c07c45dfc4f1530a1072",
+   "updatedAt": 1791451646,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/hero-skills/mordred.mjs",
+   "size": 7347,
+   "type": "text/javascript",
+   "sha": "0x6a6d2d9010c62a3ba2d4534c853442e0b89b66683ba988f38f0ed7c4e21ec4f7",
+   "updatedAt": 1791451652,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/hero-skills/nyx.mjs",
+   "size": 7501,
+   "type": "text/javascript",
+   "sha": "0x6372617db0d85715360db693c053aac2321526c8a6a2756d8824f99f9e2f9c31",
+   "updatedAt": 1791451660,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/hero-skills/seraph.mjs",
+   "size": 8554,
+   "type": "text/javascript",
+   "sha": "0xf71494695d86c220e7407557ae47b6ff2786bf8ec43eeea1a6119b3f0f41e88a",
+   "updatedAt": 1791451668,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/hero-skills/volt.mjs",
+   "size": 6933,
+   "type": "text/javascript",
+   "sha": "0x7c4f0b3400884dce35d36337742a3b58bef2c239604c75ea7f55a7ceabb1dd39",
+   "updatedAt": 1791451677,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/hero-weapon-fx.mjs",
+   "size": 22352,
+   "type": "text/javascript",
+   "sha": "0xc5077f2511d8b6cdcc813e084ed2200f324f1133fa33c4c835d1c213e8c5d662",
+   "updatedAt": 1791451686,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/pickup-fx-data.mjs",
+   "size": 2784,
+   "type": "text/javascript",
+   "sha": "0xb7705cb0f060b0c58a689462574b2dfca94e7958444520fbea3eef45f9934ab1",
+   "updatedAt": 1791451692,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/pickup-fx.mjs",
+   "size": 8642,
+   "type": "text/javascript",
+   "sha": "0x97fada8984094b55897e474a9aa61ac1adaf5b04a060cab061d7c59ae6d5e5c0",
+   "updatedAt": 1791451698,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/presentation-actors.mjs",
+   "size": 941,
+   "type": "text/javascript",
+   "sha": "0xf2bf5bb2da3c05eb36c73002f444573ecee94626682d2706453b91870b5a7871",
+   "updatedAt": 1791451706,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/presentation.mjs",
+   "size": 3392,
+   "type": "text/javascript",
+   "sha": "0x378fc0109964ba270c63c5970aca6f13b77408ec0379391d3d977b9e91ac27e3",
+   "updatedAt": 1791451714,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/roster-bridge.js",
+   "size": 64413,
+   "type": "text/javascript",
+   "sha": "0x38c367c233d510913731cc40e131e2bac2cd88f3dd85dfacae1423744a6e85ef",
+   "updatedAt": 1791451739,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/skill-fx-timeline.mjs",
+   "size": 7884,
+   "type": "text/javascript",
+   "sha": "0xe02f942af76b5803a0ced5093da36091b410be5679c30b2b64187ed2a0178f37",
+   "updatedAt": 1791451746,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/skill-fx.mjs",
+   "size": 28018,
+   "type": "text/javascript",
+   "sha": "0xa16bfa4158140f1f825024b0d478017b9a9b59b9ec3b9154f55b30366f88088c",
+   "updatedAt": 1791451764,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-47e9718b9f0b9434/visual-game/warning-decals.mjs",
+   "size": 6181,
+   "type": "text/javascript",
+   "sha": "0x72b8ee2ce578469640eb063f836cce8aaa3a54b7fa00fa8c4334da2195e44179",
+   "updatedAt": 1791451772,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/nr-c8d3d50f24562fb8/index.html",
+   "size": 1107879,
+   "type": "text/html",
+   "sha": "0xdd0a2a0991caaa52897bf08ad8466eb20428fbe5676ef2cb24b46e8517d87515",
+   "updatedAt": 1791452640,
+   "chunks": 47,
+   "actualSha": "0xdd0a2a0991caaa52897bf08ad8466eb20428fbe5676ef2cb24b46e8517d87515",
+   "actualSize": 1107879,
+   "status": "ok"
+  },
+  {
+   "path": "releases/nr-c8d3d50f24562fb8/release-manifest.json",
+   "size": 8843,
+   "type": "application/json",
+   "sha": "0xec31724ea62716f56a1b8d313f36ec1e1fd054e3f16ad785c212d1916a6e1a8c",
+   "updatedAt": 1791452651,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "archive/launcher-nr-c8d3d50f24562fb8-914366d68ef79f44.html",
+   "size": 602,
+   "type": "text/html",
+   "sha": "0x914366d68ef79f4482b10f7b1a5ff280a5fcbe6854af2a6dadac8666e1e9cbb6",
+   "updatedAt": 1791536726,
+   "chunks": 1,
+   "actualSha": "0x914366d68ef79f4482b10f7b1a5ff280a5fcbe6854af2a6dadac8666e1e9cbb6",
+   "actualSize": 602,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-eb68f0502c83434d/licenses/ASSET-NOTICE.md",
+   "size": 1255,
+   "type": "text/plain",
+   "sha": "0xe95ee88eb9a9411dcdb79fe3cb76e236b02ccf267b0ca7755f9a0fe8b64837c3",
+   "updatedAt": 1791536778,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-eb68f0502c83434d/licenses/ethers.LICENSE.md",
+   "size": 1075,
+   "type": "text/plain",
+   "sha": "0x44eea86637405118248327fbe9d9fa95d04c7a57221c7e8c155f736db9f1b612",
+   "updatedAt": 1791536786,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-eb68f0502c83434d/vendor/three/LICENSE",
+   "size": 1081,
+   "type": "text/plain",
+   "sha": "0x8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+   "updatedAt": 1791536793,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "programs/program-eb68f0502c83434d/vendor/three/build/three.core.js",
+   "size": 24000,
+   "type": "text/javascript",
+   "sha": "0x9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6",
+   "updatedAt": 1791536802,
+   "chunks": 1,
+   "actualSha": "0x99f24acc8d13c689f4286970e0f3a7adbde73c2b1d4da0efbea60dc92ea303cd",
+   "actualSize": 24000,
+   "status": "incomplete"
+  }
+ ],
+ "cpuName": "Nandverse Foundry",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x6fc9a4e905de0f0d29f734eb901d6ca0c0eb64d5612af43098116cf4dadd154c"
+  }
+ ]
+}

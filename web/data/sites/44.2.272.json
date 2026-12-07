@@ -1,0 +1,272 @@
+{
+ "name": "44.2.272.tape",
+ "short": "44.2.272",
+ "label": "#44@2.272",
+ "cpu": 272,
+ "id": 44,
+ "processor": "0x57f319cf056f72f48cf1dbb670f2a3db007aa355",
+ "container": "0xe75c52464b2f00cbb0a417eeb1dbd227c5a06d9b",
+ "holder": "0xd60a5bdc45409a8621e8f3299203fd591c3c7a05",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 24,
+ "bytes": 896873,
+ "lastUpdated": 1796541024,
+ "firstUploaded": 1796534413,
+ "hasIndex": true,
+ "title": "XNOME · 盲盒（終極原型·演示）",
+ "description": "",
+ "lang": "zh-tw",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 24,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x1a1ee9594c8d9534b152ef81ab51d056e96b2135500ac3dcc7c66fc0bc188415",
+ "gateway": "https://44-2-272.tapekit.org/",
+ "host": "44-2-272",
+ "fileList": [
+  {
+   "path": "VERSION.txt",
+   "size": 21,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0x3ce37574abc39fcf7978b5fdde1dde93b885b505b9bdb95fd216b12fdd37785c",
+   "updatedAt": 1796540951,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "chain/abi.json",
+   "size": 4397,
+   "type": "application/json",
+   "sha": "0x9c9db4e0391974fbfa8770aa612761bdc7e34f15a87a1db2146e3b8b79e2d46d",
+   "updatedAt": 1796534413,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "chain/app.js",
+   "size": 3454,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x184ad2cf517390b8e81040a28b1ef42627e14071d76ea8f969401c3f6aea4a08",
+   "updatedAt": 1796534416,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "chain/config.js",
+   "size": 790,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x078e91c7adeaf200bd0a2dcdfaaa40bddac8f4f8b4e8667a4c02a05bd360ab7f",
+   "updatedAt": 1796534419,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "chain/index.html",
+   "size": 3614,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xa9a4424e0652bcac8f057a700a6c3c82e47469e4cfa90243d66db7e40895e7cd",
+   "updatedAt": 1796534422,
+   "chunks": 1,
+   "actualSha": "0xa9a4424e0652bcac8f057a700a6c3c82e47469e4cfa90243d66db7e40895e7cd",
+   "actualSize": 3614,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 479468,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xd5ba250ffb503a56be63d5e447356bb378e3d22971b235d7665cfdbf347924e4",
+   "updatedAt": 1796540948,
+   "chunks": 20,
+   "actualSha": "0xd5ba250ffb503a56be63d5e447356bb378e3d22971b235d7665cfdbf347924e4",
+   "actualSize": 479468,
+   "status": "ok"
+  },
+  {
+   "path": "photos.js",
+   "size": 2231,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xcdd7ab4a9a22ff0acdfd8d24a6f15d1f0f7f52a057803a160acb6b9815450b08",
+   "updatedAt": 1796540954,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p01.webp",
+   "size": 16514,
+   "type": "image/webp",
+   "sha": "0x0e55807c682f9c69fe91603dc4cc8acc8fa7e948369e5489c7982c66699ca889",
+   "updatedAt": 1796540957,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p02.webp",
+   "size": 43712,
+   "type": "image/webp",
+   "sha": "0xcb679c3194ce385e5eb60392809eebb9e702a3445b611c777c2cc34ece016ec8",
+   "updatedAt": 1796540963,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p03.webp",
+   "size": 21272,
+   "type": "image/webp",
+   "sha": "0xce77758faf996fe1d1271ef5fe9a13967b582ebdce878c0760fce5475b0ed66f",
+   "updatedAt": 1796540966,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p04.webp",
+   "size": 18962,
+   "type": "image/webp",
+   "sha": "0xa9dbcf5e051ca925a81d72f3ba7554ad552bd8e2aa08fc31aa092e0faeab82ab",
+   "updatedAt": 1796540969,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p05.webp",
+   "size": 32786,
+   "type": "image/webp",
+   "sha": "0x223393dd499e37994f92210ec4e65faddf4112194edb51d625442ce0229ecb79",
+   "updatedAt": 1796540976,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p06.webp",
+   "size": 43928,
+   "type": "image/webp",
+   "sha": "0x0ea100699bd35428100303026bd0afe79bcbc79b85bf743399ad07aab5afdcc0",
+   "updatedAt": 1796540982,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p07.webp",
+   "size": 19572,
+   "type": "image/webp",
+   "sha": "0x776c756107e3a8951a9d304031e8fdfb7cbd306b2c2c5cd9eaa04d27a2888d36",
+   "updatedAt": 1796540985,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p08.webp",
+   "size": 13648,
+   "type": "image/webp",
+   "sha": "0x3f2e148de1a4e48a5c3c95ed84a97cc58bf245ba600c08e80b85901b48c8fb4d",
+   "updatedAt": 1796540988,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p09.webp",
+   "size": 17740,
+   "type": "image/webp",
+   "sha": "0x00d3c8752f3d83a6762184285699eb285ee818c900e0e40ef5f2f58af933c29a",
+   "updatedAt": 1796540992,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p10.webp",
+   "size": 29608,
+   "type": "image/webp",
+   "sha": "0xfb53608809f47d584abdd5d67e049da3aa93fa00f5e35a4d75934404f3094fad",
+   "updatedAt": 1796540998,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p11.webp",
+   "size": 14106,
+   "type": "image/webp",
+   "sha": "0x233a2b5c458074ddf63cf01b5e19b23205ecfacd38cf1d72a8a741a1e69631d5",
+   "updatedAt": 1796541001,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p12.webp",
+   "size": 11326,
+   "type": "image/webp",
+   "sha": "0x5d200e77bb29b33b4d0b5ac9bfdd99ca4141ed86dc868b1d636d7a90bb6467bc",
+   "updatedAt": 1796541004,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p13.webp",
+   "size": 39308,
+   "type": "image/webp",
+   "sha": "0x5e57b65dcc4ee4b8fc8f3c784ed12fa18a3a8af792120e37d9390b19e981d7b4",
+   "updatedAt": 1796541010,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p14.webp",
+   "size": 18196,
+   "type": "image/webp",
+   "sha": "0x50eb8ca535fd7eb6a4b403547f1cab25a13a440bed7af4e1ae7fe5c317e001d4",
+   "updatedAt": 1796541013,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p15.webp",
+   "size": 33430,
+   "type": "image/webp",
+   "sha": "0x124e7e82b8bfa8609e7f93e246cef497ab8e9b28bb698ece39d216a60216cb4d",
+   "updatedAt": 1796541018,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p16.webp",
+   "size": 10418,
+   "type": "image/webp",
+   "sha": "0xe9977b9dec2d29b1ba78e7932be5abd1deb2832d4ab96d61cb6255a2a45d11f8",
+   "updatedAt": 1796541021,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "photos/p17.webp",
+   "size": 18372,
+   "type": "image/webp",
+   "sha": "0x3b9fdfedfa6772f66e9220613870fb15baebc45b058793972110ffc6393102a2",
+   "updatedAt": 1796541024,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "OrderGuard",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x1a1ee9594c8d9534b152ef81ab51d056e96b2135500ac3dcc7c66fc0bc188415"
+  }
+ ]
+}

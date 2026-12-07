@@ -1,0 +1,63 @@
+{
+ "name": "1594.2.323.tape",
+ "short": "1594.2.323",
+ "label": "#1594@2.323",
+ "cpu": 323,
+ "id": 1594,
+ "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+ "container": "0xc51e21815ac095ac6ffe282c5166793bc6f8efac",
+ "holder": "0x16060c870ee03eab9c70a2e8c45d19ae52e5c5fe",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 1,
+ "bytes": 106304,
+ "lastUpdated": 1792235630,
+ "firstUploaded": 1792235630,
+ "hasIndex": true,
+ "title": "修真联盟 · 道号身份",
+ "description": "",
+ "lang": "zh-cn",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 1,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x6f1545209055c8d4b9a898880d34f63e49ef9ebc77d82bbc4a999a574b7fa0cb",
+ "gateway": "https://1594-2-323.tapekit.org/",
+ "host": "1594-2-323",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 106304,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xa0f8c6075ab37831647180671cef6c1f3a991ec82457e6153988d63328631a59",
+   "updatedAt": 1792235630,
+   "chunks": 5,
+   "actualSha": "0xa0f8c6075ab37831647180671cef6c1f3a991ec82457e6153988d63328631a59",
+   "actualSize": 106304,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "FAB-Genisis",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x6f1545209055c8d4b9a898880d34f63e49ef9ebc77d82bbc4a999a574b7fa0cb"
+  }
+ ]
+}

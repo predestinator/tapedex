@@ -1,0 +1,511 @@
+{
+ "name": "1419.2.265.tape",
+ "short": "1419.2.265",
+ "label": "#1419@2.265",
+ "cpu": 265,
+ "id": 1419,
+ "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+ "container": "0xc176ae19e9eca362d22ecc689f03e250a5ea54bf",
+ "holder": "0x43a38aeb8232e02be183ed714944fc5c0385a4a1",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 50,
+ "bytes": 1423565,
+ "lastUpdated": 1796188604,
+ "firstUploaded": 1796097910,
+ "hasIndex": true,
+ "title": "Unswappable: releases nobody can swap",
+ "description": "Software releases nobody can swap: download pages and files on TapeOut, each release recorded on X Layer, every download checked in your browser before it is saved. No wallet needed.",
+ "lang": "en",
+ "services": [
+  "taperelay"
+ ],
+ "pure": false,
+ "external": [
+  "github.com",
+  "1420-2-265.tapekit.org"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 50,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x41daff1ac419db860a5fd454bbb9fbde1e460c9bbec5bd043be9fc838a20a23c",
+ "gateway": "https://1419-2-265.tapekit.org/",
+ "host": "1419-2-265",
+ "fileList": [
+  {
+   "path": ".well-known/taperelay.json",
+   "size": 311,
+   "type": "application/json",
+   "sha": "0xa3af7e4610c4efe778b3d5c0520d8c760543c2347fc4b1e27d263eeb38562b0b",
+   "updatedAt": 1796097910,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/index.json",
+   "size": 1663,
+   "type": "application/json",
+   "sha": "0x941d5b0015c411df39d4f961e42979042ccadc0561013f06413ddaa92027988e",
+   "updatedAt": 1796188485,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "app.css",
+   "size": 89521,
+   "type": "text/css",
+   "sha": "0x83a240d917d5ae01f69621dda1bdab22c3f534baf4e241cbece927ffbd0e7434",
+   "updatedAt": 1796188534,
+   "chunks": 4,
+   "actualSha": "0x83a240d917d5ae01f69621dda1bdab22c3f534baf4e241cbece927ffbd0e7434",
+   "actualSize": 89521,
+   "status": "ok"
+  },
+  {
+   "path": "app.js",
+   "size": 276983,
+   "type": "text/javascript",
+   "sha": "0x2739fad0ee84818fcc1615330bfd8b69c7fdcf8e67dae537cd5f73000449afd4",
+   "updatedAt": 1796188596,
+   "chunks": 12,
+   "status": "ok"
+  },
+  {
+   "path": "icon.svg",
+   "size": 757,
+   "type": "image/svg+xml",
+   "sha": "0x6409ade964d054d096b65567a9c2f3f6f7777f538ba70ab23aeb9a059a59a087",
+   "updatedAt": 1796113377,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 8268,
+   "type": "text/html",
+   "sha": "0x7752763b4de667e127295753ad913673f173162f1ce6d793a9538c67b1b59362",
+   "updatedAt": 1796188604,
+   "chunks": 1,
+   "actualSha": "0x7752763b4de667e127295753ad913673f173162f1ce6d793a9538c67b1b59362",
+   "actualSize": 8268,
+   "status": "ok"
+  },
+  {
+   "path": "alegreya-sans-500.woff2",
+   "size": 23928,
+   "type": "font/woff2",
+   "sha": "0x55b61d22cc7afd0bca94d17a84f0e92963b8f5216dbfbde56b2f6cf530c9b2dd",
+   "updatedAt": 1796103792,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "alegreya-sans-800.woff2",
+   "size": 23956,
+   "type": "font/woff2",
+   "sha": "0x93e1e6c3b5ee009ad7ea835a9f2a49a2503644ecca8a0f0c15e27487fb43a75d",
+   "updatedAt": 1796103800,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4100-s.jpg",
+   "size": 9386,
+   "type": "image/jpeg",
+   "sha": "0x7596d26f3ffd0d697f02958c8f5c7442c5bfe1e5d79035fcb28803987f881c72",
+   "updatedAt": 1796103886,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4100.jpg",
+   "size": 31210,
+   "type": "image/jpeg",
+   "sha": "0x2947a6357c08d4c1640776bb3d361b0a3cee0bf930bdb5116e4dfc0e23c1f9ff",
+   "updatedAt": 1796103897,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4101-s.jpg",
+   "size": 11164,
+   "type": "image/jpeg",
+   "sha": "0x7511a208bcdef35ed5d9826c33680c1bd993128558ce2c79396d3916a3aa0ce8",
+   "updatedAt": 1796103905,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4101.jpg",
+   "size": 34012,
+   "type": "image/jpeg",
+   "sha": "0xa1172ee620dae228e0e35d7c41c9ead9b92f58bbce3dcebb94826544c2fc40c8",
+   "updatedAt": 1796103916,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4102-s.jpg",
+   "size": 9757,
+   "type": "image/jpeg",
+   "sha": "0xbc9b211fd6538e23919a2635b83a66073b5414a29a03ddd628c5a4bdbaba21d5",
+   "updatedAt": 1796103924,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4102.jpg",
+   "size": 33466,
+   "type": "image/jpeg",
+   "sha": "0xb1ccbbb71a7d8b05ad9bbcf1fc1b8dd621d0a57a8b412459619213250a4a5d34",
+   "updatedAt": 1796103939,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4103-s.jpg",
+   "size": 8787,
+   "type": "image/jpeg",
+   "sha": "0x53755abe8aadc6fbde21bd69fe02b0e16862d453832b657731ddafd2a2b3b80b",
+   "updatedAt": 1796103948,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4103.jpg",
+   "size": 34571,
+   "type": "image/jpeg",
+   "sha": "0xe3f708f6f588a0a9dea21d7e9572d6e944011f0d943dde891354f8d62177a9a9",
+   "updatedAt": 1796103958,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4104-s.jpg",
+   "size": 9315,
+   "type": "image/jpeg",
+   "sha": "0xa8e18ead35218b358eda59dd37b96b6761bc731dffe571fa35b743dcf5aa4910",
+   "updatedAt": 1796103965,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4104.jpg",
+   "size": 26150,
+   "type": "image/jpeg",
+   "sha": "0x48c19cd9950194c84dfc7691ea962d5420c2305738209733d3e149cb8f0cfbef",
+   "updatedAt": 1796103976,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4105-s.jpg",
+   "size": 11427,
+   "type": "image/jpeg",
+   "sha": "0xc895346c44c19babbbbedfd9dc4ccd1d7117045b06c288ca1c7e7ec789bac48b",
+   "updatedAt": 1796103983,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4105.jpg",
+   "size": 36897,
+   "type": "image/jpeg",
+   "sha": "0x0823f3c031aceb0eb311717defb3abeffe102ad62cad49bc3e028c885c8f65f1",
+   "updatedAt": 1796103993,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4106-s.jpg",
+   "size": 7480,
+   "type": "image/jpeg",
+   "sha": "0xd18689695a41bb5ee557499350234e9729aa83855c4da69dcbe5f68b98ac642a",
+   "updatedAt": 1796103998,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4106.jpg",
+   "size": 25742,
+   "type": "image/jpeg",
+   "sha": "0xf94c17db0f252609b6bfabf4b64ea35adca12ee7eaae2edb6d048e37cb3a1d7e",
+   "updatedAt": 1796104010,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4107-s.jpg",
+   "size": 9276,
+   "type": "image/jpeg",
+   "sha": "0xb377122f1eab8c379c64368830548dcb43f0fdc54a7a016c6bad65066504c230",
+   "updatedAt": 1796104017,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4107.jpg",
+   "size": 34176,
+   "type": "image/jpeg",
+   "sha": "0x334045c7c822d1b34a84138ce0dfd19c5d7c04351f9322ebdfea51617901dd09",
+   "updatedAt": 1796104028,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4108-s.jpg",
+   "size": 12768,
+   "type": "image/jpeg",
+   "sha": "0xc956df4b3862cad990132478974df27338774ad25dacdcc1171efa137e98ba2b",
+   "updatedAt": 1796104033,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4108.jpg",
+   "size": 37875,
+   "type": "image/jpeg",
+   "sha": "0x01ae83b46e37337fc5ec70ccd043998cd647c8bace8cbed6bef53f6c3e154722",
+   "updatedAt": 1796104046,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4109-s.jpg",
+   "size": 10084,
+   "type": "image/jpeg",
+   "sha": "0xe2d1f97cae062dfe8e724a0b30ee94a35c5cac215c622ff804c42c0d975fd314",
+   "updatedAt": 1796104052,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4109.jpg",
+   "size": 33668,
+   "type": "image/jpeg",
+   "sha": "0x227289ee446cdb079731fc8a84076ed0701eb63ea0c171359e1067f35c8b33db",
+   "updatedAt": 1796104066,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4110-s.jpg",
+   "size": 10586,
+   "type": "image/jpeg",
+   "sha": "0x67183f4e5b48513cb77c0b9e1464e58dc11abd3f165b0014284ff50b7c5c8fb5",
+   "updatedAt": 1796104072,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4110.jpg",
+   "size": 32073,
+   "type": "image/jpeg",
+   "sha": "0x0896e3404020fa80fafbad5446b2223f60b34c31042b4deaf64577cddc547c1c",
+   "updatedAt": 1796104083,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4111-s.jpg",
+   "size": 7568,
+   "type": "image/jpeg",
+   "sha": "0x9d7611b9e526c6277cf94152494b80ecc48ab88c67f1988b59eb4b552ab460e1",
+   "updatedAt": 1796104088,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-h-4111.jpg",
+   "size": 20218,
+   "type": "image/jpeg",
+   "sha": "0x79926a79d5bfa918200884e4133fc5bbcf26c788c5c7662283da835f02f17f79",
+   "updatedAt": 1796104096,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ink/stroke-v-5103.jpg",
+   "size": 17992,
+   "type": "image/jpeg",
+   "sha": "0x98daa574259b5957262c3468d65a6fe06db42824c8c6f982980c5e39cedba06d",
+   "updatedAt": 1796104104,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "noto-serif-sc-900.woff2",
+   "size": 3116,
+   "type": "font/woff2",
+   "sha": "0x65c67abc9f20971f7c34d0e0a0100597cff72b3f749bfddca93ab52a217b3696",
+   "updatedAt": 1796113389,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "og.jpg",
+   "size": 77450,
+   "type": "image/jpeg",
+   "sha": "0x4a3e2fcafd4953d1b21bafc7f105622f4323b1eace7edadb1fab4d476e4cd58e",
+   "updatedAt": 1796113408,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "releases/v0.1.0.json",
+   "size": 2791,
+   "type": "application/json",
+   "sha": "0xc5d6453b809dbafdb420f869d2951c29b468a0a6233aa448e175489de6dc3156",
+   "updatedAt": 1796132899,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "hero-release-2x.webp",
+   "size": 114346,
+   "type": "image/webp",
+   "sha": "0xf4f1715711f096e80bc28109ff7a03a0e71abb66cb9a1de52ab8a7ae0d590746",
+   "updatedAt": 1796133016,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "path": "hero-release.webp",
+   "size": 47482,
+   "type": "image/webp",
+   "sha": "0x7fb27e3e3787d915b106fd8328a7481f217571cff9d7c12fd1080e63de5af599",
+   "updatedAt": 1796133028,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "releases/v0.1.1.json",
+   "size": 3081,
+   "type": "application/json",
+   "sha": "0xeaacb39fe4dd29756c0b7d95cc9e3908579f0595f177132f2e4352067e3aaf27",
+   "updatedAt": 1796144590,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "hero-panel-2x.webp",
+   "size": 43510,
+   "type": "image/webp",
+   "sha": "0x6ccd329377a18a62b82310a0f3a636c7ee6a538416760dd3b0194a5e773fb56f",
+   "updatedAt": 1796144709,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "hero-panel-phone-2x.webp",
+   "size": 41476,
+   "type": "image/webp",
+   "sha": "0x77a743be9318d35ad9749dddf31a281ac698c15fd07ee75c08951ba9f598b276",
+   "updatedAt": 1796144717,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "hero-panel.webp",
+   "size": 18404,
+   "type": "image/webp",
+   "sha": "0x717d61ddb5f1d02f6a64edf99262b3db0fd727dce1f26589aa39d50317f97d4f",
+   "updatedAt": 1796144723,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "vig-match-2x.webp",
+   "size": 25254,
+   "type": "image/webp",
+   "sha": "0x58721be647032ff0f205234f98bcc97157ce96bd0a72123fb2d7b6c69a09bbff",
+   "updatedAt": 1796144741,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "vig-match.webp",
+   "size": 10656,
+   "type": "image/webp",
+   "sha": "0xaa246bc99ef1989f61f95bec2247d997e6339ab1dcd09eea1f4d3bada8452fb9",
+   "updatedAt": 1796144747,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "vig-receipt-2x.webp",
+   "size": 39154,
+   "type": "image/webp",
+   "sha": "0x1e56b39dc993b31eef0fac52c12a5e430ba3c17e58c93437c03f8492d74ffb1a",
+   "updatedAt": 1796144757,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "vig-receipt.webp",
+   "size": 13584,
+   "type": "image/webp",
+   "sha": "0xb72799424b7a35da95ba0ab4639609727b2e250a58473126e90bb4fde435e68f",
+   "updatedAt": 1796144763,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "vig-refused-2x.webp",
+   "size": 26272,
+   "type": "image/webp",
+   "sha": "0x739fc02cb1075f5db9f8038a2616a90f264ea2031652f01d00b272977677da86",
+   "updatedAt": 1796144772,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "vig-refused.webp",
+   "size": 10064,
+   "type": "image/webp",
+   "sha": "0x1818044039e101864539d4dc7e24641abdc391cb36afbc59c45b0f0b65cc3405",
+   "updatedAt": 1796144778,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/v0.1.2.json",
+   "size": 2887,
+   "type": "application/json",
+   "sha": "0x1837736333e979f5c075cbe934512b047013c524e88aab3db1bad847e99b339c",
+   "updatedAt": 1796168833,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/v0.1.3.json",
+   "size": 3003,
+   "type": "application/json",
+   "sha": "0xd2bfa08dca7d445c44ba672141f9223318dc4b7f74c6a454a51815379df818ad",
+   "updatedAt": 1796188478,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TAPELIQUID",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x41daff1ac419db860a5fd454bbb9fbde1e460c9bbec5bd043be9fc838a20a23c"
+  }
+ ]
+}

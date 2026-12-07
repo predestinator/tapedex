@@ -1,0 +1,165 @@
+{
+ "name": "5382.2.323.tape",
+ "short": "5382.2.323",
+ "label": "#5382@2.323",
+ "cpu": 323,
+ "id": 5382,
+ "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+ "container": "0x9154dfae68baf1028075316b26437bcd465baf67",
+ "holder": "0x845669281b27ac9d25f382c1df57a441d26ff846",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 12,
+ "bytes": 194400,
+ "lastUpdated": 1792312296,
+ "firstUploaded": 1792312192,
+ "hasIndex": true,
+ "title": "TapeADS 企业出海-广告联盟",
+ "description": "",
+ "lang": "zh-cn",
+ "services": [],
+ "pure": false,
+ "external": [
+  "bscscan.com",
+  "www.okx.com"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 12,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xef1537dd6af2280a7514d7f0b7bdba242e719a23b443491344fca097d6d580ae",
+ "gateway": "https://5382-2-323.tapekit.org/",
+ "host": "5382-2-323",
+ "fileList": [
+  {
+   "path": "test_e2e.js",
+   "size": 161,
+   "type": "text/javascript",
+   "sha": "0x3c90d1b236e91136ba189a32c0a030dc8fd047c22a7e1220dd203835338c9c6c",
+   "updatedAt": 1792312192,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "server/package.json",
+   "size": 46,
+   "type": "application/json",
+   "sha": "0xf2d0cd24dea42e23385939883ec58d2c8e4a30c61eda5e7903584a028bd6a83d",
+   "updatedAt": 1792312198,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "server/src/env.js",
+   "size": 46,
+   "type": "text/javascript",
+   "sha": "0xf2d0cd24dea42e23385939883ec58d2c8e4a30c61eda5e7903584a028bd6a83d",
+   "updatedAt": 1792312206,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "server/src/db.js",
+   "size": 46,
+   "type": "text/javascript",
+   "sha": "0xf2d0cd24dea42e23385939883ec58d2c8e4a30c61eda5e7903584a028bd6a83d",
+   "updatedAt": 1792312215,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "server/src/x-oauth.js",
+   "size": 46,
+   "type": "text/javascript",
+   "sha": "0xf2d0cd24dea42e23385939883ec58d2c8e4a30c61eda5e7903584a028bd6a83d",
+   "updatedAt": 1792312220,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "server/src/siwe.js",
+   "size": 46,
+   "type": "text/javascript",
+   "sha": "0xf2d0cd24dea42e23385939883ec58d2c8e4a30c61eda5e7903584a028bd6a83d",
+   "updatedAt": 1792312225,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "server/src/routes/auth.js",
+   "size": 46,
+   "type": "text/javascript",
+   "sha": "0xf2d0cd24dea42e23385939883ec58d2c8e4a30c61eda5e7903584a028bd6a83d",
+   "updatedAt": 1792312232,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "server/src/index.js",
+   "size": 46,
+   "type": "text/javascript",
+   "sha": "0xf2d0cd24dea42e23385939883ec58d2c8e4a30c61eda5e7903584a028bd6a83d",
+   "updatedAt": 1792312238,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "server/README.md",
+   "size": 46,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xf2d0cd24dea42e23385939883ec58d2c8e4a30c61eda5e7903584a028bd6a83d",
+   "updatedAt": 1792312243,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "server/gitignore.txt",
+   "size": 46,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0xf2d0cd24dea42e23385939883ec58d2c8e4a30c61eda5e7903584a028bd6a83d",
+   "updatedAt": 1792312248,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "docs/deploy-checklist.md",
+   "size": 2912,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x1f6f58fbfe62b5b72e4f4a2cdd27dc83a3a9d238281e2af1c3ee739234861448",
+   "updatedAt": 1792312255,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 190913,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x2c6f0e5fbab67f322644cd2b7333784cd4cb45d329da20bd4d2cb7fb670bc693",
+   "updatedAt": 1792312296,
+   "chunks": 8,
+   "actualSha": "0x2c6f0e5fbab67f322644cd2b7333784cd4cb45d329da20bd4d2cb7fb670bc693",
+   "actualSize": 190913,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "FAB-Genisis",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xef1537dd6af2280a7514d7f0b7bdba242e719a23b443491344fca097d6d580ae"
+  }
+ ]
+}

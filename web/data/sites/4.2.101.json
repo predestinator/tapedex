@@ -1,0 +1,535 @@
+{
+ "name": "4.2.101.tape",
+ "short": "4.2.101",
+ "label": "#4@2.101",
+ "cpu": 101,
+ "id": 4,
+ "processor": "0x73153e5fd2acac604d49d6ca9fea27b750718f22",
+ "container": "0x07e0c049a3f1ba08fb5de8ab76369cd053af2e11",
+ "holder": "0x73b318c05caae0e33a63476d97353cf720ce3687",
+ "active": false,
+ "paidVia": null,
+ "fallback": "",
+ "files": 53,
+ "bytes": 1568587,
+ "lastUpdated": 1792668751,
+ "firstUploaded": 1792641635,
+ "hasIndex": true,
+ "title": "DegenDNA | Play · Mental Lab · Reset",
+ "description": "DegenDNA Mental Lab is an original, non-diagnostic self-check center for mood, stress, sleep, support and trading psychology.",
+ "lang": "zh-cn",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 53,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x54fec4a20382f19eddcfc4297f8c431d2e8d8c09cb76edc3b8afd3b948e28ab9",
+ "gateway": "https://4-2-101.tapekit.org/",
+ "host": "4-2-101",
+ "fileList": [
+  {
+   "path": "favicon.ico",
+   "size": 1376,
+   "type": "application/octet-stream",
+   "sha": "0xe80041bcd4acdc9649131d4709401462a49be77d3b2a02cd821513c8f573ca4f",
+   "updatedAt": 1792641635,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/assets/apple-touch-icon.png",
+   "size": 9365,
+   "type": "image/png",
+   "sha": "0xba06f9de588adc9b7a86f88f13792f7fcc614609cad26ff63acf82faa6c45778",
+   "updatedAt": 1792641662,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/assets/favicon-48.png",
+   "size": 2127,
+   "type": "image/png",
+   "sha": "0xd299a949970c9c049f1ccd6e4bae8ee60d6af9088bc9448145a725ace023d9a2",
+   "updatedAt": 1792641684,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/account.js",
+   "size": 11638,
+   "type": "text/javascript",
+   "sha": "0x7f05bace40bd518552be9c2ad004b6720f1f4f67c9daf0b383b0ec9316fe7f94",
+   "updatedAt": 1792641710,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/app.js",
+   "size": 53524,
+   "type": "text/javascript",
+   "sha": "0x1d9e5732a050bdcc56451b1d12efb0089a445f5c9b5678e95c0062816713720c",
+   "updatedAt": 1792641785,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/assessments.js",
+   "size": 27254,
+   "type": "text/javascript",
+   "sha": "0x2b446d4d5377586f609fd87bec6d938c0ef573a542f324425153cdf66a0cc427",
+   "updatedAt": 1792641829,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/build-mode.js",
+   "size": 250,
+   "type": "text/javascript",
+   "sha": "0xec83f509e82148ff93ca5daee99080bb56bf8c31ec153704d56191b93e64173d",
+   "updatedAt": 1792641850,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/care-tools.js",
+   "size": 6879,
+   "type": "text/javascript",
+   "sha": "0x32eb8b447c24e1350c6f93a12bc1fb7f30427f301bf4ba3985df2edc7035ea8b",
+   "updatedAt": 1792641872,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/current-state.js",
+   "size": 13211,
+   "type": "text/javascript",
+   "sha": "0xf79c21f118fb2c0c2d9a7867e96003240379a5d21374141142a78ff0a32497f1",
+   "updatedAt": 1792641895,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/play.js",
+   "size": 12721,
+   "type": "text/javascript",
+   "sha": "0x11b36105e8410a150975917873cf2f13cdcfea54d5c1cfb8363a0a64f2208e8f",
+   "updatedAt": 1792641917,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/privacy.js",
+   "size": 18664,
+   "type": "text/javascript",
+   "sha": "0x3bf337c07a4fe1288121ac856765f5ce9a11af929fcbb76a28968db24135c9b7",
+   "updatedAt": 1792641943,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/recent-type.js",
+   "size": 9583,
+   "type": "text/javascript",
+   "sha": "0x4882329c93ab941f087e94295e1d6f3b3ac6b17a4ad730f663e5aa2bd9bc96f0",
+   "updatedAt": 1792641964,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/report-copy.js",
+   "size": 7227,
+   "type": "text/javascript",
+   "sha": "0x8591d6691d0e55cbaaab51c130c3cb8e887941d24832629456cb145094a8c55b",
+   "updatedAt": 1792641987,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/report-text.js",
+   "size": 1610,
+   "type": "text/javascript",
+   "sha": "0x12ae93d9b233d71c4f116df21396c1fd0bd4f93ddbbbe3ebbb74c06adc67c13a",
+   "updatedAt": 1792642009,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/reset.js",
+   "size": 11433,
+   "type": "text/javascript",
+   "sha": "0x78befed11d90f1da88d044f9477d63db73ee326f0e5eab9d23628d7e59a0d7e8",
+   "updatedAt": 1792642038,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/result-insights.js",
+   "size": 16319,
+   "type": "text/javascript",
+   "sha": "0x80a23c5b18dc854818c6c81a88327118f525050c73d3729f639266bcbfde9457",
+   "updatedAt": 1792642060,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/scene-assessments.js",
+   "size": 27734,
+   "type": "text/javascript",
+   "sha": "0x7c7ecb6144f5fb32f6f227aa475ee1e7a519405c9e1677b3498d43ad7a13ed24",
+   "updatedAt": 1792642104,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/scoring.js",
+   "size": 19806,
+   "type": "text/javascript",
+   "sha": "0xff7564a75efd759a11c4c7d909c5cb833a8fa448a929236fdb1aa7dcf96b0af7",
+   "updatedAt": 1792642125,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/storage.js",
+   "size": 396,
+   "type": "text/javascript",
+   "sha": "0xe8c1ffc255085b60d513b82e28ba2186df61e2243a5f500bfc8d06a6db71944f",
+   "updatedAt": 1792642147,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/styles.css",
+   "size": 45104,
+   "type": "text/css",
+   "sha": "0xd83d8467812e3e36c57074c69c76b7107a513b4f48b4cf0194690686b7ecaf7a",
+   "updatedAt": 1792642191,
+   "chunks": 2,
+   "actualSha": "0xd83d8467812e3e36c57074c69c76b7107a513b4f48b4cf0194690686b7ecaf7a",
+   "actualSize": 45104,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/trading-topics.js",
+   "size": 16148,
+   "type": "text/javascript",
+   "sha": "0x03aa75824c0052b5ba27df63f009ac7bd0805dbe4fb2a2ab3cd59d4edf329413",
+   "updatedAt": 1792642213,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/src/version.js",
+   "size": 4562,
+   "type": "text/javascript",
+   "sha": "0xedb28c84d01b6346c421949facdd9e4df8021702d318e345bf2f3ead9f5f184f",
+   "updatedAt": 1792642234,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/vendor/lucide-LICENSE",
+   "size": 3208,
+   "type": "application/octet-stream",
+   "sha": "0xb495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+   "updatedAt": 1792642256,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/vendor/lucide.min.js",
+   "size": 429464,
+   "type": "text/javascript",
+   "sha": "0xfc3ec2766fddfbe26905acbd3a46e2bad7a8f8ac7ef5f30e3707b5abb750cf9a",
+   "updatedAt": 1792642649,
+   "chunks": 18,
+   "status": "ok"
+  },
+  {
+   "path": "release/deployment.json",
+   "size": 6203,
+   "type": "application/json",
+   "sha": "0x10c3e05c5064f5251ff624db64c4fe03c48cc9d4d04f04507da128a289246300",
+   "updatedAt": 1792645112,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "release/manifest.json",
+   "size": 7117,
+   "type": "application/json",
+   "sha": "0x390e6f69d1cb196f1ac5fb35e5eca12121d89ae748e9d5119dddef8a597d54a1",
+   "updatedAt": 1792642695,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 999,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xc9742850caa685afa3cb6b537fa7d1105459ff9ef64f2f36fd6afdcf21fa9e4a",
+   "updatedAt": 1792668559,
+   "chunks": 1,
+   "actualSha": "0xc9742850caa685afa3cb6b537fa7d1105459ff9ef64f2f36fd6afdcf21fa9e4a",
+   "actualSize": 999,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/assets/apple-touch-icon.png",
+   "size": 9365,
+   "type": "image/png",
+   "sha": "0xba06f9de588adc9b7a86f88f13792f7fcc614609cad26ff63acf82faa6c45778",
+   "updatedAt": 1792667402,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/assets/favicon-48.png",
+   "size": 2127,
+   "type": "image/png",
+   "sha": "0xd299a949970c9c049f1ccd6e4bae8ee60d6af9088bc9448145a725ace023d9a2",
+   "updatedAt": 1792667424,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/account.js",
+   "size": 11638,
+   "type": "text/javascript",
+   "sha": "0x7f05bace40bd518552be9c2ad004b6720f1f4f67c9daf0b383b0ec9316fe7f94",
+   "updatedAt": 1792667447,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/app.js",
+   "size": 54168,
+   "type": "text/javascript",
+   "sha": "0x328ba31d6730df14d62595f929e70f17ceb1a662ae8b8afd81c3018f8c81d1ef",
+   "updatedAt": 1792667513,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/assessments.js",
+   "size": 27254,
+   "type": "text/javascript",
+   "sha": "0x2b446d4d5377586f609fd87bec6d938c0ef573a542f324425153cdf66a0cc427",
+   "updatedAt": 1792667561,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/build-mode.js",
+   "size": 250,
+   "type": "text/javascript",
+   "sha": "0xec83f509e82148ff93ca5daee99080bb56bf8c31ec153704d56191b93e64173d",
+   "updatedAt": 1792667582,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/care-tools.js",
+   "size": 6879,
+   "type": "text/javascript",
+   "sha": "0x32eb8b447c24e1350c6f93a12bc1fb7f30427f301bf4ba3985df2edc7035ea8b",
+   "updatedAt": 1792667605,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/current-state.js",
+   "size": 13533,
+   "type": "text/javascript",
+   "sha": "0xf5b48920a2e903c8e28fc494221a2cba366becfae09cba6c263e905937507706",
+   "updatedAt": 1792667631,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/plain-reflections.js",
+   "size": 42040,
+   "type": "text/javascript",
+   "sha": "0xc824f658f62da7cfcfca83ee5259ad3b07e349f8c69df9400dfbaaf15784574b",
+   "updatedAt": 1792667681,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/play.js",
+   "size": 13429,
+   "type": "text/javascript",
+   "sha": "0xec55ee14c96cd9d7995b5b3d4dc408cf730c76d9e7170bfa8482396891557414",
+   "updatedAt": 1792667706,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/privacy.js",
+   "size": 18664,
+   "type": "text/javascript",
+   "sha": "0x3bf337c07a4fe1288121ac856765f5ce9a11af929fcbb76a28968db24135c9b7",
+   "updatedAt": 1792667728,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/recent-type.js",
+   "size": 9414,
+   "type": "text/javascript",
+   "sha": "0xd0f88a1781286dc97f79fcbf02426606876794a79d8cf9f83cb3aaecc1cc6868",
+   "updatedAt": 1792667751,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/report-copy.js",
+   "size": 5771,
+   "type": "text/javascript",
+   "sha": "0x3a0dae0c061fe477a26754220c17df56431acf59f6eb144f7865286074f945b4",
+   "updatedAt": 1792667772,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/report-text.js",
+   "size": 1702,
+   "type": "text/javascript",
+   "sha": "0xedd7a5c930b7ec9524ebaf4fc1f63e58f1fd1be1caccc6f16059fc10639b617b",
+   "updatedAt": 1792667793,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/reset.js",
+   "size": 11433,
+   "type": "text/javascript",
+   "sha": "0x78befed11d90f1da88d044f9477d63db73ee326f0e5eab9d23628d7e59a0d7e8",
+   "updatedAt": 1792667814,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/result-insights.js",
+   "size": 15512,
+   "type": "text/javascript",
+   "sha": "0x63687a5d14b5d722ee69acd669fd40b458eccb247641c387d40ff6814bbe475a",
+   "updatedAt": 1792667836,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/scene-assessments.js",
+   "size": 27734,
+   "type": "text/javascript",
+   "sha": "0x7c7ecb6144f5fb32f6f227aa475ee1e7a519405c9e1677b3498d43ad7a13ed24",
+   "updatedAt": 1792667881,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/scoring.js",
+   "size": 19806,
+   "type": "text/javascript",
+   "sha": "0xff7564a75efd759a11c4c7d909c5cb833a8fa448a929236fdb1aa7dcf96b0af7",
+   "updatedAt": 1792667903,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/storage.js",
+   "size": 396,
+   "type": "text/javascript",
+   "sha": "0xe8c1ffc255085b60d513b82e28ba2186df61e2243a5f500bfc8d06a6db71944f",
+   "updatedAt": 1792667925,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/styles.css",
+   "size": 45512,
+   "type": "text/css",
+   "sha": "0x71ca5d7055c287db30b6eef368f9e951f59dad177826b22e389c21b2664e9c02",
+   "updatedAt": 1792667968,
+   "chunks": 2,
+   "actualSha": "0x71ca5d7055c287db30b6eef368f9e951f59dad177826b22e389c21b2664e9c02",
+   "actualSize": 45512,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/trading-topics.js",
+   "size": 16148,
+   "type": "text/javascript",
+   "sha": "0x03aa75824c0052b5ba27df63f009ac7bd0805dbe4fb2a2ab3cd59d4edf329413",
+   "updatedAt": 1792667990,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/src/version.js",
+   "size": 4636,
+   "type": "text/javascript",
+   "sha": "0x370e216797b5f1e1e0d5e54b2365c474d9faab799255799ea7bf94ac3e7077db",
+   "updatedAt": 1792668012,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/vendor/lucide-LICENSE",
+   "size": 3208,
+   "type": "application/octet-stream",
+   "sha": "0xb495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+   "updatedAt": 1792668035,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mental-lab/v20261022-plain3/vendor/lucide.min.js",
+   "size": 429464,
+   "type": "text/javascript",
+   "sha": "0xfc3ec2766fddfbe26905acbd3a46e2bad7a8f8ac7ef5f30e3707b5abb750cf9a",
+   "updatedAt": 1792668451,
+   "chunks": 18,
+   "status": "ok"
+  },
+  {
+   "path": "release/v20261022-plain3/deployment.json",
+   "size": 6835,
+   "type": "application/json",
+   "sha": "0x167b99d6597bfb742459a1a43c48f34e027907c6f82a6f111064f0b3a80a1d5a",
+   "updatedAt": 1792668751,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "release/v20261022-plain3/manifest.json",
+   "size": 7747,
+   "type": "application/json",
+   "sha": "0x06356af0d2a01a48a6b8cc36d56e38f7bd530791423bf7133a2bf2cd36b10bf4",
+   "updatedAt": 1792668505,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Genesis CPU X",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x54fec4a20382f19eddcfc4297f8c431d2e8d8c09cb76edc3b8afd3b948e28ab9"
+  }
+ ]
+}

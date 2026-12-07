@@ -1,0 +1,77 @@
+{
+ "name": "2.2.168.tape",
+ "short": "2.2.168",
+ "label": "#2@2.168",
+ "cpu": 168,
+ "id": 2,
+ "processor": "0x0b4a0ba288b4d2a87fc07db5f4c929f87dfda282",
+ "container": "0x5061fb9706e145f6133303852d7f11996421132d",
+ "holder": "0x5f829a59f88c13264b408ab5cb732cd3b5bbe3b2",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 2,
+ "bytes": 20772,
+ "lastUpdated": 1793041441,
+ "firstUploaded": 1793040576,
+ "hasIndex": true,
+ "title": "BEM-DRAW · 链上抽奖",
+ "description": "0.1 BEM 抽矿机和 iPhone。开奖用 TapeOut 电路判号，结果谁都改不了。",
+ "lang": "zh-cn",
+ "services": [],
+ "pure": false,
+ "external": [
+  "tapeout.space",
+  "www.oklink.com"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 2,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x1f486a4678c2334e58708172494fea46b94271acc57cbde3edb016d66071fe04",
+ "gateway": "https://2-2-168.tapekit.org/",
+ "host": "2-2-168",
+ "fileList": [
+  {
+   "path": "bemdraw.html",
+   "size": 10386,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x390d862b58834452b4d8cb8e6a3d89427a3dac20606b60eee7196c381ad49395",
+   "updatedAt": 1793040576,
+   "chunks": 1,
+   "actualSha": "0x390d862b58834452b4d8cb8e6a3d89427a3dac20606b60eee7196c381ad49395",
+   "actualSize": 10386,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 10386,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x390d862b58834452b4d8cb8e6a3d89427a3dac20606b60eee7196c381ad49395",
+   "updatedAt": 1793041441,
+   "chunks": 1,
+   "actualSha": "0x390d862b58834452b4d8cb8e6a3d89427a3dac20606b60eee7196c381ad49395",
+   "actualSize": 10386,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "小孩哥",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x1f486a4678c2334e58708172494fea46b94271acc57cbde3edb016d66071fe04"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "name": "15.2.272.tape",
+ "short": "15.2.272",
+ "label": "#15@2.272",
+ "cpu": 272,
+ "id": 15,
+ "processor": "0x57f319cf056f72f48cf1dbb670f2a3db007aa355",
+ "container": "0x7af0647557909b07e0d92c4a8f63396120f8bdb3",
+ "holder": "0xbf385a2a9368cc08ea234ff1965b6a486a6b0b81",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 1,
+ "bytes": 165064,
+ "lastUpdated": 1796580942,
+ "firstUploaded": 1796580942,
+ "hasIndex": true,
+ "title": "Fusebox · on-chain edition",
+ "description": "Fusebox, stored byte for byte on X Layer in the container of TapeOut circuit #15 and served by TapeKit. Every number is read live from the chain.",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 1,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xce69e1c9a8116c8c373673b6dad0afbe4edd44f62b71bd7deb1c9acb0b481170",
+ "gateway": "https://15-2-272.tapekit.org/",
+ "host": "15-2-272",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 165064,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x0d5793746ab523d2a46877ee230e14b77ff2fd60a1f0b97287a10724437fcc9f",
+   "updatedAt": 1796580942,
+   "chunks": 7,
+   "actualSha": "0x0d5793746ab523d2a46877ee230e14b77ff2fd60a1f0b97287a10724437fcc9f",
+   "actualSize": 165064,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "OrderGuard",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xce69e1c9a8116c8c373673b6dad0afbe4edd44f62b71bd7deb1c9acb0b481170"
+  }
+ ]
+}

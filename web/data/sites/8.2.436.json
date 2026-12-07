@@ -1,0 +1,155 @@
+{
+ "name": "8.2.436.tape",
+ "short": "8.2.436",
+ "label": "#8@2.436",
+ "cpu": 436,
+ "id": 8,
+ "processor": "0xcc42b53b967f341534f285010f4fff67107b958a",
+ "container": "0x9d3eb98022cd08b33fa180188a925031c43e84da",
+ "holder": "0xd5e7d41d202a98c8cfa4986bbf1760e493b49222",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 11,
+ "bytes": 808088,
+ "lastUpdated": 1795985818,
+ "firstUploaded": 1795985641,
+ "hasIndex": true,
+ "title": "TapeLock: circuit-gated escrow on X Layer",
+ "description": "TapeLock: escrow whose release rule is a TapeOut circuit on X Layer.",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 11,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xff28b48608cb0afb7268e949444b9560b948bfd265686adb5f345345881729df",
+ "gateway": "https://8-2-436.tapekit.org/",
+ "host": "8-2-436",
+ "fileList": [
+  {
+   "path": "assets/ccip-Cy01RNgD.js",
+   "size": 4397,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x1a12f4d44e73b815575be2932460031277d9b0530829aab3639e721c12cbbec8",
+   "updatedAt": 1795985641,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ibm-plex-mono-latin-400-normal-DMJ8VG8y.woff2",
+   "size": 14708,
+   "type": "font/woff2",
+   "sha": "0x08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7",
+   "updatedAt": 1795985643,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2",
+   "size": 14888,
+   "type": "font/woff2",
+   "sha": "0x01d285447409c8a588692162439a038b8cbd7871309ee20267b0d2d91c6e8e22",
+   "updatedAt": 1795985645,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2",
+   "size": 22588,
+   "type": "font/woff2",
+   "sha": "0x3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e",
+   "updatedAt": 1795985648,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ibm-plex-sans-latin-500-normal-6ng42L7E.woff2",
+   "size": 24184,
+   "type": "font/woff2",
+   "sha": "0x0717336fb31fcdcde4b8deb3675bb4a0f7f6d484864afcd6751ac29975962203",
+   "updatedAt": 1795985657,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2",
+   "size": 24252,
+   "type": "font/woff2",
+   "sha": "0x8960851d691c054ed38e259bdcf1a6190d157b4203ed5bb32c632a863fb8ec2f",
+   "updatedAt": 1795985667,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ibm-plex-sans-latin-700-normal-Bxkt5Cjx.woff2",
+   "size": 22832,
+   "type": "font/woff2",
+   "sha": "0x42e7b0c143c19df9d99fd896e76b48f846edf0902d200bc29796b34d12c33aa7",
+   "updatedAt": 1795985671,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-Ci6qqg2_.css",
+   "size": 21069,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xc00624807d20aff374da3a7079e9287dedacd716ce22dfc3d2598219a196f532",
+   "updatedAt": 1795985677,
+   "chunks": 1,
+   "actualSha": "0xc00624807d20aff374da3a7079e9287dedacd716ce22dfc3d2598219a196f532",
+   "actualSize": 21069,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-DgNGRYVP.js",
+   "size": 658315,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x1295de2b8912021759e8ae45855c39910baf24016cd49495a0c9e7fe8d182608",
+   "updatedAt": 1795985813,
+   "chunks": 28,
+   "status": "ok"
+  },
+  {
+   "path": "favicon.svg",
+   "size": 250,
+   "type": "image/svg+xml",
+   "sha": "0x7dd33b5fe7fc4db9dc71107a4e5d463280092fb08d9ee4045c1785d58d525c96",
+   "updatedAt": 1795985815,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 605,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x3b5403d5d73fc5fb0566e0958651c965ee0c9f3006246a2b9b4dffb46611dd0a",
+   "updatedAt": 1795985818,
+   "chunks": 1,
+   "actualSha": "0x3b5403d5d73fc5fb0566e0958651c965ee0c9f3006246a2b9b4dffb46611dd0a",
+   "actualSize": 605,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Stamp",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xff28b48608cb0afb7268e949444b9560b948bfd265686adb5f345345881729df"
+  }
+ ]
+}

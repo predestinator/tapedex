@@ -1,0 +1,128 @@
+{
+ "name": "7.2.260.tape",
+ "short": "7.2.260",
+ "label": "#7@2.260",
+ "cpu": 260,
+ "id": 7,
+ "processor": "0x0abbcbcd6d822c79480fe8abe01952197a399008",
+ "container": "0x6a7dc4a4b0fe9bda9e12ada8185f4a0e2f48d212",
+ "holder": "0xd5cf6fdc90df47983bdb1add9e65cbacaa782fc9",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 8,
+ "bytes": 2259606,
+ "lastUpdated": 1793944470,
+ "firstUploaded": 1793574510,
+ "hasIndex": true,
+ "title": "TOPEOUT WORLD · 从一座岛，创造一个世界",
+ "description": "",
+ "lang": "zh-cn",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 8,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x27137e986cc7a71a4b9540c568bf23e2dcba9364070afa2b3122f909da283261",
+ "gateway": "https://7-2-260.tapekit.org/",
+ "host": "7-2-260",
+ "fileList": [
+  {
+   "path": "release-plan.txt",
+   "size": 4636,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0x260932db39f56f23c772b9bedb9c17359d3665dd77c01d167e5d208a14e40b7f",
+   "updatedAt": 1793574510,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 126800,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x912defc8bcc23a58e4ca0e276954dd07421e943b207718f78faab126f82d7d97",
+   "updatedAt": 1793944470,
+   "chunks": 6,
+   "actualSha": "0x912defc8bcc23a58e4ca0e276954dd07421e943b207718f78faab126f82d7d97",
+   "actualSize": 126800,
+   "status": "ok"
+  },
+  {
+   "path": "logo.svg",
+   "size": 450,
+   "type": "image/svg+xml",
+   "sha": "0x669152b4ed3de4838778afe67fbb3b0dd7d1576ef82d8748ad139df9f7869845",
+   "updatedAt": 1793574514,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "README.md",
+   "size": 3922,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xc2202af73144b107fd8525bc64ba17ec013b8723aba9ea87ab4335585e3ae9dd",
+   "updatedAt": 1793574518,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "GITHUB-UPLOAD.txt",
+   "size": 1102,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0x1711f0bb2f126792f038ab7c0163ce1d012b2ba6dc88e08db7458a5837205dd4",
+   "updatedAt": 1793574521,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "__libs/three@0.186.1/three.module.js",
+   "size": 662772,
+   "type": "text/javascript",
+   "sha": "0x9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea",
+   "updatedAt": 1793574615,
+   "chunks": 28,
+   "status": "ok"
+  },
+  {
+   "path": "__libs/three@0.186.1/three.core.js",
+   "size": 1458113,
+   "type": "text/javascript",
+   "sha": "0x9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6",
+   "updatedAt": 1793574832,
+   "chunks": 61,
+   "status": "ok"
+  },
+  {
+   "path": "submission-kit.html",
+   "size": 1811,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xe7bebe5944645cc9389e36094197e9b98db4410094de9c43882d6609dcd99d3e",
+   "updatedAt": 1793574842,
+   "chunks": 1,
+   "actualSha": "0xe7bebe5944645cc9389e36094197e9b98db4410094de9c43882d6609dcd99d3e",
+   "actualSize": 1811,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "SonicMint",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x27137e986cc7a71a4b9540c568bf23e2dcba9364070afa2b3122f909da283261"
+  }
+ ]
+}

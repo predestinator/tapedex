@@ -1,0 +1,92 @@
+{
+ "name": "1.2.402.tape",
+ "short": "1.2.402",
+ "label": "#1@2.402",
+ "cpu": 402,
+ "id": 1,
+ "processor": "0x0c7e6be748b0a0819e5f624bc3bdaad07dc3ac8e",
+ "container": "0xc82a0b8f383767009c9b5b2d52bc31f744437515",
+ "holder": "0xc01ab5d838a31b5b81e2fd6ce4d7ae33e79f8c26",
+ "active": false,
+ "paidVia": null,
+ "fallback": "",
+ "files": 4,
+ "bytes": 43317,
+ "lastUpdated": 1793521674,
+ "firstUploaded": 1793520989,
+ "hasIndex": true,
+ "title": "IGNIX Test — X Layer 发射预检",
+ "description": "",
+ "lang": "zh",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 4,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x432ef764cb20f763f8774b512ddb5527de3cfa86f9f3b39d7cd8fa63265dddc5",
+ "gateway": "https://1-2-402.tapekit.org/",
+ "host": "1-2-402",
+ "fileList": [
+  {
+   "path": "releases/0x3cd55e62cf2e9c2a352e6075d6e68d2d8ce187d3a1a11369a8de81c46b4051c3/index.html",
+   "size": 781,
+   "type": "text/html",
+   "sha": "0xcde793567525d839876e2811bd1d5cbe6288a8e20ef6aa7e1ca214b0d9cb75bc",
+   "updatedAt": 1793520989,
+   "chunks": 1,
+   "actualSha": "0xcde793567525d839876e2811bd1d5cbe6288a8e20ef6aa7e1ca214b0d9cb75bc",
+   "actualSize": 781,
+   "status": "ok"
+  },
+  {
+   "path": "releases/0x3cd55e62cf2e9c2a352e6075d6e68d2d8ce187d3a1a11369a8de81c46b4051c3/tpk-loader.js",
+   "size": 10062,
+   "type": "text/javascript",
+   "sha": "0x04bebf2cdde0baa4ce54f5089526eb1b32d2dace0c76a4e4b4f4b945d0f5ffca",
+   "updatedAt": 1793521133,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/0x3cd55e62cf2e9c2a352e6075d6e68d2d8ce187d3a1a11369a8de81c46b4051c3/g0.tpk",
+   "size": 31537,
+   "type": "application/octet-stream",
+   "sha": "0x25d52a8e82c7a630fba5bbae662046e61aadaab073adea623ecf9c7d0d24e771",
+   "updatedAt": 1793521377,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 937,
+   "type": "text/html",
+   "sha": "0x8e9ad8b8ee90b833a3768abc49ec8730f6e127f3ee2444ee5b1fad2a1e3bb4b1",
+   "updatedAt": 1793521674,
+   "chunks": 1,
+   "actualSha": "0x8e9ad8b8ee90b833a3768abc49ec8730f6e127f3ee2444ee5b1fad2a1e3bb4b1",
+   "actualSize": 937,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TapeLaunch Container",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x432ef764cb20f763f8774b512ddb5527de3cfa86f9f3b39d7cd8fa63265dddc5"
+  }
+ ]
+}

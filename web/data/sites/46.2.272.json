@@ -1,0 +1,130 @@
+{
+ "name": "46.2.272.tape",
+ "short": "46.2.272",
+ "label": "#46@2.272",
+ "cpu": 272,
+ "id": 46,
+ "processor": "0x57f319cf056f72f48cf1dbb670f2a3db007aa355",
+ "container": "0x82602abf235ef8cc5cd1e03ce79b0269c2246440",
+ "holder": "0x7a6d6251aa5bc182e7d3b70ff08d6a00054e65d9",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 8,
+ "bytes": 254609,
+ "lastUpdated": 1796567406,
+ "firstUploaded": 1796567293,
+ "hasIndex": true,
+ "title": "Tapout — Ship the final cut",
+ "description": "Tapout helps teams shape, refine, and ship polished digital experiences with clarity and confidence.",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 8,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xa08a3d804b24e6fad1991518947394dadaef4462cce388ff76342d2d07572f21",
+ "gateway": "https://46-2-272.tapekit.org/",
+ "host": "46-2-272",
+ "fileList": [
+  {
+   "path": "404.html",
+   "size": 1172,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xab4482db393e11a84fb7916d8e03fd04f29f66e6b9ce97ae99de8a7fdcbb72bb",
+   "updatedAt": 1796567293,
+   "chunks": 1,
+   "actualSha": "0xab4482db393e11a84fb7916d8e03fd04f29f66e6b9ce97ae99de8a7fdcbb72bb",
+   "actualSize": 1172,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-C_XwRDoQ.js",
+   "size": 236529,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa7e1f3e8ea91a4cda6038dfa8a0c256edba802db089fbea3ab8c541a0c7c8bcf",
+   "updatedAt": 1796567362,
+   "chunks": 10,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-LJpYBMeT.css",
+   "size": 14244,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x646a073b6d9f47322fb9e3b0a1c00789fe6c0b01b129ec394db56253d36d6e11",
+   "updatedAt": 1796567370,
+   "chunks": 1,
+   "actualSha": "0x646a073b6d9f47322fb9e3b0a1c00789fe6c0b01b129ec394db56253d36d6e11",
+   "actualSize": 14244,
+   "status": "ok"
+  },
+  {
+   "path": "deweb-test.json",
+   "size": 189,
+   "type": "application/json",
+   "sha": "0x117e16a382406e208b81db87ce76483f51b5761cc258b4b0326410c5224ab252",
+   "updatedAt": 1796567378,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "deweb-verify.svg",
+   "size": 359,
+   "type": "image/svg+xml",
+   "sha": "0x05edea1f5eab95ecef870402676dcde9cbfb1b566ab6c9fd79b80f46722bedca",
+   "updatedAt": 1796567386,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "favicon.svg",
+   "size": 468,
+   "type": "image/svg+xml",
+   "sha": "0x547668fc010e72141999ce4aa52ca4357c44a426ac29ed8edf3eaa679fff0ec8",
+   "updatedAt": 1796567394,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 1076,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xf03bf6931f53e802cbb6410781ce8190f666ba2b77fc9c47d3681512c92feb6a",
+   "updatedAt": 1796567401,
+   "chunks": 1,
+   "actualSha": "0xf03bf6931f53e802cbb6410781ce8190f666ba2b77fc9c47d3681512c92feb6a",
+   "actualSize": 1076,
+   "status": "ok"
+  },
+  {
+   "path": "og-image.svg",
+   "size": 572,
+   "type": "image/svg+xml",
+   "sha": "0xbe78b8cb27198354f0a79ceaee444732972c99714ce94fcd2aa7649f453c1b34",
+   "updatedAt": 1796567406,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "OrderGuard",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xa08a3d804b24e6fad1991518947394dadaef4462cce388ff76342d2d07572f21"
+  }
+ ]
+}

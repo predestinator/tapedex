@@ -1,0 +1,211 @@
+{
+ "name": "1.2.382.tape",
+ "short": "1.2.382",
+ "label": "#1@2.382",
+ "cpu": 382,
+ "id": 1,
+ "processor": "0xdc76f123838b5398a173d215a2c8338ad189c9a8",
+ "container": "0xb309f98e699ce69a50a2136700337ba656bc145e",
+ "holder": "0x04974a7f899813dbaf0046469ea73ff0a5e352f3",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 17,
+ "bytes": 576644,
+ "lastUpdated": 1795146624,
+ "firstUploaded": 1795146215,
+ "hasIndex": true,
+ "title": "TapePool",
+ "description": "",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 17,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x0f6b654f693831091224bbaa382fef237019a5b8794fa767d0c6d03c03a53eea",
+ "gateway": "https://1-2-382.tapekit.org/",
+ "host": "1-2-382",
+ "fileList": [
+  {
+   "path": "assets/about-home-WJwsXJyM.svg",
+   "size": 14223,
+   "type": "image/svg+xml",
+   "sha": "0xe36c32c17d87eaa69e18ad21c2cb41ff9a0bb95f39943c7bbddcfd9078f31b0a",
+   "updatedAt": 1795146215,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/about-login-D9oo_fou.svg",
+   "size": 7365,
+   "type": "image/svg+xml",
+   "sha": "0x433b35ce2f0d7662b7e486730be093ce6c94f07cd18a2a740d54c24c9027554b",
+   "updatedAt": 1795146226,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/bem-uXIrEN8o.png",
+   "size": 10357,
+   "type": "image/png",
+   "sha": "0x9d4551c0e4b63dc404716649f6c6112ebc29dbefe818a708760a0c7d755d7264",
+   "updatedAt": 1795146237,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/fabx-BIKWDa0s.png",
+   "size": 6473,
+   "type": "image/png",
+   "sha": "0x545aae7f75578a6e0541ca66510f001b55d8e4b25f680e4d4167ae4f691ede7a",
+   "updatedAt": 1795146247,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/favicon-uSJWjVGO.svg",
+   "size": 436,
+   "type": "image/svg+xml",
+   "sha": "0x6d017d61ddb15ad33622d30ce969be1403607e479a0771682e1baf8b3491299c",
+   "updatedAt": 1795146258,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-DgtW1Pdf.css",
+   "size": 39128,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x153e2ac8aa13fd5bc073b896995eeed3096bc31a230bf0fc2fd7743cebe59f81",
+   "updatedAt": 1795146510,
+   "chunks": 4,
+   "actualSha": "0x153e2ac8aa13fd5bc073b896995eeed3096bc31a230bf0fc2fd7743cebe59f81",
+   "actualSize": 39128,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-DneKFt3-.js",
+   "size": 376970,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x16d9ad1a1da6855986625833d53465a7f5ce1e030977b6ff499c54d007c575d7",
+   "updatedAt": 1795146586,
+   "chunks": 32,
+   "status": "ok"
+  },
+  {
+   "path": "assets/jetbrains-mono-latin-500-normal-BWZEU5yA.woff2",
+   "size": 21832,
+   "type": "font/woff2",
+   "sha": "0xcb182feeed4d798ff6961d3c79f7026279448fca0676438aaecb21f3fc39553a",
+   "updatedAt": 1795146591,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/logo-CppeFGr7.svg",
+   "size": 6275,
+   "type": "image/svg+xml",
+   "sha": "0xc78a0b1f84bfde5158cd04eff6327d3131f8d18c0f90fff2fe6c0d518b81ddc8",
+   "updatedAt": 1795146593,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/sora-latin-400-normal-CRt88UEn.woff2",
+   "size": 14724,
+   "type": "font/woff2",
+   "sha": "0x98141d7eaa6e9ee35e0827d279018cd33c3e59c6650541ec7de1c692efd93942",
+   "updatedAt": 1795146599,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/sora-latin-600-normal-Cdg4DaK0.woff2",
+   "size": 15000,
+   "type": "font/woff2",
+   "sha": "0xfa9ab76f30510ad92153c6d6d72d0508884b85e9f0148abdfa963231b2a4845a",
+   "updatedAt": 1795146604,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/tapeout-BPsjxd3B.jpg",
+   "size": 10466,
+   "type": "image/jpeg",
+   "sha": "0xbd0a1d3bda902ec568bbb91335d8e608c6344452dfa8929bb72efc430c98893a",
+   "updatedAt": 1795146606,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/tpbem-B6xqVzTr.png",
+   "size": 6944,
+   "type": "image/png",
+   "sha": "0x06036d13d927bfe8fd1bd507da1cbb41ce9efcfd6d57f7ab1d4440797b021fce",
+   "updatedAt": 1795146609,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/view-BEJXX-H0.js",
+   "size": 28343,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa89e55a9e95099810e604e442a303c792516da0fee78363b4419896acc0d7a85",
+   "updatedAt": 1795146616,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "assets/view-BT-amiOx.css",
+   "size": 11535,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xa5eb9e40dad4d0682bc662c7c9588046d1df29b12930bc047b072880aae6016f",
+   "updatedAt": 1795146619,
+   "chunks": 1,
+   "actualSha": "0xa5eb9e40dad4d0682bc662c7c9588046d1df29b12930bc047b072880aae6016f",
+   "actualSize": 11535,
+   "status": "ok"
+  },
+  {
+   "path": "assets/xlayer-Bz34FYtb.jpg",
+   "size": 5570,
+   "type": "image/jpeg",
+   "sha": "0xa9d9b54b9102c6d9490bf29b9806f0a9198fb73381bfe0a6e3beb156626abc0d",
+   "updatedAt": 1795146621,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 1003,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xd7481d89459ea80fdedcb0d92a09c9d7b614e2d95da9ffb6b234dcbc5db2c887",
+   "updatedAt": 1795146624,
+   "chunks": 1,
+   "actualSha": "0xd7481d89459ea80fdedcb0d92a09c9d7b614e2d95da9ffb6b234dcbc5db2c887",
+   "actualSize": 1003,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Tape Pool Policy",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x0f6b654f693831091224bbaa382fef237019a5b8794fa767d0c6d03c03a53eea"
+  }
+ ]
+}

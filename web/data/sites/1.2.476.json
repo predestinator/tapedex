@@ -1,0 +1,66 @@
+{
+ "name": "1.2.476.tape",
+ "short": "1.2.476",
+ "label": "#1@2.476",
+ "cpu": 476,
+ "id": 1,
+ "processor": "0xb57a16b229594393d6aed95fd3279442c470de8d",
+ "container": "0xc8888e01daf0e3386edd8e1986527067b7535620",
+ "holder": "0x2e69a524fda9fa745ab7db34b793a5d231390385",
+ "active": false,
+ "paidVia": null,
+ "fallback": "",
+ "files": 1,
+ "bytes": 15303,
+ "lastUpdated": 1796264188,
+ "firstUploaded": 1796264188,
+ "hasIndex": true,
+ "title": "TapeGate Agent — Live Verdict Dashboard · X Layer",
+ "description": "",
+ "lang": "en",
+ "services": [],
+ "pure": false,
+ "external": [
+  "github.com",
+  "www.oklink.com"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 1,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xaa9ba80afe7987871c2122147bce2e2c3ae10a4736dddbd10ae50b19ac0194f7",
+ "gateway": "https://1-2-476.tapekit.org/",
+ "host": "1-2-476",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 15303,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xfdea6d857064d3a92a60ea02313c7d5f24603bff02c01a40ef4cf408f9a233ad",
+   "updatedAt": 1796264188,
+   "chunks": 1,
+   "actualSha": "0xfdea6d857064d3a92a60ea02313c7d5f24603bff02c01a40ef4cf408f9a233ad",
+   "actualSize": 15303,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TapeGate",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xaa9ba80afe7987871c2122147bce2e2c3ae10a4736dddbd10ae50b19ac0194f7"
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "name": "5.2.423.tape",
+ "short": "5.2.423",
+ "label": "#5@2.423",
+ "cpu": 423,
+ "id": 5,
+ "processor": "0x0f096f9669b082df098db16157aeb848bd59d504",
+ "container": "0x2cd1fd807aace59afa7daa8a3c8c347024fab595",
+ "holder": "0x6d965764352a7a8985dd11998339010ff991ec98",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 25,
+ "bytes": 1719109,
+ "lastUpdated": 1796323987,
+ "firstUploaded": 1796068575,
+ "hasIndex": true,
+ "title": "Outguard X",
+ "description": "",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 25,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xfccb22b3cd1c031a7be23a3b0ba78086769b6622b812a7d29dea129c81bba39b",
+ "gateway": "https://5-2-423.tapekit.org/",
+ "host": "5-2-423",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 10967,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x035a7e44999d06a25f16f8a3483980784e356bb211950117044fb69eb08bd0c9",
+   "updatedAt": 1796323920,
+   "chunks": 1,
+   "actualSha": "0x035a7e44999d06a25f16f8a3483980784e356bb211950117044fb69eb08bd0c9",
+   "actualSize": 10967,
+   "status": "ok"
+  },
+  {
+   "path": "style.css",
+   "size": 30327,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xc4e43c68892a49dce0851c838332e21f6b592cfc29d8ab0ba62302307f9287d2",
+   "updatedAt": 1796323928,
+   "chunks": 2,
+   "actualSha": "0xc4e43c68892a49dce0851c838332e21f6b592cfc29d8ab0ba62302307f9287d2",
+   "actualSize": 30327,
+   "status": "ok"
+  },
+  {
+   "path": "adapters/real.js",
+   "size": 7996,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb1206d1535d5ac4cc30583b5677927bfa14a94adcfb60480c8934d4d38903c1c",
+   "updatedAt": 1796323931,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "client/src/index.js",
+   "size": 91357,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x57b83537429af24e1f140846f014583da79a2cf8de9a627fea115da3303252cf",
+   "updatedAt": 1796323945,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "client/src/store.js",
+   "size": 4786,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xd0d81d85fc4f74c5c9851bd34da1b82fc7f0c2126f8d2ea93dd66e2eb61255ac",
+   "updatedAt": 1796323948,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "client/src/errors.js",
+   "size": 7491,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xe0ee634e11614ec06360b7d850e632ee68fa5db5ad8602c9a175959cf74990c4",
+   "updatedAt": 1796323950,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "client/src/abi.generated.js",
+   "size": 73929,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x634b7bec70b906e52efc9d456e74c437f66d529ae891800cd02154069c6beefb",
+   "updatedAt": 1796068575,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "vendor/ethers-6.17.0.min.js",
+   "size": 522050,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb016b0c3898c78fd8156466eb1ff1f42c9df951c2f0d64c9bdf799fe745b0a6c",
+   "updatedAt": 1796068638,
+   "chunks": 22,
+   "status": "ok"
+  },
+  {
+   "path": "client/src/wallet.js",
+   "size": 54051,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x245557a42d65d0777b1bea3b51439059165d9afc2b1bd7909ddae53cb5ec2fb2",
+   "updatedAt": 1796323961,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "client/src/decode.js",
+   "size": 14410,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x07dad3254c5fdf3ef5d92d78face404704ff1f893b24e4a44558f2459767d5df",
+   "updatedAt": 1796323965,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "client/src/map.js",
+   "size": 3029,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xe1c136781116ae841926540880a62f5a4c8dd5d870029e22247bc43bb72cc337",
+   "updatedAt": 1796068651,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "client/src/keys.js",
+   "size": 6898,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x86b054eebb2c4b8d1a6c1b3e660fae0e8a4d5d28d2abe1c952ae15b6f86733e6",
+   "updatedAt": 1796323968,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "client/src/tx.js",
+   "size": 29250,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x7ebd4c567885b6bd33a1a4fcf90966a357846359b959b0e39e46598fd72931cf",
+   "updatedAt": 1796111454,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "client/src/config.js",
+   "size": 1459,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x9cdf6bcd21bc07b32d854d0e56f3361aff57c847aea31c5e07a34c6de53ca240",
+   "updatedAt": 1796072974,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "client/src/limiter.js",
+   "size": 13650,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x7628d47e2361fb7cc4dacba947155ef2635c68dc968401fcd9aefd36c4f9db34",
+   "updatedAt": 1796075205,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "client/src/provider.js",
+   "size": 3835,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf7532b221727d21f7950b959fd4bd14a2b71dd07210b2e507f5eb1261c8fdad0",
+   "updatedAt": 1796119572,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "chain.js",
+   "size": 18044,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x0e2b2fee81a9cca2d777535056af0aa273a1264eabb6e4b2c9c0166dbc9fbeed",
+   "updatedAt": 1796323972,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "app.js",
+   "size": 76899,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x43603be092f6716bc5f3d9181fa34c821671116271b1c1485d869bc15be9f81f",
+   "updatedAt": 1796323987,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "scene.js",
+   "size": 26947,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x22224eb3b67cf1633ea5b59226cf0cbc91661519c483eb84db83371caa5d04bf",
+   "updatedAt": 1796068689,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "vendor/three-0.160.0/examples/jsm/controls/OrbitControls.js",
+   "size": 29868,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x5a44a9e86a2a0fb11933eed69bc2cd33c76a496854c1aed6ed776efa87d7b064",
+   "updatedAt": 1796068693,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "vendor/three-0.160.0/build/three.module.min.js",
+   "size": 670681,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x3e690ac7d180b0aadf0891bea39eec643e29e2d3e75c99b18689518665f69ba6",
+   "updatedAt": 1796068781,
+   "chunks": 28,
+   "status": "ok"
+  },
+  {
+   "path": "format.js",
+   "size": 11037,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x51540afce8b33cdc8220d434890eef3d91b5ba0bfc7ba034bd677cd9d07bab91",
+   "updatedAt": 1796068783,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "adapters/fake.js",
+   "size": 2422,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x35625538ec91257f751d64fd4c6608de35fd7fc601c4cb8af053f3de3bbe5ddd",
+   "updatedAt": 1796068786,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "config.json",
+   "size": 394,
+   "type": "application/json",
+   "sha": "0xe833049e7a8665b6f84078922a0ccaa6212afe25668474f9fb1eba22ca47b44a",
+   "updatedAt": 1796141321,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "client/src/derive.js",
+   "size": 7332,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x7f89d22a6ee3b7e05a852a5a618c0272f935910384a2a55eb7c065567afa2f61",
+   "updatedAt": 1796323952,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Forkcast",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xfccb22b3cd1c031a7be23a3b0ba78086769b6622b812a7d29dea129c81bba39b"
+  }
+ ]
+}

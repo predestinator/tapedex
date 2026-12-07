@@ -1,0 +1,67 @@
+{
+ "name": "1.2.230.tape",
+ "short": "1.2.230",
+ "label": "#1@2.230",
+ "cpu": 230,
+ "id": 1,
+ "processor": "0x8a60b4a4bcf4066f5e5f9a406fe09c5e4f52a58e",
+ "container": "0x550046eb68f9c5cf9d41f56ed5893b0307f4ce54",
+ "holder": "0x934d315c0a9c0866d393b722c1805f2b6b20b816",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 1,
+ "bytes": 13614,
+ "lastUpdated": 1790585257,
+ "firstUploaded": 1790585257,
+ "hasIndex": true,
+ "title": "Nandout · served from X Layer",
+ "description": "Nandout: a programmable on-chain decision layer on X Layer. Taped-out TapeOut circuits gate Ignix launches, set Uniswap v4 fee tiers and fix where fees go. This page is stored on X Layer.",
+ "lang": "en",
+ "services": [],
+ "pure": false,
+ "external": [
+  "nandout.xyz",
+  "github.com",
+  "www.oklink.com"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 1,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x6e8bd28e0299ad8dd478f2363f0a334b313b2ffaf00429c66844898591050ff9",
+ "gateway": "https://1-2-230.tapekit.org/",
+ "host": "1-2-230",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 13614,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xe1b68f30ffce15655916c59f52b4313398d79a1bdaf075bae81639c92f9279a3",
+   "updatedAt": 1790585257,
+   "chunks": 1,
+   "actualSha": "0xe1b68f30ffce15655916c59f52b4313398d79a1bdaf075bae81639c92f9279a3",
+   "actualSize": 13614,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Nandout",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x6e8bd28e0299ad8dd478f2363f0a334b313b2ffaf00429c66844898591050ff9"
+  }
+ ]
+}

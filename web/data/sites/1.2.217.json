@@ -1,0 +1,63 @@
+{
+ "name": "1.2.217.tape",
+ "short": "1.2.217",
+ "label": "#1@2.217",
+ "cpu": 217,
+ "id": 1,
+ "processor": "0x7ce6b17261336f764646e6f857b8a64115e44411",
+ "container": "0x78af18a7ce6e23470bb9fcc86027120dfa1450dd",
+ "holder": "0x4709f3eaf0380cf9e1f9279ca77d0a476801ea92",
+ "active": false,
+ "paidVia": null,
+ "fallback": "index.html",
+ "files": 1,
+ "bytes": 6,
+ "lastUpdated": 1790147265,
+ "firstUploaded": 1790147265,
+ "hasIndex": true,
+ "title": "",
+ "description": "",
+ "lang": "",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 1,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xd5a53eac662d546f99b58688eaed381b58d59c9d753f9e7db47ce79a8f240ad6",
+ "gateway": "https://1-2-217.tapekit.org/",
+ "host": "1-2-217",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 6,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03",
+   "updatedAt": 1790147265,
+   "chunks": 1,
+   "actualSha": "0x5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03",
+   "actualSize": 6,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "HashPort Dev",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xd5a53eac662d546f99b58688eaed381b58d59c9d753f9e7db47ce79a8f240ad6"
+  }
+ ]
+}

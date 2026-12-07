@@ -1,0 +1,193 @@
+{
+ "name": "1.2.344.tape",
+ "short": "1.2.344",
+ "label": "#1@2.344",
+ "cpu": 344,
+ "id": 1,
+ "processor": "0x5fe2caecced2f8c31ef73bbb0f0cee03f9bed279",
+ "container": "0xc17315daccfd657a249c2bc8ba6576bafd06940e",
+ "holder": "0xf64be6a1975af587c8883271ec46f72960cee7f3",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 15,
+ "bytes": 10726216,
+ "lastUpdated": 1793378319,
+ "firstUploaded": 1792262027,
+ "hasIndex": true,
+ "title": "TapePack · DeWEB 链上前端压缩",
+ "description": "",
+ "lang": "zh",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 15,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x0f9f14ea4beedcba72482544d457660aec2661d9b5a1e42fe6664e94f32d50ea",
+ "gateway": "https://1-2-344.tapekit.org/",
+ "host": "1-2-344",
+ "fileList": [
+  {
+   "path": "g0.tpk",
+   "size": 1774092,
+   "type": "application/octet-stream",
+   "sha": "0x0d144df046c804ea076963cbed0d4d0e5552c708bbf3be2c843e76352352e4b0",
+   "updatedAt": 1792782401,
+   "chunks": 74,
+   "status": "ok"
+  },
+  {
+   "path": "g1.tpk",
+   "size": 152833,
+   "type": "application/octet-stream",
+   "sha": "0xe1f4306cb3ef0b4aaffcab0e58368908de3e96198f3bbe1a511dc6ae8fa92e5b",
+   "updatedAt": 1792782404,
+   "chunks": 7,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 346,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x758d3e839a784cdb4db6a74d9407b82ffe77c030965f582ff5fd4adf7f6d516f",
+   "updatedAt": 1792262027,
+   "chunks": 1,
+   "actualSha": "0x758d3e839a784cdb4db6a74d9407b82ffe77c030965f582ff5fd4adf7f6d516f",
+   "actualSize": 346,
+   "status": "ok"
+  },
+  {
+   "path": "tpk-loader.js",
+   "size": 5328,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xccd924f17b53bf6598f299cdf5b808bc837d32879cfc4bcba511d9132eda3fe0",
+   "updatedAt": 1793378217,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "g2.tpk",
+   "size": 813145,
+   "type": "application/octet-stream",
+   "sha": "0x704f15f279c0b86962dd646ccd162351d1d7398f4604d4140d8e49229c77f2e9",
+   "updatedAt": 1792782421,
+   "chunks": 34,
+   "status": "ok"
+  },
+  {
+   "path": "fixture-site/index.html",
+   "size": 345,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x16fcf9616f889a0a0dfcf1b116da8d8ff44c9c61a3bac684ef151be4bbf603ac",
+   "updatedAt": 1792262030,
+   "chunks": 1,
+   "actualSha": "0x16fcf9616f889a0a0dfcf1b116da8d8ff44c9c61a3bac684ef151be4bbf603ac",
+   "actualSize": 345,
+   "status": "ok"
+  },
+  {
+   "path": "fixture-site/page2.html",
+   "size": 331,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x0f0459e6b1801535a9032d39a1e93d1ee6b19dd932bf7756e7bcc5aab9a39945",
+   "updatedAt": 1792262031,
+   "chunks": 1,
+   "actualSha": "0x0f0459e6b1801535a9032d39a1e93d1ee6b19dd932bf7756e7bcc5aab9a39945",
+   "actualSize": 331,
+   "status": "ok"
+  },
+  {
+   "path": "g2c.tpk",
+   "size": 2222551,
+   "type": "application/octet-stream",
+   "sha": "0x5f678265fd2ef8ea2ebf4048b61b42f84eb2aeb47bca09ff3ee9f9f58182fbc6",
+   "updatedAt": 1792782528,
+   "chunks": 93,
+   "status": "ok"
+  },
+  {
+   "path": "g2b.tpk",
+   "size": 1899121,
+   "type": "application/octet-stream",
+   "sha": "0x7bca0353a83e61362a4603cf3de4d42577d38f6d4fbd36d95aab024882a515b8",
+   "updatedAt": 1792782468,
+   "chunks": 80,
+   "status": "ok"
+  },
+  {
+   "path": "d1.tpk",
+   "size": 230837,
+   "type": "application/octet-stream",
+   "sha": "0x76eaff4084756f653da23a07e4219e798031bc9c321a9b99a2a46ad6d6b3a973",
+   "updatedAt": 1792783665,
+   "chunks": 10,
+   "status": "ok"
+  },
+  {
+   "path": "d1l.tpk",
+   "size": 1102677,
+   "type": "application/octet-stream",
+   "sha": "0x3c301c93a79db1164035448c0238c7cab8012c9f3b2b540e948596982dc02daf",
+   "updatedAt": 1792783708,
+   "chunks": 46,
+   "status": "ok"
+  },
+  {
+   "path": "d1m.tpk",
+   "size": 18216,
+   "type": "application/octet-stream",
+   "sha": "0x8b33bc72b691b95a360a555d01e86ec6720d96f238bca3d0c25d11c8343f8b37",
+   "updatedAt": 1792783709,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "d2.tpk",
+   "size": 1739159,
+   "type": "application/octet-stream",
+   "sha": "0x06a07410040cecf14274084196abf796d6724b71b221cb9b66b267fe5135e67a",
+   "updatedAt": 1793378286,
+   "chunks": 73,
+   "status": "ok"
+  },
+  {
+   "path": "d2s.tpk",
+   "size": 9630,
+   "type": "application/octet-stream",
+   "sha": "0xdd55ada5566491682dd15dcf39188626f6b089559d978e0d7dff7462b8e6baab",
+   "updatedAt": 1793378287,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "d2l.tpk",
+   "size": 757605,
+   "type": "application/octet-stream",
+   "sha": "0x60fe4b1ef18dfc2d4f3cf2657b3bf9c2d15e47aa18bb2a26ff3d174718e3091e",
+   "updatedAt": 1793378319,
+   "chunks": 32,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "testtheWho",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x0f9f14ea4beedcba72482544d457660aec2661d9b5a1e42fe6664e94f32d50ea"
+  }
+ ]
+}

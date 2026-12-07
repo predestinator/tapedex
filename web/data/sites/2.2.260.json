@@ -1,0 +1,79 @@
+{
+ "name": "2.2.260.tape",
+ "short": "2.2.260",
+ "label": "#2@2.260",
+ "cpu": 260,
+ "id": 2,
+ "processor": "0x0abbcbcd6d822c79480fe8abe01952197a399008",
+ "container": "0x6946c3e7c0296b6964ad1e96898e19e0a67967d4",
+ "holder": "0x8c63155223e3c7a3a477473cbeff850eb92c289e",
+ "active": false,
+ "paidVia": null,
+ "fallback": "",
+ "files": 3,
+ "bytes": 954809,
+ "lastUpdated": 1791162497,
+ "firstUploaded": 1791160018,
+ "hasIndex": false,
+ "title": "",
+ "description": "",
+ "lang": "",
+ "services": [],
+ "pure": null,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 3,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xd255822b0024834f7ece1a876b01c301ee12012fc3534991a8a635fa58d5732a",
+ "gateway": "https://2-2-260.tapekit.org/",
+ "host": "2-2-260",
+ "fileList": [
+  {
+   "path": "music/2.260.cover.png",
+   "size": 217946,
+   "type": "image/png",
+   "sha": "0x9a33c326a1586019c1352e94355211cd68a05191334bd6b08f726858da080192",
+   "updatedAt": 1791160018,
+   "chunks": 10,
+   "status": "ok"
+  },
+  {
+   "path": "music/2.260.m4a",
+   "size": 735440,
+   "type": "audio/x-m4a",
+   "sha": "0x0b9ebe42510f0f3540cf9c5740799d56054d82e8f5ef016a25cec44e0b784fda",
+   "updatedAt": 1791160034,
+   "chunks": 31,
+   "status": "ok"
+  },
+  {
+   "path": "music/2.260.lrc",
+   "size": 1423,
+   "type": "text/plain",
+   "sha": "0xb92456e3f65c87eacc2c24d58b70dffac714a46ec78b37104824d6314dcc5fad",
+   "updatedAt": 1791162497,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "SonicMint",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xd255822b0024834f7ece1a876b01c301ee12012fc3534991a8a635fa58d5732a"
+  }
+ ]
+}

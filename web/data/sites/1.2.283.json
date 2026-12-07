@@ -1,0 +1,472 @@
+{
+ "name": "1.2.283.tape",
+ "short": "1.2.283",
+ "label": "#1@2.283",
+ "cpu": 283,
+ "id": 1,
+ "processor": "0xac90a95bd11eb67a2dd83ab7ecc0ea9b521def0b",
+ "container": "0x911350102b2d81a1e8a816638d429a16b80b8ee2",
+ "holder": "0x84ce7bae1b788c7ad985d57721ca428b401ae34d",
+ "active": false,
+ "paidVia": null,
+ "fallback": "",
+ "files": 46,
+ "bytes": 519410,
+ "lastUpdated": 1791462640,
+ "firstUploaded": 1791311402,
+ "hasIndex": true,
+ "title": "Covenant · a token’s tax, routed by a chip",
+ "description": "Your token's tax, routed by a chip anyone can read and nobody can change. Read, draw and replay TapeOut circuits on X Layer with no wallet.",
+ "lang": "en",
+ "services": [],
+ "pure": false,
+ "external": [
+  "github.com"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 46,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x9f4b3412cc1c3dc5cdde46ad1b7a05fe3119af974702496c5bfbeb2332bb23ba",
+ "gateway": "https://1-2-283.tapekit.org/",
+ "host": "1-2-283",
+ "fileList": [
+  {
+   "path": "og.jpg",
+   "size": 52670,
+   "type": "image/jpeg",
+   "sha": "0xdfa8faec275d4d6e63e5d4a95f03f6c3cf737f42a90add14b1f50a1627bae87f",
+   "updatedAt": 1791396473,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "assets/tapeout-COYlWpbf.js",
+   "size": 1875,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x2608c4837f6f27aa6b6dc680986f1ec89486190f906d6460f67efc45245e0798",
+   "updatedAt": 1791396466,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/style-CO7nQWDO.css",
+   "size": 40975,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x595f8613ff81319e1bbb3debdd06dd94367a623e41f292b3dc90677ff70fa087",
+   "updatedAt": 1791462637,
+   "chunks": 2,
+   "actualSha": "0x595f8613ff81319e1bbb3debdd06dd94367a623e41f292b3dc90677ff70fa087",
+   "actualSize": 40975,
+   "status": "ok"
+  },
+  {
+   "path": "assets/src-CGs7TkmH.js",
+   "size": 13202,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xdbe4c8c9f31ea1e1f95e9bffa6857f7081b534d876f5b8a44193c860bf110f28",
+   "updatedAt": 1791396459,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/sim-a8UvPvN-.js",
+   "size": 31641,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x4b94d81eacafbe698d359a2fb658bbf386eaf57284e2cdf8b8bf3ca9d50401a7",
+   "updatedAt": 1791396456,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/sim-BJbkoEBB.js",
+   "size": 4561,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb31a4ad5af3ab09fa54ca764c46029abfa74f488e26f940c27b3331a8fd7faca",
+   "updatedAt": 1791396451,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/rolldown-runtime-DK3Fl9T5.js",
+   "size": 158,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa526d1bb3288ef04d001028843220a24b0867a4edf8c685b69506d6525af36ff",
+   "updatedAt": 1791311402,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/scene-mx7deMxq.js",
+   "size": 6308,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf927840101ad3630ad9706f231e5d786a2f9848320e45dc24cec7a0ec7e34d20",
+   "updatedAt": 1791396449,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/rpc-C74I0Ykj.js",
+   "size": 1705,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x4d3d4c2d03e3ec7b9d9b05202b2717e73fdf4961da71838e96d18633ddd9df84",
+   "updatedAt": 1791396446,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/processor-CQAn2sIZ.js",
+   "size": 1296,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xcb1778298fe4985a0c3b5f992879354a101d9d30587eb1bbcf439bbed7c49e03",
+   "updatedAt": 1791396444,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 3075,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xb4ae4a74399657e591e53d8dfd187889fdbbb0cdb68ddc3d971f6442afdb9917",
+   "updatedAt": 1791462640,
+   "chunks": 1,
+   "actualSha": "0xb4ae4a74399657e591e53d8dfd187889fdbbb0cdb68ddc3d971f6442afdb9917",
+   "actualSize": 3075,
+   "status": "ok"
+  },
+  {
+   "path": "apple-touch-icon.png",
+   "size": 171,
+   "type": "image/png",
+   "sha": "0x719ae0fb54eb71f7395310e5cfed5099beb61c53e5dc51005e3d443db16e5010",
+   "updatedAt": 1791396330,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/kit-BEaMLEzc.js",
+   "size": 2045,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xd744a70ada92f57005eec68b7f7e4868192696827c8570ed4711bb7d7f608e33",
+   "updatedAt": 1791462632,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Die-DchY6vDI.js",
+   "size": 1793,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x4f3d7ce4c6d9f929c187dc88a960ebca80a1b40dd71f13a4466fb506835416d2",
+   "updatedAt": 1791396337,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/kernelPages-p2HDLP1n.js",
+   "size": 53872,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x60e5e9c4aee9ab661ac50249c6426ce2522d611ae536d7124ff8d04a5a74ea0f",
+   "updatedAt": 1791462629,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-CR7FSMFx.js",
+   "size": 37786,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb77d7c166c166e4f5548801b08a39d49090f037f62aaeb21e2444d3ad963b203",
+   "updatedAt": 1791462621,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/guidePages-D4x18SbJ.js",
+   "size": 29963,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x25d541d6711c5ea938f9a48d612cf868af56d313128a696fba8f26f192004fd1",
+   "updatedAt": 1791462616,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/fallback-DJjLsLeZ.js",
+   "size": 1400,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xc326041322acbea7cd15f1bb30facd2c6e6d5a94c56f90719f0a6ad05652eb1f",
+   "updatedAt": 1791462610,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/common-BCHUrdF1.js",
+   "size": 528,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x55639dc8e3a5eef34cef230a21ee6069d533aec43772ce93cec4cc406aa9700b",
+   "updatedAt": 1791462608,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/bound-KaDJ6-6B.js",
+   "size": 780,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb003dc2f86812ca200778138d7f525f31aabcaba1fcfc1e0f02f64787f15754b",
+   "updatedAt": 1791462606,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/abi-CdG3cImr.js",
+   "size": 1484,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xea0d984a642ad31d979f6ecee7c0b8126e286fc1f1d8aaf846dda8c4b82e1bc8",
+   "updatedAt": 1791396354,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/bits-8Y0qYK-h.js",
+   "size": 1102,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf220eb7b61d9dc2511a695390c61aac4fe76cbfda1e441321ff27342154a5eeb",
+   "updatedAt": 1791396357,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/bodoni-moda-italic-B9wDU2QC.woff2",
+   "size": 17212,
+   "type": "font/woff2",
+   "sha": "0x15fad36d29d86f71da4861ffa80fbcff6d5eff135f902f1125e1b8fe54e4deab",
+   "updatedAt": 1791396359,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/bodoni-moda-roman-CoC8njqG.woff2",
+   "size": 30068,
+   "type": "font/woff2",
+   "sha": "0xeb7aac5afba0bda1ad548348c68b66c6ccca2578af8652ca7d27069267e317c5",
+   "updatedAt": 1791396364,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/TwoStates-IiUWibwl.js",
+   "size": 8055,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x7d4e5038c13f48731e50d3641ea637544f8e2f6e29ae69041ef227c9579656ea",
+   "updatedAt": 1791462603,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/chip-B6f5bSnE.js",
+   "size": 6355,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x9d66b3f6b774c81c14730d5acd4a9cb04f52a8542ef5c19046f75d0c76d5ce7e",
+   "updatedAt": 1791396371,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Processor-Chd8YAtJ.js",
+   "size": 4357,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x10e154ba867b2e4f056cea215de9ca1d78bcf91e94fb14b0d9d0f1ec255769dd",
+   "updatedAt": 1791462601,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/config-DRAU0zPz.js",
+   "size": 3608,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x26b0286a8af3d19f6be612c3952b44943bf3a8a40ab60f97e0331f5c5742f095",
+   "updatedAt": 1791396377,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/copy-DTtXpQom.js",
+   "size": 1264,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x35639f1a33d3f748d920ca83da4d0c713514cf02be2b6710a7578311ed18e869",
+   "updatedAt": 1791396380,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/NotFound-B95p2k0i.js",
+   "size": 1213,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xae0d34de35ce19f714bb1a579b35b278e8d85f14509552dff518225f87edf059",
+   "updatedAt": 1791462598,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/flagshipState-CO8hpGnW.js",
+   "size": 369,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x185fdf2d9f89d04135668e04d95153b87d50dd5d170c9f284c1e781c27219bff",
+   "updatedAt": 1791396384,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/fragment-mono-BeqZEwAS.woff2",
+   "size": 8728,
+   "type": "font/woff2",
+   "sha": "0xa972a6df7cb2c37a7628cba4f76bcd181848582efe1de5721ea775e76b8fa334",
+   "updatedAt": 1791396387,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/MenuSheet-xORjS6xn.js",
+   "size": 1521,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x7c7d51e4bdaacb7d5ca0da10fb4554e34fc9161a3226b9e21c4aa2bdc6ee0083",
+   "updatedAt": 1791462595,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/LandingClauses-cw4uQ0cR.js",
+   "size": 8617,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x73e1688c1a7dedde94b0f0c6923898be506617ed2311125abb3a3e248f82c56e",
+   "updatedAt": 1791462593,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/instrument-sans-BOkZBnzd.woff2",
+   "size": 33668,
+   "type": "font/woff2",
+   "sha": "0xf8be0fb50663e0c9aea6484de27879e7cf965a9f3d88458a4623f260a2917a2d",
+   "updatedAt": 1791396407,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/keccak-rjS2LFwO.js",
+   "size": 1781,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x9639d53a3e0ab90d4c59564fb4f9a21c52737208cdc97d7ae80060fb22d0e8ed",
+   "updatedAt": 1791396411,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/kernel-B6GmbmXT.js",
+   "size": 6201,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x86ca6bf0809edf9eda6fbd66418cdd10b5bbbe570bafffd28dcf974757961596",
+   "updatedAt": 1791396413,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/kernel-DFtLDZl6.js",
+   "size": 9224,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x00104bae68aab0ce608d3eb3458f16e06de09905b3c10c9bbb32103ae82bd417",
+   "updatedAt": 1791396416,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/DieStage-By6Ptlie.js",
+   "size": 23742,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xc613c0eace10057c5d455e605c10e271d13dac5060007a110230c9aad28de5d1",
+   "updatedAt": 1791462591,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Circuit-BPBL3JTN.js",
+   "size": 16321,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x9b63b7193f4c5061def264010b5ba1155dd485b0aa7013bf4cb2f0bd8a499179",
+   "updatedAt": 1791462588,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/landing-paper-uhbkl9hw.js",
+   "size": 8161,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x050f57670d18773ab3031569fc38c288b6bd84350f2a6388aaebc8bbbf612028",
+   "updatedAt": 1791396429,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/lenis-BQ2A3mkL.js",
+   "size": 14181,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xefc4160211b67881483f8c4c3183b531e97283c57c42a6b09db6e6c32bc281e5",
+   "updatedAt": 1791396432,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/model-Dri6GsqG.js",
+   "size": 4913,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x0cdf9b583bd9edb53943b88416ca20b0727251ce77558721620c30b599464623",
+   "updatedAt": 1791396434,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pages-DSOL-d9N.js",
+   "size": 5983,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x4a288cab7f6e1c8594040d40071c931472a245c78f78a7877cc6b96dd23aff99",
+   "updatedAt": 1791396436,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/prefs-BRB8dGEe.js",
+   "size": 13934,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x66082d25619bc4cfe1013844a476b73eab5f1612470e5e15c89f6508dca26e26",
+   "updatedAt": 1791396439,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/preload-helper-CYtfOYgs.js",
+   "size": 1544,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x9379e9c1fac6fcf5d7722753915b2485ad4a157cd90e4f445ccee20f70d12183",
+   "updatedAt": 1791396441,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Covenant",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x9f4b3412cc1c3dc5cdde46ad1b7a05fe3119af974702496c5bfbeb2332bb23ba"
+  }
+ ]
+}

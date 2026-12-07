@@ -1,0 +1,1347 @@
+{
+ "name": "1.2.441.tape",
+ "short": "1.2.441",
+ "label": "#1@2.441",
+ "cpu": 441,
+ "id": 1,
+ "processor": "0xf51fb89babe6280b6a6dc698e38b34909076dc2e",
+ "container": "0x996907b94e58d33c469fc6ac572c0a212d06b507",
+ "holder": "0x0f51f6cf7bd0001460e238391be683aca7367a9a",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 143,
+ "bytes": 3678794,
+ "lastUpdated": 1796534506,
+ "firstUploaded": 1795984297,
+ "hasIndex": true,
+ "title": "COIN-OP",
+ "description": "COIN-OP: an arcade on X Layer where every machine is a TapeOut chip.",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 143,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x5a0a41d7bae4a4a69ad2bbb9ede53abf3378f757abce86d2111ef1ddacca4ef0",
+ "gateway": "https://1-2-441.tapekit.org/",
+ "host": "1-2-441",
+ "fileList": [
+  {
+   "path": "assets/About-C6XujI5W.js",
+   "size": 506,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x746b0a4d03037523ffdbcebd450397316ace758c6bd8bd8b056cdfc2fb2f0dab",
+   "updatedAt": 1795984297,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/arena-vYGJ2LXy.js",
+   "size": 24535,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x5a431f5241a7dc11d13281433d4bcbf0c32a7ed495720fea170138cea5229688",
+   "updatedAt": 1795984307,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Cabinet-CvrNJFNg.js",
+   "size": 2934,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x98bfd052789ee6b34ecc144935c5daa1bbc0e7ccf6a330b284b4744ff6736a15",
+   "updatedAt": 1795984311,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/decodeFunctionResult-CN89ZuYY.js",
+   "size": 44402,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x8fd72195eef848559d7b0b2db73e21cad30738f6164ec1a7b6500792f9bf5ad3",
+   "updatedAt": 1795984321,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/FrameScreen-BgOCshk8.js",
+   "size": 1489,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xd7c3d63ccbfb548781bbc79ed22a546b6514d7cebb757ec1857a115758d1d18a",
+   "updatedAt": 1795984324,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/hooks-swdnUGYu.js",
+   "size": 4728,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xbf7c93ce6d6f66a53178c096f567b9082db943a9b7f56e349b9ed17f1554acb6",
+   "updatedAt": 1795984330,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-ByatDCSI.js",
+   "size": 311061,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x798a82843d76f3491d69f7df3702936b973d66cdaa9799ee31743d03becdb97e",
+   "updatedAt": 1795984391,
+   "chunks": 13,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-C-8UOPv7.css",
+   "size": 15097,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x27e369d125df872d145a62e164a16bce2ea5efd533b99e38cf813dbc1806bc79",
+   "updatedAt": 1795984395,
+   "chunks": 1,
+   "actualSha": "0x27e369d125df872d145a62e164a16bce2ea5efd533b99e38cf813dbc1806bc79",
+   "actualSize": 15097,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Lobby-Da-EAShY.js",
+   "size": 2841,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xd1e86eca8138231847e5a785f68f18952fb75efc46c5238cc9b60df3d226c062",
+   "updatedAt": 1795984398,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/mono-500-Bu36N8me.woff2",
+   "size": 4704,
+   "type": "font/woff2",
+   "sha": "0x30070c3d5c94c97acb300871d308fee127db9440205b39e9e67dd9718273c488",
+   "updatedAt": 1795984401,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/mono-600-CgEl145r.woff2",
+   "size": 4764,
+   "type": "font/woff2",
+   "sha": "0xa8d11f7f4b454ead47b5839a6d8d35c7a5d91ae5b4f4dc1467a0d95fbe0d6d4e",
+   "updatedAt": 1795984404,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/pixel-400-E5HqPQwU.woff2",
+   "size": 1372,
+   "type": "font/woff2",
+   "sha": "0x8e495eb4c2637c42bddae79f9b03b27bb9b2611a186a2d227d4419f441625c78",
+   "updatedAt": 1795984407,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/PlayStage-BJ8b8ZJ2.js",
+   "size": 3356,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x1541bdaf6b2948dc2f0b5cb8c3eaa66ca42d791064ea402e8cccc9099d389095",
+   "updatedAt": 1795984411,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Proof-uMUZ_GKo.js",
+   "size": 4938,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x9c88f4a54ed15b145b59c3b20bc940fd61b917f0cd67259217673db7dfa11b36",
+   "updatedAt": 1795984415,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ReplayView-C2MgVttQ.js",
+   "size": 6676,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x0119b91e0431665cf56061a0b1a2a4f6a6cf0437a97a598cd10b09ff053fc765",
+   "updatedAt": 1795984418,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/sans-400-a1mwnwSD.woff2",
+   "size": 7684,
+   "type": "font/woff2",
+   "sha": "0x8e43b249d687d0997821cd3be3d6897a77b337b12ee60e0f8e55cb5a21cab780",
+   "updatedAt": 1795984421,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/sans-500-DGm1LLjP.woff2",
+   "size": 8160,
+   "type": "font/woff2",
+   "sha": "0x34fd0aa274eecfab922e4e691d089d6f46a139d59f7eae7e8c610c6afeadb33c",
+   "updatedAt": 1795984426,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/sans-600-BOtb7ZZS.woff2",
+   "size": 8124,
+   "type": "font/woff2",
+   "sha": "0x2950c68694666b12eb41a4e8f288f97fa947729b5b715ea17ebf7e46a8c1d0d6",
+   "updatedAt": 1795984431,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Tournaments-Bzq79rye.js",
+   "size": 27885,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xe21be8c5974db86b86e84311253c84f6d9766b78f960243eb7f4ad6e8d2ec032",
+   "updatedAt": 1795984439,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/verify-CdgUvCUz.js",
+   "size": 2386,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x3062dce16e7efc87be14fe601972c591302d8f8948561405385b115dae8eea5b",
+   "updatedAt": 1795984443,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "fonts-OFL.txt",
+   "size": 5923,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0xaf99e99313bf126986b5142258013a09bf016284d0e02ff4aeae5e016b304922",
+   "updatedAt": 1795984447,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 611,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x9bba697babbe494d89cdccff549330325a4312ddbf0aa5cb321292b538cdc281",
+   "updatedAt": 1796534506,
+   "chunks": 1,
+   "actualSha": "0x9bba697babbe494d89cdccff549330325a4312ddbf0aa5cb321292b538cdc281",
+   "actualSize": 611,
+   "status": "ok"
+  },
+  {
+   "path": "assets/About-ZCANEwXi.js",
+   "size": 559,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x3090d07972962431b9fa8c2d9e8479776a8f0dbbc3afc52b67716cd4658a1edc",
+   "updatedAt": 1795987086,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/app-BTSAnLPB.js",
+   "size": 15768,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x496779b81e7c1c6dcafce126bd4f427d2123fa76828a2f020c28a25ba5b34f0f",
+   "updatedAt": 1795987090,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/arena-GJSIOjPJ.js",
+   "size": 24624,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x982aca6f20ba84f851a2cdc53c0c8a1e83b4c61f9466da61f1dbdfdd91c1d1e4",
+   "updatedAt": 1795987099,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Bits-BUWzJqZY.js",
+   "size": 1744,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x6662af236203c9ba0a470beaf29b1145677efb25890e212ebf38bdf7b7b089cf",
+   "updatedAt": 1795987104,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Cabinet-xTLHQBDP.js",
+   "size": 14211,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x487074ee0a826ac51661febfeceaa1dab417c0636d8fa612965106d78b7974b7",
+   "updatedAt": 1795987107,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/hooks-BkdRSMt3.js",
+   "size": 5227,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xc8eed85283b709435d7f4212d408a851a177471a98afc2e48e4b044272a3b848",
+   "updatedAt": 1795987112,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-2mi4uFxd.js",
+   "size": 300637,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x0a12c8e913538cbcc5926140c1863a057896db3b259782239ddb1f80ef3c4e1d",
+   "updatedAt": 1795987168,
+   "chunks": 13,
+   "status": "ok"
+  },
+  {
+   "path": "assets/kit-CcMLgVnL.js",
+   "size": 3341,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x26c5e568bd3362d43147d7c479f7c909137e34034c95c0f02e18ecc6e826f541",
+   "updatedAt": 1795987171,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Lobby-BGk_oqLH.js",
+   "size": 7817,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x11df3178ab7359849e4b83f795443638ae5147c04b54bc39611d9fa907e7397d",
+   "updatedAt": 1795987174,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Proof-DvsamDw4.js",
+   "size": 8943,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf7941f6e4d3040ece50bcda240994fab72d055a32095821cff43e667bd93329b",
+   "updatedAt": 1795987178,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/replay-B7CVRbRZ.js",
+   "size": 1511,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x2af1ce8e8ff7d957468c2bb6a08d5d739b89899ba61446ee909fc9b6d6ad0558",
+   "updatedAt": 1795987182,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ReplayView-DPaV_5I_.js",
+   "size": 13629,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xc7a8af3031ce513fc5c72bf193642ccaf3faadb63cbb40032e816e7de28e8035",
+   "updatedAt": 1795987186,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Tournaments-CRL6J4ds.js",
+   "size": 32151,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x1f844d765efa5e486afa320d921283755235a9120bb0bebd43f261aa5a588731",
+   "updatedAt": 1795987197,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/verify-CoF_qIYk.js",
+   "size": 2381,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x12489619737018fa6cbe7a718362b595815935eb73264a9114da794123a79791",
+   "updatedAt": 1795987201,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/wallet-DhQyDhl7.js",
+   "size": 584,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x9461fae86d5469fbc0de5c4ffd1044bd7a5aa0cadd8d34c761c966c2fb71a78e",
+   "updatedAt": 1795987203,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/WalletSheet-BplcCC5D.js",
+   "size": 3624,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x12a863ab412782f148201a1eda91c5f5566ac305969e4c91c4b03036abb4505a",
+   "updatedAt": 1795987206,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/About-W8Xr_7z1.js",
+   "size": 559,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x122715bb12441e596bec9c2b1c08ffb8b8eb9305a00d7ad7fab66ed57763de60",
+   "updatedAt": 1795989141,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/app-COXhyf_K.js",
+   "size": 15768,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x63c1f286a099ab5cf7b5ab7fadf105092843f44c9c1c6b54b3025eb3771f991b",
+   "updatedAt": 1795989145,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/arena-Bz3J2U4b.js",
+   "size": 24624,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xc3ca8534a3b586b3c0149bb711202fe7eca0562261310b0db6e84b649a349e65",
+   "updatedAt": 1795989154,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Bits-9gFiv_Ln.js",
+   "size": 1734,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf319ed0ecf76906c297699861e2fc3fa895ae71a28ab3a31731bb20f6ddcdea1",
+   "updatedAt": 1795989157,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Cabinet-Bt5Ngoln.js",
+   "size": 14444,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x361d038613ae4bdc08bdd7c8974a01f13c50cf5d56a407b6b06e6720ab9772ea",
+   "updatedAt": 1795989162,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Create-DbPnZlfU.js",
+   "size": 4162,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xe870578a5131135934643b8cec88ee8c5dee0385c2b8a6048ae75b8f6bd410fd",
+   "updatedAt": 1795989165,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/hooks-CkA1ZWbu.js",
+   "size": 5232,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xed878a232a1043eeabe4317f7631740baa4b42de6800420ec5b9ac5e7e8dad6c",
+   "updatedAt": 1795989169,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-DGtc8WOr.js",
+   "size": 312229,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x468f9a4574e72ca293a3dc783446e4ac1c9ac659ee9cf6ab7ada68b8aaf4576c",
+   "updatedAt": 1795989231,
+   "chunks": 14,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-x-wEn5Df.css",
+   "size": 15358,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xfdac4a0d3d69dceb227c597d947fb276c29f75d7239238148116a65f457d6d31",
+   "updatedAt": 1795989234,
+   "chunks": 1,
+   "actualSha": "0xfdac4a0d3d69dceb227c597d947fb276c29f75d7239238148116a65f457d6d31",
+   "actualSize": 15358,
+   "status": "ok"
+  },
+  {
+   "path": "assets/kit-BI1whWRZ.js",
+   "size": 3341,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa9a8bbeb09e89127864de6698b3fc48d45650c862c13c919fbe80f9b9ea95983",
+   "updatedAt": 1795989238,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Lobby-BSpZ4fne.js",
+   "size": 7817,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb7294b563347f8698cd93807959d78b6a9b6fb5b5711b77e20832cf993e92169",
+   "updatedAt": 1795989241,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Proof-CuwUcxbm.js",
+   "size": 8943,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x180fc9de5c8e2c70b3622c12c390df1c8b190869e3fa88f26bfd4def0830edbb",
+   "updatedAt": 1795989244,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ReplayView-Dan7vJQ1.js",
+   "size": 13629,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x1ab940e09a940510577e6a6c5ca5affd4e23239fa6a6a2b2f71f8ca21006878d",
+   "updatedAt": 1795989247,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Sponsor-DzdA3DD3.js",
+   "size": 5597,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x06f82af6d23be4c4769b12673bdae40bf346720993c1b0281ceef02e629318d2",
+   "updatedAt": 1795989251,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Tournaments-BOpHYd8a.js",
+   "size": 48741,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x2b25fc5464050dcd20fca5bce112deb289a7a0e6b2997661a3d58ab7884c2452",
+   "updatedAt": 1795989265,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "assets/verify-BgBRLVrh.js",
+   "size": 2382,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xe97881a5d2eb22e34b5da0bde5a569667a11264879430d06178885e328ed69b2",
+   "updatedAt": 1795989268,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/wallet-ehnRedVB.js",
+   "size": 584,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xbceb75240c78806a744e0508b9656f591b6170a02d666294f3d2636364df3bd2",
+   "updatedAt": 1795989272,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/WalletSheet-1Nm3MFE4.js",
+   "size": 4745,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x8ae39a0499fff177a9a8f510b15d1efc2560d3ea479e9e55079ec788c8b70d81",
+   "updatedAt": 1795989276,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/About-VyDl8vQt.js",
+   "size": 559,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x28b0c3cfa358231366e2fddf1d0282188afaee2bd4414210bb08c6dac4882722",
+   "updatedAt": 1796019774,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/app-CBt_1t1p.js",
+   "size": 15782,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x1eb1b6cf7bce5673da4830688c835c7ad3902d31acad181717ef9cade0056751",
+   "updatedAt": 1796019777,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/arena-CjXtgisZ.js",
+   "size": 24624,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x42f31718e89ac8ac1afe279e81797dcc875df6de3ea717121885cbc40d0c638f",
+   "updatedAt": 1796019786,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Bits-BWEgTi-c.js",
+   "size": 1734,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x254d9e752b7c3731131090cfb745908c65abd186c97c6e501c490e626c864982",
+   "updatedAt": 1796019790,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Cabinet-CKneifq_.js",
+   "size": 26388,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xc188fc3e638a646d35a2b0cf8bdbc16ab8f3418c90f3e71e3c45efbd1b5cf938",
+   "updatedAt": 1796019797,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Create-CfOSo__3.js",
+   "size": 4162,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xdbc52f4898db9f94440ce3b015de6b1e6cd8e7092b6e27721bcd29e8c19fa5b9",
+   "updatedAt": 1796019800,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Ghost-BFvHz31X.js",
+   "size": 8707,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xcd71df929148d7e1000ca2018c3bb02e4a098145e98d253ea3cbcde619a372f0",
+   "updatedAt": 1796019804,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/hooks-8kfFkV2x.js",
+   "size": 5227,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x39cb890ffdc2d597aeed7d336f7eed59c6e783ecb63f21a241d312c8f303ec03",
+   "updatedAt": 1796019808,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-Dh1jwP1S.js",
+   "size": 317836,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xc07942861e001704e342cbb46005809744de36dfc702fd6515000487c6ae0edb",
+   "updatedAt": 1796019871,
+   "chunks": 14,
+   "status": "ok"
+  },
+  {
+   "path": "assets/kit-V2xfKxym.js",
+   "size": 3819,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x0d500852a22f3a9ec99adc0da1069803b036126dc320d6798dcec7e15704d273",
+   "updatedAt": 1796019874,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Lobby-DwvIw5Rs.js",
+   "size": 7817,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x6fa8483c67c23f6c0db4633955fee2c0b0ae4a0cc092ab71cf7751f1949aaa63",
+   "updatedAt": 1796019877,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Proof-Bo81W0M8.js",
+   "size": 8943,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x71ec10e982767440267ef8aeab160126f11630aca7219a1a37d6b0e54b3df94e",
+   "updatedAt": 1796019881,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/qrcode-ugH5ju3R.js",
+   "size": 21735,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x09a58470b2d3d24da2aee3243275e2068b6293fc20895e7304973e59fe388842",
+   "updatedAt": 1796019887,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ReplayView-6Dr8-sFZ.js",
+   "size": 13629,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xad853dc9e720d3589335b211647d81524af5f61ef7a6c22e8207eef2bb6a436a",
+   "updatedAt": 1796019891,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Sponsor-Ds1Yg0-C.js",
+   "size": 5597,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf84ee5515613ed12bf882b9c15d79c93cc2d16cc23ba910b5b72f0dd711503dd",
+   "updatedAt": 1796019895,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Tournaments-D__RzMyf.js",
+   "size": 52097,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xdf0c7b7194acf843a5b2dd7335fb6e9aaff73397cd13395ccc77d86cd89df6af",
+   "updatedAt": 1796019907,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "assets/verify-mieJz4o6.js",
+   "size": 2384,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xfaef6783d7174155deb29e2308a63f089fc99f0d7369235963210c07edca8d7d",
+   "updatedAt": 1796019910,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/wallet-Djb8SMP3.js",
+   "size": 584,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x631c7e2a73c16fdd643ba9c357e8c406458600a996311cc47c436c807da8129f",
+   "updatedAt": 1796019915,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/WalletSheet-DLu9Pg8G.js",
+   "size": 4745,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x91e341d8157cb30b0979d3b4f133ff454a305250e9162b80788eb042ae85c927",
+   "updatedAt": 1796019919,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/About-Csl5udeK.js",
+   "size": 559,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xd6c8d759720dcda0d0f0c95f2871cd38f4016ab0272c4a5f705382314d673a44",
+   "updatedAt": 1796330898,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/app-DKyiE9TU.js",
+   "size": 15782,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x63ec3ca4af816b1a386fcf50741545be011f71f49e39e901f498c2319311d38b",
+   "updatedAt": 1796330901,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/arena-BzZUvnVq.js",
+   "size": 24625,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xe556ba9f8db00db33b344496b8eed2ec1c2ffa340e9bdfaf1c011e4f8e5d8455",
+   "updatedAt": 1796330908,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Bits-C7r2gVQK.js",
+   "size": 1734,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xcd3c2ece76254eefe9232e05428083d86000bdc8ad9586817428797f8f9418bd",
+   "updatedAt": 1796330912,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Cabinet-CewTVuMw.js",
+   "size": 30574,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x7614ab60bfb5817732a9624e1aa58c9066625c4381dfc8f63f49733a38f3927b",
+   "updatedAt": 1796330919,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Create-BZenVL8d.js",
+   "size": 4162,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xebfe60cbd7e3968256bef288836f444796fd18d0f4367cd7707dc43a67c411c7",
+   "updatedAt": 1796330922,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/decodeFunctionResult-BeacsP19.js",
+   "size": 46287,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x7fe2181adc4bad704de8f3cad3a8734a5baa368fde8a0bf07f0ac7c6782f3d4d",
+   "updatedAt": 1796330930,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Ghost-BtRBJrfJ.js",
+   "size": 8707,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xff4ba4a613c19e3b2cad0979a2574087a444f8775274c809e317058186d4d5c2",
+   "updatedAt": 1796330933,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/hooks-hSyGWbFV.js",
+   "size": 5227,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf9e1dbbaaecbe4755328bdcdc783944b04f96b4edc438ade333dc1e470438fd5",
+   "updatedAt": 1796330935,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-DqMBb_Rj.js",
+   "size": 321677,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xe26779c4b862c57db7c67154c07a730b635e7c256cf6a215f1937674a9425510",
+   "updatedAt": 1796330995,
+   "chunks": 14,
+   "status": "ok"
+  },
+  {
+   "path": "assets/kit-fIHjlTTc.js",
+   "size": 3819,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x2ac70b1565537d76f391f711754b1dd0495c72a5cff825fda5386497352be75e",
+   "updatedAt": 1796330998,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Lobby-CP9GuCDu.js",
+   "size": 7817,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x3c4ab8bc765c212ecc53116fe43728efdda27e8261d32127195c247762da4323",
+   "updatedAt": 1796331003,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Proof-C0atWXzt.js",
+   "size": 8943,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x02f51c66592ca7d08a6ba50542223502d4094043f3ce9f6b1009cb31b4bc37f7",
+   "updatedAt": 1796331007,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/replay-Bm92KNOT.js",
+   "size": 1532,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x6a26b19642715983d9cff9a49d99c335162ed9d65785c523314fb4bed1878f07",
+   "updatedAt": 1796331010,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ReplayView-DYd4XoFG.js",
+   "size": 13629,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xcefee0c8cf9482afda9b7dc67c75aaa3c768c47d5aee06487be55ff0f767ca18",
+   "updatedAt": 1796331013,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Sponsor-CA5Znge7.js",
+   "size": 5597,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x83221dfa224c1b1c464a02a1d3a08700fbba6f6963d891d51b61650e56647356",
+   "updatedAt": 1796331016,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/tapesendFlow-DAsGFl_V.js",
+   "size": 8429,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x83827d0f330e3177f11bbffdf906c7e8f57bf1b08121c4babc800c46f3ecaf1d",
+   "updatedAt": 1796331020,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Tournaments-Dfz8zAiW.js",
+   "size": 54969,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x71623d2f7983e3c869f706841c068b2523233aba4bdde404546c90e03e635339",
+   "updatedAt": 1796331032,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "assets/verify-R1Pv8Cr9.js",
+   "size": 2384,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf82ceb9c4c3e942a3fe570f4c0afe2acdb0535eec99285ada6c153e3d3e9fc0f",
+   "updatedAt": 1796331036,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/wallet-BlDfoi9K.js",
+   "size": 651,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xc980feb9c8a927efc5ddc7eb6d3f762b3beb8dd83b39c20caf9248e910784be1",
+   "updatedAt": 1796331039,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/WalletSheet-DDRS9cSP.js",
+   "size": 4745,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x8be703823e9f9fcf9bf643847ae6f36aa90b4120f815c26a44d7e2dc629a83e5",
+   "updatedAt": 1796331042,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/About-CcgKNjpB.js",
+   "size": 585,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xd8d80f93e32b66c4dae77a0d598e2e813c30eb7a1d6ba24e882717451124464f",
+   "updatedAt": 1796503517,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/app-Cqg4Krd_.js",
+   "size": 13999,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf41cab49af9a489c2094b2ab9af08e4c9a9dcd9e070ca21afbd46b45fe09e7ad",
+   "updatedAt": 1796503520,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/arena-BDFzqsws.js",
+   "size": 24656,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x03473e0fe28234838464b441fb03b0a872324d45986948acd9bbd551c4efef36",
+   "updatedAt": 1796503528,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Bits-gFdz0FDo.js",
+   "size": 1765,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x407af9c07f76a932cdeca015579f1204aa59773c15d7e0d2e99953c98b5c6266",
+   "updatedAt": 1796503531,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Cabinet-DjR-VmiA.js",
+   "size": 31139,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x9a1b7a9ff926d6fe56a014b0193bbe4419fdec5143b31414602563dcbbae75f9",
+   "updatedAt": 1796503589,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Create-CrdPTpKN.js",
+   "size": 3985,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xaef02d4e641a27fa77787ccad2c6edbf13149b4d48043039eec418343e62e10e",
+   "updatedAt": 1796503658,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Ghost-DPGsQMj8.js",
+   "size": 8738,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x59faef1c9b41e5915f2460ded5c9a61a0a87740a41593c5a12d2c1a3df1f97a1",
+   "updatedAt": 1796503664,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/hooks-D3iaQxpx.js",
+   "size": 5379,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x432cf857e6bb8b3bd935725b49802e94e7a133378e9128b2e334ce5c1bb86f1c",
+   "updatedAt": 1796503667,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-BNoNgLr6.css",
+   "size": 15618,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xc0c55bb2bf413830cebf7c40acbe3c5f6233b37a4f7b6740f7c399b27e161bc7",
+   "updatedAt": 1796503671,
+   "chunks": 1,
+   "actualSha": "0xc0c55bb2bf413830cebf7c40acbe3c5f6233b37a4f7b6740f7c399b27e161bc7",
+   "actualSize": 15618,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-CR3DJCr7.js",
+   "size": 325653,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb30bbbc907f680c415714e5e7efee02cc22606d5ae2182eef3dbee719a63b7a5",
+   "updatedAt": 1796503733,
+   "chunks": 14,
+   "status": "ok"
+  },
+  {
+   "path": "assets/kit-0burfRmz.js",
+   "size": 3819,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x8812b7b40166e0cef9a7e5b48bfc26b7dd08bdfc97453408e484c5eec42aaa43",
+   "updatedAt": 1796503735,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Lobby-BLnOM8dM.js",
+   "size": 7843,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xfc304aa5f8a6ec97c9eb86c7d6dd529e48e8ead00fd0961808ae8ddc9741433b",
+   "updatedAt": 1796503738,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Proof-C4vEvouQ.js",
+   "size": 9205,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xaa5cb9338b5daf204899642fd1a6758996e9748f51c99643bab62421cdd62304",
+   "updatedAt": 1796503741,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ReplayView-CJ3MK1Fg.js",
+   "size": 13749,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x05c4d0ebc259253a46fa91aa4a4f6e8b1bfda6cf87e3b05704ebe99118361464",
+   "updatedAt": 1796503745,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/rpc-DfalvCxn.js",
+   "size": 2532,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xabb87329b579d1ed3242724a87d902e1e40dd54b57d4cde073c806282a58c907",
+   "updatedAt": 1796503748,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Sponsor-CqyN4drM.js",
+   "size": 5597,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf5eb9a4c1c2ba01605eb0dc642ebe4a3865f645fc7b8806a0eb1d53d74dab470",
+   "updatedAt": 1796503751,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/tapesendFlow-CIWQTvI5.js",
+   "size": 8461,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x51c9a5df843396ad6b629037cf72219a9b09fd61f85a58b336c2ad5f694d57f0",
+   "updatedAt": 1796503754,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Tournaments-CJnqRkAu.js",
+   "size": 57680,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xfc0862b03648f7c29c1c5cc50069538e47a05700e864272ce607db3ffb4220f2",
+   "updatedAt": 1796503765,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "assets/verify-HQHMFhxO.js",
+   "size": 1995,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x7c2adeb7dc48b19d3412d969d162ac231a14ee0d700ef7db05cd5ab37127e741",
+   "updatedAt": 1796503767,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/wallet-B3BCckAx.js",
+   "size": 677,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa5b069390283f293c5c671f1049702e80a0a56f376c8c26dfa34589b2b7f5853",
+   "updatedAt": 1796503770,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/WalletSheet-C-W0wclk.js",
+   "size": 4798,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x9b5384df6c4d5cdcde1279e51901f59d41995d5646a67e2a12d6e951b74312bc",
+   "updatedAt": 1796503773,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/About-Brbg29CT.js",
+   "size": 585,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa7f0559f0259d6dd01f9c346c20cb5d41b95bee7d485b0b6279b874e8ce165d1",
+   "updatedAt": 1796534397,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/app-CPrg4M8c.js",
+   "size": 13999,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb2e80f0e9baa247b3512408bdabbb1b09dbf224c07facda81eb0451eb6366670",
+   "updatedAt": 1796534400,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/arena-Dmn6oQ8A.js",
+   "size": 24704,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa212a0da8286efcc3422ce074693410034c264e93b0ebee6c7afe22139f02a5e",
+   "updatedAt": 1796534405,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Bits-B6LAg9C7.js",
+   "size": 1765,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x40d8a02479af9fdd14bd9099b69fc1ea320743413370916a53f4a1c60c023b10",
+   "updatedAt": 1796534408,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Cabinet-4Snw8Alr.js",
+   "size": 31217,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x19d7a08958e6ba9061424cc636cdde30bfd7aa90f764da1a289f39dbdcbfc140",
+   "updatedAt": 1796534413,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Create-BdoyB9yv.js",
+   "size": 4741,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa48a569efb67bb93914aa0bbdf8464f0446127cf7b0d06ad11b889c655cd19d0",
+   "updatedAt": 1796534415,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/CreateTapeout-DM4irLOO.js",
+   "size": 12708,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x5cb5f2cb8d89add428332e323de2c207e862f5cad1d21242f074fbb1e72468db",
+   "updatedAt": 1796534418,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/decodeAbiParameters-DKOo943F.js",
+   "size": 45919,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x1733d235595b4f216b3510238d04797af7d311b250b0c482882a4596ab52808b",
+   "updatedAt": 1796534424,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/decodeEventLog-ChhHrjGQ.js",
+   "size": 2116,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x9c54ed18f2030c63cabab0bf635e02fb62ca1cc786ae21557c28870f58e50ab9",
+   "updatedAt": 1796534426,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/decodeFunctionResult-Byea_5mR.js",
+   "size": 466,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xd437b8c2fbdeea78b7f4acc57ff342c8b6d6088e673d7fb3a90160296b16396e",
+   "updatedAt": 1796534429,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Ghost-F6hko54x.js",
+   "size": 8738,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x52a126afebcb9c230a366fd7d35b927a4adb4eb24e4722a141700423e48112e8",
+   "updatedAt": 1796534431,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/hooks-BMHwD6MC.js",
+   "size": 5379,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x86d369b40cde6c1870912223ef25c9019cc160403ea0644032eb0888c165f56b",
+   "updatedAt": 1796534433,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-Cquqg-KG.js",
+   "size": 334272,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xec4d3895c63c22123f34834e35129c251ccf017c0e5091407d7f105609ae14b5",
+   "updatedAt": 1796534468,
+   "chunks": 14,
+   "status": "ok"
+  },
+  {
+   "path": "assets/kit-eQamDeWQ.js",
+   "size": 3819,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x4028f0126a0cf1b09e27aecb3f696c68e40722fe329bf1b64b9d006a9c69b23a",
+   "updatedAt": 1796534470,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Lobby-9CWcgXK2.js",
+   "size": 7843,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa6884a71efb1a54675a1338cf81e98396c8c4dbdd46d428155314644f3657836",
+   "updatedAt": 1796534473,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Proof-CQbdHYox.js",
+   "size": 9243,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x2171f7185d594431ae983bf2e30e2bb0a9e610805c83cc0bd1d623b117838e7c",
+   "updatedAt": 1796534475,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ReplayView-B3RlV5qe.js",
+   "size": 13749,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa129909e498075ee2155d6b8821a5d53d98d667eba0d4f84b1631e4a9ff405a8",
+   "updatedAt": 1796534477,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/rpc-DbvRHwI1.js",
+   "size": 2527,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x0c7d1269d22a0da7eaa011f76fbabc7239f711a1eb5ab38e2de933b8beefa24b",
+   "updatedAt": 1796534480,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Sponsor-CSPQ_HEc.js",
+   "size": 6576,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x451eeb37e8fe1d0e1cd5bb3ded87406444f98fe4d61fae9ae31403d66876ed72",
+   "updatedAt": 1796534482,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/sponsorFlow-4cN5qfgK.js",
+   "size": 3026,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x7a283c52fab719093b91e8e51f95fdfe098e1eb493e0ea083401b9eb7d4d72ba",
+   "updatedAt": 1796534485,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/SponsorFund-nykTOqja.js",
+   "size": 6722,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa7fea04d46167cbda4d79dd3d453e74f34a71ac66e811814d6bb375404db8069",
+   "updatedAt": 1796534487,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/tapesendFlow-SSyiOhEO.js",
+   "size": 6463,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x5a8548ee9ede8699cc53f50c62df4823421cf351a9b21bb9372907caf83b6993",
+   "updatedAt": 1796534490,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/Tournaments-CbbIGgkw.js",
+   "size": 57793,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xda29e46bcf1b1d0e8db867c9ac3e0d1ba5b96873c13a0f20011c475c128c8ba2",
+   "updatedAt": 1796534498,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "assets/verify-CpjCtH1S.js",
+   "size": 2042,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb5a132451e3f02bb69e1f38cca4b95f2bc4eeef49298405e133c1915721d93b2",
+   "updatedAt": 1796534500,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/wallet-DSnJnzSG.js",
+   "size": 677,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf8c61193248a54de324c604cedf8d5defc5ef6f90cf7b20c5f41f8e9c0984f5e",
+   "updatedAt": 1796534502,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/WalletSheet-BHFhXAbU.js",
+   "size": 4798,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xcac25d364479024ffa8d03ea37d7936fa4e4f744e086fa9fe90a88ed1f489998",
+   "updatedAt": 1796534504,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "COIN-OP",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x5a0a41d7bae4a4a69ad2bbb9ede53abf3378f757abce86d2111ef1ddacca4ef0"
+  }
+ ]
+}

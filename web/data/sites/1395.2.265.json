@@ -1,0 +1,63 @@
+{
+ "name": "1395.2.265.tape",
+ "short": "1395.2.265",
+ "label": "#1395@2.265",
+ "cpu": 265,
+ "id": 1395,
+ "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+ "container": "0x33fbe63ba2a6a2097e927de2deeaef962b4c9662",
+ "holder": "0x5ce79f71b18edfbab106c2d408391eaa614b6927",
+ "active": false,
+ "paidVia": null,
+ "fallback": "",
+ "files": 1,
+ "bytes": 589,
+ "lastUpdated": 1795308831,
+ "firstUploaded": 1795308831,
+ "hasIndex": false,
+ "title": "",
+ "description": "",
+ "lang": "",
+ "services": [
+  "taperelay"
+ ],
+ "pure": null,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 1,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x2ef482ce95edef4f3d162fbd8443b57daa8cc7c48a44c560b5f92ebaa27803e6",
+ "gateway": "https://1395-2-265.tapekit.org/",
+ "host": "1395-2-265",
+ "fileList": [
+  {
+   "path": ".well-known/taperelay.json",
+   "size": 589,
+   "type": "application/json",
+   "sha": "0xbd1793bc0af85c61561e06e80e35aa9d251b8836b666994ca3e648401a6fc846",
+   "updatedAt": 1795308831,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TAPELIQUID",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x2ef482ce95edef4f3d162fbd8443b57daa8cc7c48a44c560b5f92ebaa27803e6"
+  }
+ ]
+}

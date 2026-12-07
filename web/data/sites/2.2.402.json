@@ -1,0 +1,101 @@
+{
+ "name": "2.2.402.tape",
+ "short": "2.2.402",
+ "label": "#2@2.402",
+ "cpu": 402,
+ "id": 2,
+ "processor": "0x0c7e6be748b0a0819e5f624bc3bdaad07dc3ac8e",
+ "container": "0x3dec10c3ee04c5cc41ce692a05acef66cd481f6d",
+ "holder": "0xc01ab5d838a31b5b81e2fd6ce4d7ae33e79f8c26",
+ "active": false,
+ "paidVia": null,
+ "fallback": "",
+ "files": 5,
+ "bytes": 1640528,
+ "lastUpdated": 1793875820,
+ "firstUploaded": 1793869601,
+ "hasIndex": true,
+ "title": "$HEIST — 戴墨镜的浣熊劫匪｜X Layer",
+ "description": "",
+ "lang": "zh",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 5,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x33a4f1841e393f34290fe298c5fa67136a1c9c3bfb59dd5a1066c4252c99af9a",
+ "gateway": "https://2-2-402.tapekit.org/",
+ "host": "2-2-402",
+ "fileList": [
+  {
+   "path": "releases/0x3895ee7df7d351294e145732ce4d863cb12d3cdefec1ed7c46ddc0a7d58971db/g0.tpk",
+   "size": 34574,
+   "type": "application/octet-stream",
+   "sha": "0xb14d8dda739c8018d1254b4ae1473f51c41f43ac25aecec4e65e064e1fc1d9d3",
+   "updatedAt": 1793869601,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "releases/0x3895ee7df7d351294e145732ce4d863cb12d3cdefec1ed7c46ddc0a7d58971db/tpk-loader.js",
+   "size": 10075,
+   "type": "text/javascript",
+   "sha": "0x2dc2bb0fbd1a77f427d7514257d96a17f273988c99da330bba8776743696fac9",
+   "updatedAt": 1793869622,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "releases/0x3895ee7df7d351294e145732ce4d863cb12d3cdefec1ed7c46ddc0a7d58971db/index.html",
+   "size": 791,
+   "type": "text/html",
+   "sha": "0x33b723c4f6d904e80eadb618e1aa491d5ec3145c8370e5ded59c9aa49aac18e3",
+   "updatedAt": 1793869642,
+   "chunks": 1,
+   "actualSha": "0x33b723c4f6d904e80eadb618e1aa491d5ec3145c8370e5ded59c9aa49aac18e3",
+   "actualSize": 791,
+   "status": "ok"
+  },
+  {
+   "path": "releases/0x3895ee7df7d351294e145732ce4d863cb12d3cdefec1ed7c46ddc0a7d58971db/g1.tpk",
+   "size": 1594141,
+   "type": "application/octet-stream",
+   "sha": "0x97878f673b887bc9f7a8ac7a728a2df2d9bd9302fc96265faf624423e4dfb3c9",
+   "updatedAt": 1793871374,
+   "chunks": 67,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 947,
+   "type": "text/html",
+   "sha": "0x65c164a332cdbcca985c766179e3b836753d0413de3ee009d22648717db6bca6",
+   "updatedAt": 1793875820,
+   "chunks": 1,
+   "actualSha": "0x65c164a332cdbcca985c766179e3b836753d0413de3ee009d22648717db6bca6",
+   "actualSize": 947,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TapeLaunch Container",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x33a4f1841e393f34290fe298c5fa67136a1c9c3bfb59dd5a1066c4252c99af9a"
+  }
+ ]
+}

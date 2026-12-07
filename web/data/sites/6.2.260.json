@@ -1,0 +1,81 @@
+{
+ "name": "6.2.260.tape",
+ "short": "6.2.260",
+ "label": "#6@2.260",
+ "cpu": 260,
+ "id": 6,
+ "processor": "0x0abbcbcd6d822c79480fe8abe01952197a399008",
+ "container": "0xfb14298329b9b3513aa551dfccbacdbb64ed04dc",
+ "holder": "0xd5cf6fdc90df47983bdb1add9e65cbacaa782fc9",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 3,
+ "bytes": 131949,
+ "lastUpdated": 1795826361,
+ "firstUploaded": 1795781835,
+ "hasIndex": true,
+ "title": "Happy Liquid × Astar · 自主交易机器人",
+ "description": "",
+ "lang": "zh-cn",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 3,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xf50983d17bee2c5d9d96861d9df843ca5a83a386310d71a0b776804be16dd2af",
+ "gateway": "https://6-2-260.tapekit.org/",
+ "host": "6-2-260",
+ "fileList": [
+  {
+   "path": "启动.bat",
+   "size": 971,
+   "type": "application/octet-stream",
+   "sha": "0xf9a90a4bacd39bea15521229ecf6013abd00b4b3432cfd1ab687eb3f8d77ce69",
+   "updatedAt": 1795781835,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "serve.ps1",
+   "size": 2367,
+   "type": "application/octet-stream",
+   "sha": "0x92ef8b0c076ffe6a83b919f00904b50c38a2314ddcd9b1ecd63aaf33d533532d",
+   "updatedAt": 1795781854,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 128611,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x1879f5a3ac2e301c8136e2998d916b5c0e4521aa73fdf6b4c586e4724a5c5b38",
+   "updatedAt": 1795826361,
+   "chunks": 6,
+   "actualSha": "0x1879f5a3ac2e301c8136e2998d916b5c0e4521aa73fdf6b4c586e4724a5c5b38",
+   "actualSize": 128611,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "SonicMint",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xf50983d17bee2c5d9d96861d9df843ca5a83a386310d71a0b776804be16dd2af"
+  }
+ ]
+}

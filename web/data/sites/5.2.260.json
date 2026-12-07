@@ -1,0 +1,162 @@
+{
+ "name": "5.2.260.tape",
+ "short": "5.2.260",
+ "label": "#5@2.260",
+ "cpu": 260,
+ "id": 5,
+ "processor": "0x0abbcbcd6d822c79480fe8abe01952197a399008",
+ "container": "0xef86e07261c83e05534e7beb0260ec49b922097e",
+ "holder": "0xd5cf6fdc90df47983bdb1add9e65cbacaa782fc9",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 12,
+ "bytes": 127510,
+ "lastUpdated": 1796606504,
+ "firstUploaded": 1796389253,
+ "hasIndex": true,
+ "title": "POLYARB // QUANT TERMINAL",
+ "description": "",
+ "lang": "zh-cn",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 12,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x16e18cf08a957a96605ff1e2ca6d272c67f02e95de2596e35fe30c4745af80a7",
+ "gateway": "https://5-2-260.tapekit.org/",
+ "host": "5-2-260",
+ "fileList": [
+  {
+   "path": "executor/executor.py.txt",
+   "size": 18767,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0xed01ce1080b4024226fede68362aea161021b192595754782588fcba292ebf4a",
+   "updatedAt": 1796517201,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "executor/executor.py",
+   "size": 72,
+   "type": "application/octet-stream",
+   "sha": "0x33acf7e9cb7cd4f4bd6a841b0314f82f475cafd81d148bbdadd9aa378cb8f1fe",
+   "updatedAt": 1796389253,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "executor/panel.py.txt",
+   "size": 14189,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0x58e905d26dde5a603b1554931bf4609ef1a591da61921e9c69e2c948f3a9c27b",
+   "updatedAt": 1796389259,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "executor/env.example.txt",
+   "size": 799,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0xbe2a896c74bc9ceecee677176b00d6c236f415a763eb10b5340e90833d44b30d",
+   "updatedAt": 1796389263,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "executor/README.md",
+   "size": 8576,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x229ef9c907d116b8e1f9eb5a4343d882658777537684453cc5c8dbbf7b5d7b46",
+   "updatedAt": 1796517204,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "executor/polyarb-exec.service",
+   "size": 519,
+   "type": "application/octet-stream",
+   "sha": "0xac136186202488968d3f6be6f52474ebc8ea4296aee5ab8e414fe15595880af1",
+   "updatedAt": 1796389275,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "executor/requirements.txt",
+   "size": 61,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0xefd9c29736d8d6d1e580da1674b1b64e91dfd5fe440969d1ed7498b8e3845023",
+   "updatedAt": 1796389281,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 61077,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x997909266b084fa03bb47b0317e7f41732452b07bf102bae74a85a01a88414b1",
+   "updatedAt": 1796606504,
+   "chunks": 3,
+   "actualSha": "0x997909266b084fa03bb47b0317e7f41732452b07bf102bae74a85a01a88414b1",
+   "actualSize": 61077,
+   "status": "ok"
+  },
+  {
+   "path": "executor/start_here.py",
+   "size": 8692,
+   "type": "application/octet-stream",
+   "sha": "0x7bc589904d54ffef3f4ccb998243945008fc26de87e3ed2596110886208ed611",
+   "updatedAt": 1796428119,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "executor/start.bat",
+   "size": 1018,
+   "type": "application/octet-stream",
+   "sha": "0x2565b1d90ba165f0bab27b889a366a09c3b6f3e6b1b5ac3105eabb053cc91c86",
+   "updatedAt": 1796517208,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "executor/start_here.py.txt",
+   "size": 11556,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0x9ba0d351c73beeca8eff0264053321b20381967464faea263f0eb8bd4f89879b",
+   "updatedAt": 1796517210,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "executor/derive_creds.py",
+   "size": 2184,
+   "type": "application/octet-stream",
+   "sha": "0x566975a17031342584081ece6ec1344df3028b734795a20bf09040b878b73872",
+   "updatedAt": 1796476125,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "SonicMint",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x16e18cf08a957a96605ff1e2ca6d272c67f02e95de2596e35fe30c4745af80a7"
+  }
+ ]
+}

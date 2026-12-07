@@ -1,0 +1,65 @@
+{
+ "name": "13.2.101.tape",
+ "short": "13.2.101",
+ "label": "#13@2.101",
+ "cpu": 101,
+ "id": 13,
+ "processor": "0x73153e5fd2acac604d49d6ca9fea27b750718f22",
+ "container": "0x72b48a90a929339e62fd1333e3a16ae9c392933e",
+ "holder": "0xa6add5e1448523563fa9505486a3c9698533b676",
+ "active": true,
+ "paidVia": "container",
+ "fallback": "",
+ "files": 1,
+ "bytes": 325849,
+ "lastUpdated": 1796487110,
+ "firstUploaded": 1796487110,
+ "hasIndex": true,
+ "title": "Khasi — Say it. Own it.",
+ "description": "Khasi — a free social app. Post, reply, follow and message. TapeOut holders get verified circuit badges.",
+ "lang": "en",
+ "services": [],
+ "pure": false,
+ "external": [
+  "github.com"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 1,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xc1c2207716bbf20ef6af8850d515b0e3bd655a431fbb572c8731b76a70ec70d2",
+ "gateway": "https://13-2-101.tapekit.org/",
+ "host": "13-2-101",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 325849,
+   "type": "text/html;charset=utf-8",
+   "sha": "0xb83005d08dda834a8735cc70e87951c112317d5463ece0532cc2cbc1bb9c1b6f",
+   "updatedAt": 1796487110,
+   "chunks": 14,
+   "actualSha": "0xb83005d08dda834a8735cc70e87951c112317d5463ece0532cc2cbc1bb9c1b6f",
+   "actualSize": 325849,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Genesis CPU X",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xc1c2207716bbf20ef6af8850d515b0e3bd655a431fbb572c8731b76a70ec70d2"
+  }
+ ]
+}

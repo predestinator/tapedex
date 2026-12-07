@@ -1,0 +1,160 @@
+{
+ "name": "90.2.323.tape",
+ "short": "90.2.323",
+ "label": "#90@2.323",
+ "cpu": 323,
+ "id": 90,
+ "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+ "container": "0x1400c392b830f68ec8e5b68bca37e281d20e910a",
+ "holder": "0xafc40d814830bf8b427af0e6c49cfe48044b9974",
+ "active": false,
+ "paidVia": null,
+ "fallback": "index.html",
+ "files": 11,
+ "bytes": 702037,
+ "lastUpdated": 1792645512,
+ "firstUploaded": 1792516348,
+ "hasIndex": true,
+ "title": "领水 · BEM / FAB（X Layer）",
+ "description": "",
+ "lang": "zh-cn",
+ "services": [],
+ "pure": false,
+ "external": [
+  "www.oklink.com",
+  "x.com"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 11,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x2731a2ce70501ca6fd6992d846ac4d2126f60b9c9f3be803e9536be74890ca68",
+ "gateway": "https://90-2-323.tapekit.org/",
+ "host": "90-2-323",
+ "fileList": [
+  {
+   "path": "deweb-icon.png",
+   "size": 21155,
+   "type": "image/png",
+   "sha": "0xc45f2be1ff60311071b6cd9c0d7150dc5353750889a9fa131772cb5064ee4994",
+   "updatedAt": 1792516348,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "donate.html",
+   "size": 18159,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x439a5b0d70bb0a6dc5ed9d3e7843db4c5b2c4c6ea402e2dd6784662e61817835",
+   "updatedAt": 1792643207,
+   "chunks": 1,
+   "actualSha": "0x439a5b0d70bb0a6dc5ed9d3e7843db4c5b2c4c6ea402e2dd6784662e61817835",
+   "actualSize": 18159,
+   "status": "ok"
+  },
+  {
+   "path": "donors-index.json",
+   "size": 277,
+   "type": "application/json",
+   "sha": "0x1c1bcca0fd683ab5e822b36e3707207dcfacf3f345715274280eee69f2d8d397",
+   "updatedAt": 1792516377,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "i18n.js",
+   "size": 24582,
+   "type": "text/javascript",
+   "sha": "0x451d9f168483fa5c26979e84384a9f30a45e5892ba0b1be11fba09a09a3203e4",
+   "updatedAt": 1792516451,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "leaderboard.html",
+   "size": 15344,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xc8f1f5f50b69beb27713035e7c2ec265e75f7b475d4aaf6e3b897f65e62c67e0",
+   "updatedAt": 1792643287,
+   "chunks": 1,
+   "actualSha": "0xc8f1f5f50b69beb27713035e7c2ec265e75f7b475d4aaf6e3b897f65e62c67e0",
+   "actualSize": 15344,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 30793,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x6730c8deca214d05ff0d93f20997d8d15a57e3d41606d24a099419231eecee73",
+   "updatedAt": 1792645512,
+   "chunks": 2,
+   "actualSha": "0x6730c8deca214d05ff0d93f20997d8d15a57e3d41606d24a099419231eecee73",
+   "actualSize": 30793,
+   "status": "ok"
+  },
+  {
+   "path": "ethers.umd.min.js",
+   "size": 505773,
+   "type": "text/javascript",
+   "sha": "0x74e00c3e2a9ccd312e6d5154f9ccb0911d1b34cb49bc8220244a292a0a773c21",
+   "updatedAt": 1792518950,
+   "chunks": 22,
+   "status": "ok"
+  },
+  {
+   "path": "qrcode.min.js",
+   "size": 19927,
+   "type": "text/javascript",
+   "sha": "0xc541ef06327885a8415bca8df6071e14189b4855336def4f36db54bde8484f36",
+   "updatedAt": 1792519001,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "deweb-icon-c45f2be1ff.png",
+   "size": 21155,
+   "type": "image/png",
+   "sha": "0xc45f2be1ff60311071b6cd9c0d7150dc5353750889a9fa131772cb5064ee4994",
+   "updatedAt": 1792643188,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "i18n-d78decc494.js",
+   "size": 24945,
+   "type": "text/javascript",
+   "sha": "0xd78decc494bc279d56e7fb296726e624b83f10cf074cab0f95e93ad623fd77cb",
+   "updatedAt": 1792643245,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "qrcode.min-c541ef0632.js",
+   "size": 19927,
+   "type": "text/javascript",
+   "sha": "0xc541ef06327885a8415bca8df6071e14189b4855336def4f36db54bde8484f36",
+   "updatedAt": 1792643306,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "FAB-Genisis",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x2731a2ce70501ca6fd6992d846ac4d2126f60b9c9f3be803e9536be74890ca68"
+  }
+ ]
+}

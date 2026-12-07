@@ -1,0 +1,94 @@
+{
+ "name": "105.2.0.tape",
+ "short": "105.2.0",
+ "label": "#105@2.0",
+ "cpu": 0,
+ "id": 105,
+ "processor": "0x839bdd6fa7a66416a609a735e11de5411b98574e",
+ "container": "0x2895adec1727c9df2dfb69d4f492dbdead3d55cb",
+ "holder": "0x571d447f4f24688ec35ccf07f1d6993655f6af15",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 4,
+ "bytes": 177237,
+ "lastUpdated": 1795271420,
+ "firstUploaded": 1795090703,
+ "hasIndex": true,
+ "title": "X Layer 可核对浏览器",
+ "description": "",
+ "lang": "zh-cn",
+ "services": [
+  "taperelay"
+ ],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 4,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x7280d56d645c7e3c65d24f3baf4335fc16b77b83305456cc2bf3f2a768ff10cb",
+ "gateway": "https://105-2-0.tapekit.org/",
+ "host": "105-2-0",
+ "fileList": [
+  {
+   "path": ".well-known/taperelay.json",
+   "size": 222,
+   "type": "application/json",
+   "sha": "0x55a61159a4e90b34877d08ce66658b98b253e957d5f68fb6e349dabc194b750b",
+   "updatedAt": 1795090703,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 1222,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xda35d2bd948c9da4e72542b13d44d336eda1d0b66cf59b84a02380a847f274a6",
+   "updatedAt": 1795270345,
+   "chunks": 1,
+   "actualSha": "0xda35d2bd948c9da4e72542b13d44d336eda1d0b66cf59b84a02380a847f274a6",
+   "actualSize": 1222,
+   "status": "ok"
+  },
+  {
+   "path": "app.js",
+   "size": 169441,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x8faa8bcbe41b737b876b7f56495a394249804fca98701f5816d617059d771577",
+   "updatedAt": 1795271420,
+   "chunks": 8,
+   "status": "ok"
+  },
+  {
+   "path": "style.css",
+   "size": 6352,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x72d4025303264ff001248741e8822ceb2eef982b692b157d736573b9e572ae30",
+   "updatedAt": 1795270339,
+   "chunks": 1,
+   "actualSha": "0x72d4025303264ff001248741e8822ceb2eef982b692b157d736573b9e572ae30",
+   "actualSize": 6352,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "OnlyTestXLayer",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x7280d56d645c7e3c65d24f3baf4335fc16b77b83305456cc2bf3f2a768ff10cb"
+  }
+ ]
+}

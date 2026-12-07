@@ -1,0 +1,566 @@
+{
+ "name": "10.2.6.tape",
+ "short": "10.2.6",
+ "label": "#10@2.6",
+ "cpu": 6,
+ "id": 10,
+ "processor": "0x90b3ba18c32e9e9e6ea5e2cca3e68b86afbe7cdb",
+ "container": "0x618cbe9dc6ab45f7cfa0c404f3e8c9afcfedf06e",
+ "holder": "0xeb55b0f0a274a72b940c10078fb46b998b53b100",
+ "active": true,
+ "paidVia": "container",
+ "fallback": "index.html",
+ "files": 55,
+ "bytes": 3265108,
+ "lastUpdated": 1796560214,
+ "firstUploaded": 1792334531,
+ "hasIndex": true,
+ "title": "SnapVault · Pay-to-unlock creator photos on X Layer | 分享瞬间，靠近彼此",
+ "description": "Share free 24-hour photo Stories and unlock creators’ limited-time photos with OKB on X Layer.",
+ "lang": "zh-cn",
+ "services": [],
+ "pure": false,
+ "external": [
+  "www.googletagmanager.com",
+  "www.snapvault.cc",
+  "github.com",
+  "x.com"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 55,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x443305c80bf5ccbfaa519e93d24bcadf1cbd97b89f33558c5001602ebd5bd4dd",
+ "gateway": "https://10-2-6.tapekit.org/",
+ "host": "10-2-6",
+ "fileList": [
+  {
+   "path": "/index.html",
+   "size": 10432,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x3d2b7b9261203aefcd22950b11cc02670812d6fd79950740318cf0189732f787",
+   "updatedAt": 1792334531,
+   "chunks": 1,
+   "actualSha": "0x3d2b7b9261203aefcd22950b11cc02670812d6fd79950740318cf0189732f787",
+   "actualSize": 10432,
+   "status": "ok"
+  },
+  {
+   "path": "/style.css",
+   "size": 34094,
+   "type": "text/css",
+   "sha": "0x777c5446133991e93f4158c5f2ae6b42b7f891ea214634aa2075d5aaafa59d07",
+   "updatedAt": 1792334857,
+   "chunks": 2,
+   "actualSha": "0x777c5446133991e93f4158c5f2ae6b42b7f891ea214634aa2075d5aaafa59d07",
+   "actualSize": 34094,
+   "status": "ok"
+  },
+  {
+   "path": "/app.js",
+   "size": 35449,
+   "type": "text/javascript",
+   "sha": "0x34aae9503f6c8b8b4419f52b14795fff04bc69592a7ecf649e80299a80621ad5",
+   "updatedAt": 1792335207,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "/chat.js",
+   "size": 26839,
+   "type": "text/javascript",
+   "sha": "0x778370fe43e3195bdf6029236b35f09e583fb85c1939cdbf4fe7f32c84da3fab",
+   "updatedAt": 1792335429,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "/store.js",
+   "size": 7388,
+   "type": "text/javascript",
+   "sha": "0xd3b825166eded51fa923d8d804820ac1614c146462f6f1df012330286ce8bfbe",
+   "updatedAt": 1792335499,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "/local-delivery.js",
+   "size": 894,
+   "type": "text/javascript",
+   "sha": "0x594bd67cb77c83332acf12a540aa6a59e071777700ae545c0361eb932daff436",
+   "updatedAt": 1792335758,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "/wallet.js",
+   "size": 8497,
+   "type": "text/javascript",
+   "sha": "0xe67e4b84e4b692123344010b3a2a781f65a4dbd1d8a9eb37cc115cbf0f18267c",
+   "updatedAt": 1792335815,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "/wallet-chat.js",
+   "size": 11168,
+   "type": "text/javascript",
+   "sha": "0xcf548dbf816b3ed5bfadc3ae35b361ecc1cae53f80d7fdbde03b733dfe42b4cf",
+   "updatedAt": 1792335890,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "/vendor/ethers.min.js",
+   "size": 522050,
+   "type": "text/javascript",
+   "sha": "0xb016b0c3898c78fd8156466eb1ff1f42c9df951c2f0d64c9bdf799fe745b0a6c",
+   "updatedAt": 1792338400,
+   "chunks": 22,
+   "status": "ok"
+  },
+  {
+   "path": "/vendor/ethers-LICENSE.md",
+   "size": 1075,
+   "type": "text/markdown",
+   "sha": "0x44eea86637405118248327fbe9d9fa95d04c7a57221c7e8c155f736db9f1b612",
+   "updatedAt": 1792338417,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "/assets/mark-tape.svg",
+   "size": 635,
+   "type": "image/svg+xml",
+   "sha": "0x3a8b5b4e9c1ae972e195863675f4105e6301982f27cd2f48cd2d4ef20be819c8",
+   "updatedAt": 1792338433,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "/assets/social-photos.jpg",
+   "size": 512682,
+   "type": "image/jpeg",
+   "sha": "0x9b4d99fa110a1bd67238ce0c59bbd9e36afbb27762407254caabd027e1f3fec7",
+   "updatedAt": 1792338816,
+   "chunks": 22,
+   "status": "ok"
+  },
+  {
+   "path": "/assets/studio.svg",
+   "size": 864,
+   "type": "image/svg+xml",
+   "sha": "0x25a1f767c16abdba3e8fd1270e0a5bd078e3267d1e4ab9c7524a2a93e60e7286",
+   "updatedAt": 1792338830,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "/assets/sketch.svg",
+   "size": 807,
+   "type": "image/svg+xml",
+   "sha": "0x53e64956c5a9b999b758faf51d9fa2bd920d2b05b0493ff9e1dfd3d2dc536697",
+   "updatedAt": 1792338836,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "/app-config.json",
+   "size": 157,
+   "type": "application/json",
+   "sha": "0xd49bab598b8f2737011fb7929e0a960b4941f8519923a3e516b2768bbdc19e4f",
+   "updatedAt": 1792338847,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 23541,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x87c4e5b6324ce1b21c012641870ff4acc8ee9b06abc8ce6a6d1c42367696a276",
+   "updatedAt": 1796189413,
+   "chunks": 1,
+   "actualSha": "0x87c4e5b6324ce1b21c012641870ff4acc8ee9b06abc8ce6a6d1c42367696a276",
+   "actualSize": 23541,
+   "status": "ok"
+  },
+  {
+   "path": "style.css",
+   "size": 77155,
+   "type": "text/css",
+   "sha": "0x8ddd53764c6911f07e1e0b61e7e7feba3ebcf98a12ac9d8e7d275b78cece08ff",
+   "updatedAt": 1796099993,
+   "chunks": 4,
+   "actualSha": "0x8ddd53764c6911f07e1e0b61e7e7feba3ebcf98a12ac9d8e7d275b78cece08ff",
+   "actualSize": 77155,
+   "status": "ok"
+  },
+  {
+   "path": "app.js",
+   "size": 53432,
+   "type": "text/javascript",
+   "sha": "0x1623ea7b8ea9e5dfd22b902fba342f81d7250452597a7549f273b1d724dcd553",
+   "updatedAt": 1796415557,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "chat.js",
+   "size": 718,
+   "type": "text/javascript",
+   "sha": "0x2d155e7db10b72271efe2f97c7be6ef1f8dd6be9b5b78a7e06744454b79731c7",
+   "updatedAt": 1792340763,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "store.js",
+   "size": 5432,
+   "type": "text/javascript",
+   "sha": "0x6f4e336884698e58f61ecfdbbc639b742b6af938c45f31ff2714a198ecf3bb99",
+   "updatedAt": 1793892167,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "local-delivery.js",
+   "size": 983,
+   "type": "text/javascript",
+   "sha": "0x99c9123d825b152a820611ba650731a71ec89387f35c3733c6e9d5584c35c90c",
+   "updatedAt": 1792406580,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "wallet.js",
+   "size": 13419,
+   "type": "text/javascript",
+   "sha": "0xca0bee34d4987359effa2f0890c581291ebf35b7868c34b1fa9d1a6bb60a5024",
+   "updatedAt": 1796415081,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "wallet-chat.js",
+   "size": 22621,
+   "type": "text/javascript",
+   "sha": "0x3c56dea9b22dc4815bd51dc4df556e5f68814aa273b9c2cc33503fb6bb2dd370",
+   "updatedAt": 1796560214,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "refunds.js",
+   "size": 2341,
+   "type": "text/javascript",
+   "sha": "0x5ccfaf9f9c0296aa038fd577b9b2aacbb302f92923794620b648522185e3dd5a",
+   "updatedAt": 1793542415,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "vendor/ethers.min.js",
+   "size": 254372,
+   "type": "text/javascript",
+   "sha": "0xcb6e86ecb6b339d526112f24fa4f3ff398960e4d29e63e0ada3a1d498d3edeb1",
+   "updatedAt": 1792344740,
+   "chunks": 11,
+   "status": "ok"
+  },
+  {
+   "path": "vendor/ethers-LICENSE.md",
+   "size": 1075,
+   "type": "text/markdown",
+   "sha": "0x44eea86637405118248327fbe9d9fa95d04c7a57221c7e8c155f736db9f1b612",
+   "updatedAt": 1792344748,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/mark-tape.svg",
+   "size": 635,
+   "type": "image/svg+xml",
+   "sha": "0x3a8b5b4e9c1ae972e195863675f4105e6301982f27cd2f48cd2d4ef20be819c8",
+   "updatedAt": 1792344759,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/social-photos.jpg",
+   "size": 512682,
+   "type": "image/jpeg",
+   "sha": "0x9b4d99fa110a1bd67238ce0c59bbd9e36afbb27762407254caabd027e1f3fec7",
+   "updatedAt": 1792344983,
+   "chunks": 22,
+   "status": "ok"
+  },
+  {
+   "path": "assets/studio.svg",
+   "size": 864,
+   "type": "image/svg+xml",
+   "sha": "0x25a1f767c16abdba3e8fd1270e0a5bd078e3267d1e4ab9c7524a2a93e60e7286",
+   "updatedAt": 1792344992,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/sketch.svg",
+   "size": 807,
+   "type": "image/svg+xml",
+   "sha": "0x53e64956c5a9b999b758faf51d9fa2bd920d2b05b0493ff9e1dfd3d2dc536697",
+   "updatedAt": 1792345001,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "app-config.json",
+   "size": 157,
+   "type": "application/json",
+   "sha": "0xd49bab598b8f2737011fb7929e0a960b4941f8519923a3e516b2768bbdc19e4f",
+   "updatedAt": 1792345012,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "vendor/okx-connect.min.js",
+   "size": 613497,
+   "type": "text/javascript",
+   "sha": "0x3771060bc036e7c661a5b3c358a31d40fe9a6cef9accd844f2e5eaef1245ccd0",
+   "updatedAt": 1792407452,
+   "chunks": 26,
+   "status": "ok"
+  },
+  {
+   "path": "vendor/okx-connect-LICENSE.md",
+   "size": 2855,
+   "type": "text/markdown",
+   "sha": "0x5ed2ddfa385391e9df5bb4caee341024f1ebdf62676eff2f198fd506a6e5a91c",
+   "updatedAt": 1792407465,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/wallet-icon.png",
+   "size": 4717,
+   "type": "image/png",
+   "sha": "0x72bcb40989a596892e58b3c3254b448a0c12eacf990a227de3ae85030ffc9a60",
+   "updatedAt": 1792407474,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "transaction-guard.js",
+   "size": 1162,
+   "type": "text/javascript",
+   "sha": "0x6c4696491ec388b26948fc503cfadc8c0f7f5cfa987bbfd2a964328fe6561268",
+   "updatedAt": 1792407503,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "wallet-connect.js",
+   "size": 6062,
+   "type": "text/javascript",
+   "sha": "0xb18b0eff379724746772c4eed86035f004ae9a2bc065d3e31b6f3f6c54931a54",
+   "updatedAt": 1792407725,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ui-icons.js",
+   "size": 754,
+   "type": "text/javascript",
+   "sha": "0xe926eee32ecbbd1d60e18b6d89b75c7a386b25ed1617c73c226599e91a29140a",
+   "updatedAt": 1793104128,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "publish-ui.js",
+   "size": 5025,
+   "type": "text/javascript",
+   "sha": "0x405fce8cb19a99dafbe76c4ab62482f045138822c5abf2f20f5eca2fb0baa5e1",
+   "updatedAt": 1796119038,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "chat-ui.js",
+   "size": 13559,
+   "type": "text/javascript",
+   "sha": "0xd3255fc5bf8d92abc727b6f255c4ac46250359ac9660eb54c31a1b1d3c5078e0",
+   "updatedAt": 1794035997,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "safe-dom.js",
+   "size": 1400,
+   "type": "text/javascript",
+   "sha": "0xd0c8da691b4ea43072e3fb91772e3654a1ed004fb3c6b814a55279c7b0fea1c4",
+   "updatedAt": 1793541268,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "product-ui.css",
+   "size": 52942,
+   "type": "text/css",
+   "sha": "0x8d4635d4d00615878f5ad2854e198848f02faf69066679458f7402d2dddcc01f",
+   "updatedAt": 1796101823,
+   "chunks": 3,
+   "actualSha": "0x8d4635d4d00615878f5ad2854e198848f02faf69066679458f7402d2dddcc01f",
+   "actualSize": 52942,
+   "status": "ok"
+  },
+  {
+   "path": "product-ui.js",
+   "size": 3870,
+   "type": "text/javascript",
+   "sha": "0xb140ef0b9cf3a52c4ec8d5ebb6f1baef10e810eca4b874b687bc7fb4d090f21e",
+   "updatedAt": 1794035617,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "i18n.js",
+   "size": 33023,
+   "type": "text/javascript",
+   "sha": "0xcd518932ddf157da6ff7583bd386ab71bc44c576c6e47a908554025628113dc7",
+   "updatedAt": 1796102023,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "social.js",
+   "size": 15477,
+   "type": "text/javascript",
+   "sha": "0xbbd1c59f85c59cfbdd78853c7aadd48bed330f257b11ec7fd1c22751dac85da5",
+   "updatedAt": 1796118822,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "screen-privacy.js",
+   "size": 11682,
+   "type": "text/javascript",
+   "sha": "0xcda4cb51cd544efd0adf8915d4be1c883203a9fa470a578b35b4f2e36fa3d45d",
+   "updatedAt": 1794035977,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/og-image.png",
+   "size": 39199,
+   "type": "image/png",
+   "sha": "0x18081e13fc284531d70c914971894ea6c668819b0db26ab6311c5bfe9826624b",
+   "updatedAt": 1794835446,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "faq.html",
+   "size": 18324,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x4ae94efbf161729e34bd2040ad6c041284b29dc96467e85b1ac7110ac85968f5",
+   "updatedAt": 1795601053,
+   "chunks": 1,
+   "actualSha": "0x4ae94efbf161729e34bd2040ad6c041284b29dc96467e85b1ac7110ac85968f5",
+   "actualSize": 18324,
+   "status": "ok"
+  },
+  {
+   "path": "about.html",
+   "size": 9271,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x15da0df1454a4f21d0cf63e8cd42fbcea85f19d5e73a1a5bcb030db291ba3826",
+   "updatedAt": 1795600892,
+   "chunks": 1,
+   "actualSha": "0x15da0df1454a4f21d0cf63e8cd42fbcea85f19d5e73a1a5bcb030db291ba3826",
+   "actualSize": 9271,
+   "status": "ok"
+  },
+  {
+   "path": "llms.txt",
+   "size": 1897,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0xe026fec8465086a6345150b8cf0da0366782cc16477c3e8cd1d50d70ca21fccc",
+   "updatedAt": 1795512896,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "sitemap.xml",
+   "size": 302,
+   "type": "application/xml; charset=utf-8",
+   "sha": "0x927ffefc765d1453a9d23742c4cd1322c0583a326c1bedcaa1dc8e8f464de6c5",
+   "updatedAt": 1795513268,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "robots.txt",
+   "size": 369,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0x0b93a7607ebb3ec28f3ec4118a429d7178ce8d07d3c9cb6c2d6974fa9d31d8d6",
+   "updatedAt": 1795513675,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "vendor/taperelay-client-LICENSE.md",
+   "size": 1072,
+   "type": "text/markdown",
+   "sha": "0x49dfa6c15db4cd2b953d5f88e67428b8f04721f13eedd68f00ccdc7259f341a8",
+   "updatedAt": 1795957732,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "taperelay-file-id.js",
+   "size": 2789,
+   "type": "text/javascript",
+   "sha": "0x00acda41d5c4c50a759681fe90fb74cef88d94827666322262fe4976a2adc1fb",
+   "updatedAt": 1795957988,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "taperelay-media.js",
+   "size": 20258,
+   "type": "text/javascript",
+   "sha": "0xee099d8cf3e93128d540057f9be4410b97d0136cfc9ad0577c06d25b85091f1e",
+   "updatedAt": 1796560103,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "vendor/taperelay-client.js",
+   "size": 262337,
+   "type": "text/javascript",
+   "sha": "0x8939a2de88d7439f8fc79d2c68b8c38029c52b79470cd2664fe90104131ad9fb",
+   "updatedAt": 1796034340,
+   "chunks": 11,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TapeKit",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x443305c80bf5ccbfaa519e93d24bcadf1cbd97b89f33558c5001602ebd5bd4dd"
+  }
+ ]
+}

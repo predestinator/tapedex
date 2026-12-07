@@ -1,0 +1,87 @@
+{
+ "name": "1.2.420.tape",
+ "short": "1.2.420",
+ "label": "#1@2.420",
+ "cpu": 420,
+ "id": 1,
+ "processor": "0xccf8d1dbe905236e1b44264cc359e9de0a2e3fe6",
+ "container": "0xc1e190161ff9af43a26a38c7fa72b74a89e00ec3",
+ "holder": "0x45bf733611fb6bf491e5174bff2b768e591d49c0",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 3,
+ "bytes": 5110,
+ "lastUpdated": 1796292121,
+ "firstUploaded": 1795131811,
+ "hasIndex": true,
+ "title": "行动项整理 · Skill 试用小店",
+ "description": "X Layer 链上的免费文本 Skill 试用店。",
+ "lang": "zh-cn",
+ "services": [
+  "taperelay"
+ ],
+ "pure": false,
+ "external": [
+  "system.fengche.ai"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 3,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x4049afbb507be4f65371d2ed9ea0e45797278884489522f35068c1ba937923fc",
+ "gateway": "https://1-2-420.tapekit.org/",
+ "host": "1-2-420",
+ "fileList": [
+  {
+   "path": ".well-known/taperelay.json",
+   "size": 457,
+   "type": "application/json",
+   "sha": "0x5caab044c4fce2418bdbf23185edc98de3bb40f584bab7872d86b30429d3ca5c",
+   "updatedAt": 1795131811,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 3109,
+   "type": "text/html",
+   "sha": "0xadd781609470aab9f6cd9302c08a8bd2d54e810df8adb4861f2a1e7d1676b5f4",
+   "updatedAt": 1796286543,
+   "chunks": 1,
+   "actualSha": "0xadd781609470aab9f6cd9302c08a8bd2d54e810df8adb4861f2a1e7d1676b5f4",
+   "actualSize": 3109,
+   "status": "ok"
+  },
+  {
+   "path": "tai-weekly.html",
+   "size": 1544,
+   "type": "text/html",
+   "sha": "0x3d552079da62b8b68d0a06f5e73fec2e1f89d77aee0e3af77ff27c1e94b9b40b",
+   "updatedAt": 1796292121,
+   "chunks": 1,
+   "actualSha": "0x3d552079da62b8b68d0a06f5e73fec2e1f89d77aee0e3af77ff27c1e94b9b40b",
+   "actualSize": 1544,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TapeAI Agent 规则电路（试用）",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x4049afbb507be4f65371d2ed9ea0e45797278884489522f35068c1ba937923fc"
+  }
+ ]
+}

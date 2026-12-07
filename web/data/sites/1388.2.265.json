@@ -1,0 +1,94 @@
+{
+ "name": "1388.2.265.tape",
+ "short": "1388.2.265",
+ "label": "#1388@2.265",
+ "cpu": 265,
+ "id": 1388,
+ "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+ "container": "0xc2890e5cbbe1b9303680dfc3caf84a1ad3f90b38",
+ "holder": "0x571d447f4f24688ec35ccf07f1d6993655f6af15",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 4,
+ "bytes": 133867,
+ "lastUpdated": 1794919895,
+ "firstUploaded": 1794502517,
+ "hasIndex": true,
+ "title": "聊天 - TapeRelay",
+ "description": "",
+ "lang": "zh-cn",
+ "services": [
+  "taperelay"
+ ],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 4,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x5322b3a77d393a9bcb77c97a34bcad31244a816163ed48216104b85dcd8e77fe",
+ "gateway": "https://1388-2-265.tapekit.org/",
+ "host": "1388-2-265",
+ "fileList": [
+  {
+   "path": ".well-known/taperelay.json",
+   "size": 139,
+   "type": "application/json",
+   "sha": "0x65d65c14f47dc57aedf4e345e18065b591c637093d67ff73e5d40870199fdc33",
+   "updatedAt": 1794502517,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 2459,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x3fff83c2df6738428361df7f9c1c13b875c38f61b79baee9e7c90b12524d5c49",
+   "updatedAt": 1794911479,
+   "chunks": 1,
+   "actualSha": "0x3fff83c2df6738428361df7f9c1c13b875c38f61b79baee9e7c90b12524d5c49",
+   "actualSize": 2459,
+   "status": "ok"
+  },
+  {
+   "path": "app.js",
+   "size": 127815,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x20ea47317c1644d1815aa0e62f7a23af741900f0b1cfb6dc9c4a583b748d24eb",
+   "updatedAt": 1794919887,
+   "chunks": 6,
+   "status": "ok"
+  },
+  {
+   "path": "style.css",
+   "size": 3454,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xcb2ec7033e4879801b506eb1c957308cedc2ab007011472ccd6b89faaffd31f5",
+   "updatedAt": 1794919895,
+   "chunks": 1,
+   "actualSha": "0xcb2ec7033e4879801b506eb1c957308cedc2ab007011472ccd6b89faaffd31f5",
+   "actualSize": 3454,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TAPELIQUID",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x5322b3a77d393a9bcb77c97a34bcad31244a816163ed48216104b85dcd8e77fe"
+  }
+ ]
+}

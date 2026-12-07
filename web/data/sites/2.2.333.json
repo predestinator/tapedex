@@ -1,0 +1,550 @@
+{
+ "name": "2.2.333.tape",
+ "short": "2.2.333",
+ "label": "#2@2.333",
+ "cpu": 333,
+ "id": 2,
+ "processor": "0xe2a6c6393b5a8b99cb481035eb8e244c66641cd7",
+ "container": "0x56a1af7f657a2cdaa3224cbc9e6720a8a6786943",
+ "holder": "0x937a5d2985a94f900e5ab00eaebaf5271d98d743",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 54,
+ "bytes": 345405,
+ "lastUpdated": 1794880687,
+ "firstUploaded": 1793797324,
+ "hasIndex": true,
+ "title": "基于 TapeOut 协议的 DeWeb 安全链上应用",
+ "description": "链上应用：用钱包封存一段话，任何人都能核对是哪个钱包、什么时候写的。",
+ "lang": "zh-cn",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 54,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x070cf6e4e741633599c27a829e7ec59530934063699b2b30f84c55aa28a879c8",
+ "gateway": "https://2-2-333.tapekit.org/",
+ "host": "2-2-333",
+ "fileList": [
+  {
+   "path": "app.js",
+   "size": 2814,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xbb0efcfae8e20bfa1e4d18f342d4eec7f23a4402023bc3c3c55289c27b0a72a0",
+   "updatedAt": 1793935791,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "apps/campaigns/campaigns.css",
+   "size": 903,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x19930c74f7cd6ccbaa51998cf266e9331c32973e6091a44ae8c2b6782b6a3ab8",
+   "updatedAt": 1793935795,
+   "chunks": 1,
+   "actualSha": "0x19930c74f7cd6ccbaa51998cf266e9331c32973e6091a44ae8c2b6782b6a3ab8",
+   "actualSize": 903,
+   "status": "ok"
+  },
+  {
+   "path": "apps/campaigns/campaigns.js",
+   "size": 1693,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xe10dc371cc9a31368ab89433bdbe717f082042fe7f513a6b8dabb7532ac0060b",
+   "updatedAt": 1793935798,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "apps/id/card.js",
+   "size": 10815,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x4d7c359fae3a2a6419f467c971af4c48d38946bb38d6bd1945f469cfc69e6fb1",
+   "updatedAt": 1794880667,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "apps/id/id.css",
+   "size": 21914,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x70add71c077f1c35e8f6463d15b59dbea77e8f47ca5e7eec578f626b783e3479",
+   "updatedAt": 1794880674,
+   "chunks": 1,
+   "actualSha": "0x70add71c077f1c35e8f6463d15b59dbea77e8f47ca5e7eec578f626b783e3479",
+   "actualSize": 21914,
+   "status": "ok"
+  },
+  {
+   "path": "apps/id/id.js",
+   "size": 17303,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xfa1456c258cf46a87ac9aa98ca42c7b907217709a2982ca20d2f1a556f2def85",
+   "updatedAt": 1794474751,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "apps/me/me.css",
+   "size": 1528,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xb0ce317ced0a38cf8b5f183fe88ae8327f32d1b27899930524f92750522dee70",
+   "updatedAt": 1793935814,
+   "chunks": 1,
+   "actualSha": "0xb0ce317ced0a38cf8b5f183fe88ae8327f32d1b27899930524f92750522dee70",
+   "actualSize": 1528,
+   "status": "ok"
+  },
+  {
+   "path": "apps/me/me.js",
+   "size": 11144,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x14e6671a0a6e1676f3e39ee63572d9829c1d7567969e37fe4ff12b88cefb0487",
+   "updatedAt": 1793935818,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "apps/seal/create.js",
+   "size": 11558,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x14c50bcbc03f4f9ef2365cdb9855be119405c4a2b94727f8c744bf19c46e1c9f",
+   "updatedAt": 1793935821,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "apps/seal/seal.css",
+   "size": 7008,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x9e56b15aaf1dfb2489b900457187b8ae5c2a5e9221ce93e0c9d95db0170bfbc8",
+   "updatedAt": 1793935825,
+   "chunks": 1,
+   "actualSha": "0x9e56b15aaf1dfb2489b900457187b8ae5c2a5e9221ce93e0c9d95db0170bfbc8",
+   "actualSize": 7008,
+   "status": "ok"
+  },
+  {
+   "path": "apps/seal/seal.js",
+   "size": 15630,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xae1d4383f46ac3db4d090d40a6a851caf12ebd492f6fd3c888a31e852c4e2821",
+   "updatedAt": 1793935828,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "boot.js",
+   "size": 320,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xe512621eef3799a67cc1d09b2a8d8a3ad70474ef27170797da75f0898f3fbca5",
+   "updatedAt": 1793935831,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "deweb.json",
+   "size": 20,
+   "type": "application/json",
+   "sha": "0x75cc79a50b18be25a3a340b116d77a96cab61e993bb74ffbdb6c6f5c92452fbe",
+   "updatedAt": 1793797324,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "i18n-en.js",
+   "size": 27478,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf7203ea96df0ac4b7716de66c967520891bd266d126e41b8a65a8df2cc2a980d",
+   "updatedAt": 1794880687,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "i18n.js",
+   "size": 731,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xe3cbf30e795a4e998e5917adac46f7e5e16ab0b51bc1010ae0f5940a00b3dd1d",
+   "updatedAt": 1793935844,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/abi.js",
+   "size": 3228,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x3b722c1ad7367508517383e47c4bf3c50f1bd7ee5764b692850efb28baf482fd",
+   "updatedAt": 1793935848,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/bls.js",
+   "size": 142,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb6a3ad3e572a1a55966d1e9950f10ef920bafaa77b25f61ce4d4c49e6cfd43f2",
+   "updatedAt": 1793935855,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/gates.js",
+   "size": 3349,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x53558ebdbdd2daa0e47e7ae601c957a6076f0c445426be677cd51761f6d57141",
+   "updatedAt": 1793935862,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/identity.js",
+   "size": 9091,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa505de21e121d8148a412f76c5833c7a2274b71a8f7dd622e57ed39d8f56c27c",
+   "updatedAt": 1794474768,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/keccak.js",
+   "size": 1843,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x7b9faf2a0de37ddc5957f4e9f3bf4a625af32627b31ecf1557b03fbcd96a2b57",
+   "updatedAt": 1793935869,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/netlist.js",
+   "size": 1847,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x416b7eac06368cd94ca6d48182911459c2c4f57339aee07d35baed6a6ca9f385",
+   "updatedAt": 1793935876,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/seal-author.js",
+   "size": 5305,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xe9eb9d8adc986bb3460734a451a5ef5358c3873342630394dd3789dbac8d0dfb",
+   "updatedAt": 1793935879,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/seal-hide.js",
+   "size": 917,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x54d0184754f2b3d50716591e38168813ccd52b7dc701fbbac540217692b12282",
+   "updatedAt": 1793935882,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/seal-secret.js",
+   "size": 5069,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x2fc385ab338f4b31634ab3901c47f510ab571215ce2c8497e31d7430fb916e26",
+   "updatedAt": 1793935886,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/seal-tx.js",
+   "size": 2868,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb6324d9c86dbfe3b34fc88fc1d244780e37cc5d3d8d89440933364fbc12d4a62",
+   "updatedAt": 1793935890,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/seal.js",
+   "size": 13553,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x104ea5a075eb94f688cd96f0cf4113457eea1ac80e2565e69345fa0a4c1356f8",
+   "updatedAt": 1793935897,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/tasks.js",
+   "size": 3299,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa6510a1f96c230b618df71bf788a1a23964639b6f64b0090e5cb674a79ad12c1",
+   "updatedAt": 1793935900,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/LICENSE",
+   "size": 1109,
+   "type": "application/octet-stream",
+   "sha": "0x4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec",
+   "updatedAt": 1793797462,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/curves/VERSION",
+   "size": 26,
+   "type": "application/octet-stream",
+   "sha": "0xeaade37f6c34ddca7abdb6327f0f668e0294c06db26a526abe82d91b065337b9",
+   "updatedAt": 1793797468,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/curves/abstract/bls.js",
+   "size": 8265,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x3f15c7c5ac3fcd575296dbde2d73996fa3c3f30be5faaf1d1ec29e90ea6cb65d",
+   "updatedAt": 1793935904,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/curves/abstract/curve.js",
+   "size": 7098,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x7143c7d10300f2f3aad62cc36a825952bbee8dad8b5be98b36923d88fff0aa6e",
+   "updatedAt": 1793935911,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/curves/abstract/der.js",
+   "size": 2659,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x32e9d1eb4a40bd7e476dbfca9ba858ab3a9fc8c24418085abdc3c4356f64dc0e",
+   "updatedAt": 1793935914,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/curves/abstract/hash-to-curve.js",
+   "size": 6432,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x9e1308a9e2e4b2cf1e101bcf085c9f941c4cc519217fed5ee9fda9774beadda3",
+   "updatedAt": 1793935917,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/curves/abstract/modular.js",
+   "size": 8726,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x88ed69f107eebc1d7936137c6078a543985ffdbeb3b0a61b355a82f02fa31135",
+   "updatedAt": 1793935921,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/curves/abstract/tower.js",
+   "size": 15548,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x34a03c1041d8b3bcde67c4ef0048d0e1ffb9ae5d209f63ede0cacd58d37e9cec",
+   "updatedAt": 1793935928,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/curves/abstract/weierstrass.js",
+   "size": 14163,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb9d63f0759af5a62d43931aac18abfd5f8815ce57cc2518deac4d6ef82e3d832",
+   "updatedAt": 1793935931,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/curves/bls12-381.js",
+   "size": 15860,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb1e35c541a6faee28949e2ce853531b63e8481d4d44f3c45d70cbb4af2e316ff",
+   "updatedAt": 1793935934,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/curves/utils.js",
+   "size": 4778,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xca7436239212b4202ace21ebec58e635aec2f7db49ef7a18e89a2ca00b12d0c9",
+   "updatedAt": 1793935937,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/hashes/VERSION",
+   "size": 26,
+   "type": "application/octet-stream",
+   "sha": "0xd4f32ac26ce974b7dfe0aa7cfa5ecf668d6eafde70a5d9872e52afdbba77d70b",
+   "updatedAt": 1793797539,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/hashes/_md.js",
+   "size": 2214,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa8567a0d376ccc229292d9f8c175b8824258b123f93fd2c96c3d9b1f122bc66a",
+   "updatedAt": 1793935941,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/hashes/_u64.js",
+   "size": 1224,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x5c198fe28064ac4d59d1040d4f500762c23d7b2031314e189983d68b1a54e035",
+   "updatedAt": 1793935948,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/hashes/hmac.js",
+   "size": 1433,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x0f5f9a0687bb4d884d665b0688ef422686316110fcd352e09b6b684eab8c70ba",
+   "updatedAt": 1793935951,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/hashes/sha2.js",
+   "size": 7166,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x64507c29b2b523908a1c5c7815fe52a8f65dd5b4bc639d68aa83f4688f7e4c74",
+   "updatedAt": 1793935954,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/hashes/utils.js",
+   "size": 5732,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x96c223d31a2fcadeec0afca2d9616d2e8101cf858984612fb905a3554493c155",
+   "updatedAt": 1793935957,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/vendor/qrcode.js",
+   "size": 21653,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xe073bb6cb21599309c9a2b3f3d104998f7c468ad5e4d9f24ded8dbf34309a976",
+   "updatedAt": 1793935960,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lib/wallet.js",
+   "size": 2917,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x57534b2d4ec7a2f94191b82c52cee2a7903f36d8bb9610f0343d36867b686604",
+   "updatedAt": 1793935963,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "shell.css",
+   "size": 5384,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xc53cf47c06760ce83dbe8b7026af3ea89eec7b89aff785f7abb5cfb4388e040a",
+   "updatedAt": 1794091710,
+   "chunks": 1,
+   "actualSha": "0xc53cf47c06760ce83dbe8b7026af3ea89eec7b89aff785f7abb5cfb4388e040a",
+   "actualSize": 5384,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 3833,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x565f4f2a18bc77e2329dfa0612367857ae87a29797f0b105228d118e515e0993",
+   "updatedAt": 1793835217,
+   "chunks": 1,
+   "actualSha": "0x565f4f2a18bc77e2329dfa0612367857ae87a29797f0b105228d118e515e0993",
+   "actualSize": 3833,
+   "status": "ok"
+  },
+  {
+   "path": "apps/id/avatar.js",
+   "size": 683,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xd6bf6866c60746806186b2a64e5f52bef400629539e5f46f1b77785c217a4285",
+   "updatedAt": 1793945875,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "deploy.sh",
+   "size": 257,
+   "type": "application/octet-stream",
+   "sha": "0x1d7b25d555e277dc5c98c9b6b8e8fe1e5b3839a9893ee42dccfe0f53ab50e330",
+   "updatedAt": 1793888488,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "apps/id/power.js",
+   "size": 831,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x49d0c644e08a7d6179dfa74a8f6d918edc65ff15493942c4747f58eb1f457f61",
+   "updatedAt": 1794475882,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "_tapedeck/avatar.jpg",
+   "size": 21953,
+   "type": "image/jpeg",
+   "sha": "0x6a0140ed3acd4dadb8ad8031f382688a231a53fc0594bc879cb7f1630f826011",
+   "updatedAt": 1794021709,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "apps/id/motion.js",
+   "size": 3734,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x91caa0c452a6f44c7324b99151e78c9f01f86dc1553f2533e695c11300d4e8a7",
+   "updatedAt": 1794466417,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "apps/id/theme.js",
+   "size": 331,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x37520283d963d104ac5d388df0af6d296c55a6fa218f86e2a17af8f093647484",
+   "updatedAt": 1794468135,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TapeDeck",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x070cf6e4e741633599c27a829e7ec59530934063699b2b30f84c55aa28a879c8"
+  }
+ ]
+}

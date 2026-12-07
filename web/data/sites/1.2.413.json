@@ -1,0 +1,63 @@
+{
+ "name": "1.2.413.tape",
+ "short": "1.2.413",
+ "label": "#1@2.413",
+ "cpu": 413,
+ "id": 1,
+ "processor": "0xfdbab05882fad8556e4f64f74e8532e95cce7cac",
+ "container": "0xa5bfe4319777dc89b922d14eb6b37f6621fd535c",
+ "holder": "0xdbfe5c4d0256d2459bb216cab905999ca41be349",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 1,
+ "bytes": 11137,
+ "lastUpdated": 1793971039,
+ "firstUploaded": 1793971039,
+ "hasIndex": true,
+ "title": "ProofDrop · Draw #1 · First Silicon",
+ "description": "A self-contained proof of the first ProofDrop draw through its own TapeOut circuit on X Layer.",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 1,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x20abdddfa8c620d0589ea46c86d4886dd111850bb30f38be15a6c66c43e82cb7",
+ "gateway": "https://1-2-413.tapekit.org/",
+ "host": "1-2-413",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 11137,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x1e3c190e9767288315901163cd5967d49a6cd9946ef15a1ac5cfc8b7f775de0d",
+   "updatedAt": 1793971039,
+   "chunks": 1,
+   "actualSha": "0x1e3c190e9767288315901163cd5967d49a6cd9946ef15a1ac5cfc8b7f775de0d",
+   "actualSize": 11137,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "ProofDrop Draw",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x20abdddfa8c620d0589ea46c86d4886dd111850bb30f38be15a6c66c43e82cb7"
+  }
+ ]
+}

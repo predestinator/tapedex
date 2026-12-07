@@ -1,0 +1,76 @@
+{
+ "name": "1.2.399.tape",
+ "short": "1.2.399",
+ "label": "#1@2.399",
+ "cpu": 399,
+ "id": 1,
+ "processor": "0xbc64d6cd3dcecf9e6657ed50577a2908d9681e2d",
+ "container": "0x685f01613654070d8974c1786f090cee9343beff",
+ "holder": "0xa3dbbb594432acd549b19afd743e27dd5cbd6cd2",
+ "active": true,
+ "paidVia": "container",
+ "fallback": "",
+ "files": 2,
+ "bytes": 467471,
+ "lastUpdated": 1795534151,
+ "firstUploaded": 1795354715,
+ "hasIndex": true,
+ "title": "DeWEB 桌面 · TAPE://",
+ "description": "",
+ "lang": "zh-cn",
+ "services": [
+  "taperelay"
+ ],
+ "pure": false,
+ "external": [
+  "www.oklink.com"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 2,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x2b45d1eaddfa21266dcfebdc591856eedf88b9381543c16caedb9d7735d84c2b",
+ "gateway": "https://1-2-399.tapekit.org/",
+ "host": "1-2-399",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 466991,
+   "type": "text/html",
+   "sha": "0x9123409a8dfdbb15a126d8c22f530d0447ac349f6785c6c8552f42c4294859ce",
+   "updatedAt": 1795354715,
+   "chunks": 20,
+   "actualSha": "0x9123409a8dfdbb15a126d8c22f530d0447ac349f6785c6c8552f42c4294859ce",
+   "actualSize": 466991,
+   "status": "ok"
+  },
+  {
+   "path": ".well-known/taperelay.json",
+   "size": 480,
+   "type": "application/json",
+   "sha": "0x9b10f48e51e8830771763b43967404a87271ba036a3790d57afc260c4b4515ae",
+   "updatedAt": 1795534151,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Tapeideals",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x2b45d1eaddfa21266dcfebdc591856eedf88b9381543c16caedb9d7735d84c2b"
+  }
+ ]
+}

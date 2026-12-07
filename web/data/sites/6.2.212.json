@@ -1,0 +1,90 @@
+{
+ "name": "6.2.212.tape",
+ "short": "6.2.212",
+ "label": "#6@2.212",
+ "cpu": 212,
+ "id": 6,
+ "processor": "0xaa13ae45b0b2d52f210ad7ef12997113a0ebaf21",
+ "container": "0xb6089dc849c348712f32541ea05dc8b3019d7a8f",
+ "holder": "0x1ce88a153add64802376d882309f4bb2574488f4",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 3,
+ "bytes": 9844,
+ "lastUpdated": 1795680272,
+ "firstUploaded": 1795635713,
+ "hasIndex": true,
+ "title": "@gsucoin — Voxro",
+ "description": "",
+ "lang": "en",
+ "services": [],
+ "pure": false,
+ "external": [
+  "voxro.shieldsuite.xyz",
+  "github.com",
+  "x.com",
+  "t.me"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 3,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x0756da94fea18aeff7c2d9ccd61783436c31ff6b7dbe47fff72427499957eedd",
+ "gateway": "https://6-2-212.tapekit.org/",
+ "host": "6-2-212",
+ "fileList": [
+  {
+   "path": "/index.html",
+   "size": 3532,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x47f456dcc3e126d6dee7d86cbaa817edb11d89d0cbd6c25eefeb000f0c180d25",
+   "updatedAt": 1795635713,
+   "chunks": 1,
+   "actualSha": "0x47f456dcc3e126d6dee7d86cbaa817edb11d89d0cbd6c25eefeb000f0c180d25",
+   "actualSize": 3532,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 3530,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x8037475b1069b5f2d7c4881d7a58a7aca0dcd24445a0ccc9e17fa9791ca4c1d2",
+   "updatedAt": 1795679027,
+   "chunks": 1,
+   "actualSha": "0x8037475b1069b5f2d7c4881d7a58a7aca0dcd24445a0ccc9e17fa9791ca4c1d2",
+   "actualSize": 3530,
+   "status": "ok"
+  },
+  {
+   "path": "probe.html",
+   "size": 2782,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x88d920cdc82abdb03bcd85120b765e8c6b66497dc7365a2d6fa8ec410a36b9b8",
+   "updatedAt": 1795680272,
+   "chunks": 1,
+   "actualSha": "0x88d920cdc82abdb03bcd85120b765e8c6b66497dc7365a2d6fa8ec410a36b9b8",
+   "actualSize": 2782,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "LoteGate",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x0756da94fea18aeff7c2d9ccd61783436c31ff6b7dbe47fff72427499957eedd"
+  }
+ ]
+}

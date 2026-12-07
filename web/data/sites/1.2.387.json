@@ -1,0 +1,83 @@
+{
+ "name": "1.2.387.tape",
+ "short": "1.2.387",
+ "label": "#1@2.387",
+ "cpu": 387,
+ "id": 1,
+ "processor": "0x192e074521a6ef0da110e08a9d78561d1b2c7f55",
+ "container": "0x1b07ea43d65ff914d33106325c4aa4cb704ca7d4",
+ "holder": "0x6558cde548a1b406ae9b8bdffeb1ffcbacf0d5d5",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 3,
+ "bytes": 626370,
+ "lastUpdated": 1792763596,
+ "firstUploaded": 1792686500,
+ "hasIndex": true,
+ "title": "Cargo",
+ "description": "",
+ "lang": "en",
+ "services": [],
+ "pure": false,
+ "external": [
+  "fonts.googleapis.com"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 3,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xca2c8f37a954f8daa9678d2c51821f6989f40cc675f686a7bc6e1b3b568aa1f4",
+ "gateway": "https://1-2-387.tapekit.org/",
+ "host": "1-2-387",
+ "fileList": [
+  {
+   "path": "cargo-addresses.json",
+   "size": 408,
+   "type": "application/json",
+   "sha": "0x840afaba0ce9f452c01181fed2d9c4d75cbdeafbd27f32a5fdb43392d8bfaf6e",
+   "updatedAt": 1792686500,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "ethers.umd.min.js",
+   "size": 505826,
+   "type": "text/javascript",
+   "sha": "0xfd66c04651929c6a37806a37e8217e6b6aac07c7e816ad478f52690b7429bc61",
+   "updatedAt": 1792686607,
+   "chunks": 22,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 120136,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x9fa1f88e0907373f01ac7030c8293965cccd43232e509549a79876fa2692847f",
+   "updatedAt": 1792763596,
+   "chunks": 6,
+   "actualSha": "0x9fa1f88e0907373f01ac7030c8293965cccd43232e509549a79876fa2692847f",
+   "actualSize": 120136,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Cargo S1",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xca2c8f37a954f8daa9678d2c51821f6989f40cc675f686a7bc6e1b3b568aa1f4"
+  }
+ ]
+}

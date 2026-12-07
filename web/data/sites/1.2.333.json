@@ -1,0 +1,101 @@
+{
+ "name": "1.2.333.tape",
+ "short": "1.2.333",
+ "label": "#1@2.333",
+ "cpu": 333,
+ "id": 1,
+ "processor": "0xe2a6c6393b5a8b99cb481035eb8e244c66641cd7",
+ "container": "0xcfc8381f969df389310d82f59762b12f16b29932",
+ "holder": "0x937a5d2985a94f900e5ab00eaebaf5271d98d743",
+ "active": false,
+ "paidVia": null,
+ "fallback": "",
+ "files": 5,
+ "bytes": 26102,
+ "lastUpdated": 1795842536,
+ "firstUploaded": 1792166372,
+ "hasIndex": true,
+ "title": "TapeDeck 配置",
+ "description": "",
+ "lang": "zh",
+ "services": [
+  "taperelay"
+ ],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 5,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x31be2beef968ad979af7396b6ddcbb86a9d7c2a577ca27f142305cda691ed375",
+ "gateway": "https://1-2-333.tapekit.org/",
+ "host": "1-2-333",
+ "fileList": [
+  {
+   "path": "_tapedeck/sealed/8a27eb4f2461c053e3850476e90fef19.bin",
+   "size": 128,
+   "type": "application/octet-stream",
+   "sha": "0x620bf0004499e346b8f5a3411ce89264a9b740006da8e0af427a16a417089d11",
+   "updatedAt": 1792166372,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 11503,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xfd205bc6ba36738acdcf588558ca0c9e94dca6bff0112d915ca7467737dde4a8",
+   "updatedAt": 1794304652,
+   "chunks": 1,
+   "actualSha": "0xfd205bc6ba36738acdcf588558ca0c9e94dca6bff0112d915ca7467737dde4a8",
+   "actualSize": 11503,
+   "status": "ok"
+  },
+  {
+   "path": "_tapedeck/avatar.jpg",
+   "size": 13058,
+   "type": "image/jpeg",
+   "sha": "0x1f2024d6f78df8d7557c59a55659df60f5f903192ed787ff448c2190681bc926",
+   "updatedAt": 1794020851,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": ".well-known/taperelay.json",
+   "size": 758,
+   "type": "application/json",
+   "sha": "0xd91113d1488930878ab5f2d8a75bb7908d0ecae1c2b9543a1d249dd5a16f7985",
+   "updatedAt": 1794994294,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "_tapedeck/taperelay/1.2.333/index.bin",
+   "size": 655,
+   "type": "application/octet-stream",
+   "sha": "0x2c39b0ac90ffdf5b0c512ee6912a3d859751244da59ad7d8868a910900ad35f7",
+   "updatedAt": 1795842536,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TapeDeck",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x31be2beef968ad979af7396b6ddcbb86a9d7c2a577ca27f142305cda691ed375"
+  }
+ ]
+}

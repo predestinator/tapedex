@@ -1,0 +1,468 @@
+{
+ "name": "1.2.300.tape",
+ "short": "1.2.300",
+ "label": "#1@2.300",
+ "cpu": 300,
+ "id": 1,
+ "processor": "0x9b826bd2984c2a041ee3b8f7168f2620fc5d3281",
+ "container": "0xd7e326a36ccbc24fdd8d8280d7f9f2fc3be47c02",
+ "holder": "0xf2d7422470a7f1c6f37ac9285a54f4254c9b7a7e",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 46,
+ "bytes": 16576594,
+ "lastUpdated": 1793262160,
+ "firstUploaded": 1792167625,
+ "hasIndex": true,
+ "title": "余烬世界 | EMBERWORLD",
+ "description": "余烬世界 EMBERWORLD — 正在构建的2.5D冒险世界，探索电路协作与EmberWorld Pass。",
+ "lang": "zh",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 46,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xcba38fdf813f87674dd50ed000a3312e2371d3332e3cadcb9f8bcea04aa1bab7",
+ "gateway": "https://1-2-300.tapekit.org/",
+ "host": "1-2-300",
+ "fileList": [
+  {
+   "path": "code/app.c83dacc4ae3291bec80f.js.gz.bin",
+   "size": 2495,
+   "type": "application/octet-stream",
+   "sha": "0xc83dacc4ae3291bec80f5bdc79f02aa4874e90080375d4009f4f6063625e4ca6",
+   "updatedAt": 1792167625,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "media/party.69a21b5586474cfb675e.webp",
+   "size": 360474,
+   "type": "image/webp",
+   "sha": "0x69a21b5586474cfb675efe477f3986d4ffe1e5349c3ba8ffb5c03ccc8657d72e",
+   "updatedAt": 1792168066,
+   "chunks": 16,
+   "status": "ok"
+  },
+  {
+   "path": "media/world.e069ebc12be4705a6669.webp",
+   "size": 491730,
+   "type": "image/webp",
+   "sha": "0xe069ebc12be4705a6669e43d7cc00b83d0496543780689dfa5b205576119d968",
+   "updatedAt": 1792168608,
+   "chunks": 21,
+   "status": "ok"
+  },
+  {
+   "path": "pages/home.c04f24167a13c019aff2.html.gz.bin",
+   "size": 10203,
+   "type": "application/octet-stream",
+   "sha": "0xc04f24167a13c019aff2971bb2d1f4b2b31ba89dc36f731535bb8e7ab539968a",
+   "updatedAt": 1792168640,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "pages/whitepaper.afcbf21fa5ddd2d0347d.html.gz.bin",
+   "size": 11145,
+   "type": "application/octet-stream",
+   "sha": "0xafcbf21fa5ddd2d0347d6cec99df1e3827dc945c970b491d0565a2c6621b6e71",
+   "updatedAt": 1792168661,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "runtime/loader.5a25fd6fa581abe1b837.js",
+   "size": 5485,
+   "type": "text/javascript",
+   "sha": "0x5a25fd6fa581abe1b837e2cc0c5a825ea97f17ca94d82351f8c6848d942abf68",
+   "updatedAt": 1792168681,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "styles/site.afa5ca83b4b986d0815e.css.gz.bin",
+   "size": 4900,
+   "type": "application/octet-stream",
+   "sha": "0xafa5ca83b4b986d0815ea490175f7958a0e248d0d30f65bf6588329b58297b15",
+   "updatedAt": 1792168702,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 12222,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x84ca73074ecfd4af3b0d682c23213da6df17d464a0786a7f020090d71f9c8e16",
+   "updatedAt": 1793262160,
+   "chunks": 1,
+   "actualSha": "0x84ca73074ecfd4af3b0d682c23213da6df17d464a0786a7f020090d71f9c8e16",
+   "actualSize": 12222,
+   "status": "ok"
+  },
+  {
+   "path": "code/app.ac5f5b0aae079231373c.js.gz.bin",
+   "size": 4560,
+   "type": "application/octet-stream",
+   "sha": "0xac5f5b0aae079231373c41550fd3da76a59c915a80b0838b239eccb887e0f674",
+   "updatedAt": 1792694265,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "media/brand-flame.6c6a78e1c82f2296fa05.webp",
+   "size": 44736,
+   "type": "image/webp",
+   "sha": "0x6c6a78e1c82f2296fa05f56829e3b4d11458cd92763b9f1d66f411a2c64d68f6",
+   "updatedAt": 1792694311,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "media/demo-poster.8aaccf2469b9d5837687.webp",
+   "size": 45372,
+   "type": "image/webp",
+   "sha": "0x8aaccf2469b9d58376873865c31a680edcc98612769d8cb17436135e376daf91",
+   "updatedAt": 1792694363,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "media/demo-ranged.d8944c92b8b1ab79a1b8.mp4",
+   "size": 391166,
+   "type": "video/mp4",
+   "sha": "0xd8944c92b8b1ab79a1b83720338ec4649881427fd2b239e8b4855725c98d6b60",
+   "updatedAt": 1792694761,
+   "chunks": 17,
+   "status": "ok"
+  },
+  {
+   "path": "media/demo-rush.050ddeada5143179febd.mp4",
+   "size": 666911,
+   "type": "video/mp4",
+   "sha": "0x050ddeada5143179febd05f8f640471e25e21e99d65fc1837c69db8c33909bbe",
+   "updatedAt": 1792695404,
+   "chunks": 28,
+   "status": "ok"
+  },
+  {
+   "path": "media/hero-motion.e820ce3a936a2ae97a18.mp4",
+   "size": 3877762,
+   "type": "video/mp4",
+   "sha": "0xe820ce3a936a2ae97a18429e8ab0486927630c60430efd75a852211d02419288",
+   "updatedAt": 1792699343,
+   "chunks": 162,
+   "status": "ok"
+  },
+  {
+   "path": "media/hero-wide.9e151aa7173ce0405436.webp",
+   "size": 379828,
+   "type": "image/webp",
+   "sha": "0x9e151aa7173ce040543670245ee9927af643bfeddcf6dbb457afd3de0cf4a2b1",
+   "updatedAt": 1792699758,
+   "chunks": 16,
+   "status": "ok"
+  },
+  {
+   "path": "media/pass-cutout.4505efdb2020f2560154.webp",
+   "size": 466572,
+   "type": "image/webp",
+   "sha": "0x4505efdb2020f2560154e8b7efab4b221c825092a90e720a26bc83c461b1342c",
+   "updatedAt": 1792700240,
+   "chunks": 20,
+   "status": "ok"
+  },
+  {
+   "path": "media/wordmark-metal.ae222661678080af99b2.webp",
+   "size": 1072538,
+   "type": "image/webp",
+   "sha": "0xae222661678080af99b23d24001a94d0a543d2261fb7dc7de7b5136dbc6b7f06",
+   "updatedAt": 1792701310,
+   "chunks": 45,
+   "status": "ok"
+  },
+  {
+   "path": "media/world-demo-cover.687529c54895e176690d.webp",
+   "size": 99336,
+   "type": "image/webp",
+   "sha": "0x687529c54895e176690d69cad025c62fddb4d32b08574ad7f9bc49d7317844ab",
+   "updatedAt": 1792701447,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "path": "media/world-music.c61d0a756aeae8bdaf35.mp3",
+   "size": 960812,
+   "type": "audio/mpeg",
+   "sha": "0xc61d0a756aeae8bdaf357958ba4690bbaccaddefe0a34a14971a65369910b0ad",
+   "updatedAt": 1792702434,
+   "chunks": 41,
+   "status": "ok"
+  },
+  {
+   "path": "pages/home.18b12b5eb85888348c2e.html.gz.bin",
+   "size": 10593,
+   "type": "application/octet-stream",
+   "sha": "0x18b12b5eb85888348c2e424722c598ec28b99bfc9ac2793c390a7ac1d6f252ff",
+   "updatedAt": 1792702463,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "runtime/loader.ce66f528f6efa5387e37.js",
+   "size": 6672,
+   "type": "text/javascript",
+   "sha": "0xce66f528f6efa5387e376703f1f3464d7239a6b325cc1932caab7153448ba6ee",
+   "updatedAt": 1792702485,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "styles/site.3746e7c3391ea67721a8.css.gz.bin",
+   "size": 13751,
+   "type": "application/octet-stream",
+   "sha": "0x3746e7c3391ea67721a8396e88d3d81f724af3a0e2bd7adc04d9d2e886cec0a3",
+   "updatedAt": 1792702507,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/app.6143b85207df5fda0f8f.js.gz.bin",
+   "size": 5125,
+   "type": "application/octet-stream",
+   "sha": "0x6143b85207df5fda0f8f3dab6e07631376435c43413c6e4ea1095762eaa16792",
+   "updatedAt": 1792725893,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "pages/home.63951eb0cf3b1d036af8.html.gz.bin",
+   "size": 10793,
+   "type": "application/octet-stream",
+   "sha": "0x63951eb0cf3b1d036af8b62e6d47d3a7b9bc8e53953c6514dbf92a19d704795e",
+   "updatedAt": 1792725922,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "styles/site.f07647de8e7bede20a76.css.gz.bin",
+   "size": 14151,
+   "type": "application/octet-stream",
+   "sha": "0xf07647de8e7bede20a76629bcc83057bd377dc347b6c5a5177313291243bdac3",
+   "updatedAt": 1792725945,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "artwork/1d61c6d847ea203568bc819c628ec9b16db3a8e08ee7f1f557355640fecd5b04.png",
+   "size": 873205,
+   "type": "image/png",
+   "sha": "0x1d61c6d847ea203568bc819c628ec9b16db3a8e08ee7f1f557355640fecd5b04",
+   "updatedAt": 1792819919,
+   "chunks": 37,
+   "status": "ok"
+  },
+  {
+   "path": "code/pass.ab69e5095ade5fe39da8.js.gz.bin",
+   "size": 45738,
+   "type": "application/octet-stream",
+   "sha": "0xab69e5095ade5fe39da8a630f005928e42b75eb4c9e132b21685e475e624a88d",
+   "updatedAt": 1792819974,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "runtime/loader.038576108688ffc27121.js",
+   "size": 6969,
+   "type": "text/javascript",
+   "sha": "0x038576108688ffc27121fca7665f833ac08489f336cbd707207e90d1aeaee3ae",
+   "updatedAt": 1792819999,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "styles/site.82668df0ad025a7446f0.css.gz.bin",
+   "size": 14689,
+   "type": "application/octet-stream",
+   "sha": "0x82668df0ad025a7446f021550b899e647c7d2a9dd2fb218fe7dd9ef70b40459b",
+   "updatedAt": 1792820021,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/pass.29de6a3084436e1ff448.js.gz.bin",
+   "size": 46154,
+   "type": "application/octet-stream",
+   "sha": "0x29de6a3084436e1ff448977404006c2a2fa1af5b2cd659d353a1d4e35b4f59bf",
+   "updatedAt": 1792828054,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "code/app.bdcd523ced6912f92dc7.js.gz.bin",
+   "size": 4305,
+   "type": "application/octet-stream",
+   "sha": "0xbdcd523ced6912f92dc75accdc54f2e4d38b75057fe13d476347ab203fd626f5",
+   "updatedAt": 1792829400,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/pass.d410f1cf86d2d6548b66.js.gz.bin",
+   "size": 46190,
+   "type": "application/octet-stream",
+   "sha": "0xd410f1cf86d2d6548b666bca71a0ae9c87597e96d99ebf146263e525579258d6",
+   "updatedAt": 1792829449,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "pages/home.31c5b8603d8f1e61a0a6.html.gz.bin",
+   "size": 10752,
+   "type": "application/octet-stream",
+   "sha": "0x31c5b8603d8f1e61a0a6bc4d041e09b905472656525556627285f15fb7902dcc",
+   "updatedAt": 1792829470,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "styles/site.f63c38c372eb84ab2e2f.css.gz.bin",
+   "size": 14752,
+   "type": "application/octet-stream",
+   "sha": "0xf63c38c372eb84ab2e2f4be19db86556e7af7c3b96430102242ed7b9d126edc2",
+   "updatedAt": 1792829495,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "code/app.350552768bc9af1704fc.js.gz.bin",
+   "size": 4571,
+   "type": "application/octet-stream",
+   "sha": "0x350552768bc9af1704fcfdeda0d36aedc1fcd94f1add1fef5bfe919dba59c25d",
+   "updatedAt": 1793250033,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "media/brand-lockup.f1e3105053ab71021954.webp",
+   "size": 73736,
+   "type": "image/webp",
+   "sha": "0xf1e3105053ab71021954fae682fb6407cbec092d0744f1eeba8dbd1496dbac42",
+   "updatedAt": 1793250154,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "media/hero-chapter-1.e2d67e0fd5ff7c3af601.mp4",
+   "size": 1380180,
+   "type": "video/mp4",
+   "sha": "0xe2d67e0fd5ff7c3af60178c2238f491d97b489e8b1b802594a88d8fae23c0da0",
+   "updatedAt": 1793252010,
+   "chunks": 58,
+   "status": "ok"
+  },
+  {
+   "path": "media/hero-chapter-2.571c01e330b960d3e463.mp4",
+   "size": 1272512,
+   "type": "video/mp4",
+   "sha": "0x571c01e330b960d3e463e6771cbe40488a13412692d2ca945303017f6f66a5c4",
+   "updatedAt": 1793253850,
+   "chunks": 54,
+   "status": "ok"
+  },
+  {
+   "path": "media/hero-chapter-3.14c4388b99d9e67b3242.mp4",
+   "size": 1682156,
+   "type": "video/mp4",
+   "sha": "0x14c4388b99d9e67b3242cb5b26f48b41b201f187bc15ef674cb10bd0d5af618d",
+   "updatedAt": 1793256279,
+   "chunks": 71,
+   "status": "ok"
+  },
+  {
+   "path": "media/hero-chapter-4.1cba2e72bd769edc2b5d.mp4",
+   "size": 1585023,
+   "type": "video/mp4",
+   "sha": "0x1cba2e72bd769edc2b5d4f9cd0091de98ec4628e1fc4667d5285ba820e03e137",
+   "updatedAt": 1793258707,
+   "chunks": 67,
+   "status": "ok"
+  },
+  {
+   "path": "media/hero-gameplay.d3879bd2ca6b96ad93ff.webp",
+   "size": 50432,
+   "type": "image/webp",
+   "sha": "0xd3879bd2ca6b96ad93ffdac94eeec7e4535fbbda0f109c33fb61a696399403df",
+   "updatedAt": 1793258829,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "media/wordmark-metal.2c9f9dc0560bbbb0a2e5.webp",
+   "size": 444326,
+   "type": "image/webp",
+   "sha": "0x2c9f9dc0560bbbb0a2e5e7e7cc1695d0518173d5ba36c95b4f2bee6c32f9ba6a",
+   "updatedAt": 1793259425,
+   "chunks": 19,
+   "status": "ok"
+  },
+  {
+   "path": "pages/home.1b91a265f0690d2a16f9.html.gz.bin",
+   "size": 10684,
+   "type": "application/octet-stream",
+   "sha": "0x1b91a265f0690d2a16f94818e119caff8cc3974c7474797b131979453a18674c",
+   "updatedAt": 1793259463,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "styles/site.c6d08567c6edccb1baf6.css.gz.bin",
+   "size": 14948,
+   "type": "application/octet-stream",
+   "sha": "0xc6d08567c6edccb1baf6a41a6d0b8dd9dce8e731b6ac94efaceca121c19bcd40",
+   "updatedAt": 1793259493,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "pages/home.5be5b39b7b8b88c43808.html.gz.bin",
+   "size": 10725,
+   "type": "application/octet-stream",
+   "sha": "0x5be5b39b7b8b88c43808caeb820dcac0eadcbb3a55c3adadf10102e69375e371",
+   "updatedAt": 1793262021,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "styles/site.d0a932cfa94d1c7b4fca.css.gz.bin",
+   "size": 15215,
+   "type": "application/octet-stream",
+   "sha": "0xd0a932cfa94d1c7b4fcadf4fbf9ab15fd697565cd373ab7e8ce25f78c9c2274b",
+   "updatedAt": 1793262046,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TapeOutScan",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xcba38fdf813f87674dd50ed000a3312e2371d3332e3cadcb9f8bcea04aa1bab7"
+  }
+ ]
+}

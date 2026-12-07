@@ -1,0 +1,137 @@
+{
+ "name": "1.2.168.tape",
+ "short": "1.2.168",
+ "label": "#1@2.168",
+ "cpu": 168,
+ "id": 1,
+ "processor": "0x0b4a0ba288b4d2a87fc07db5f4c929f87dfda282",
+ "container": "0xf053f07efcc2ade76d35dfbb6ed7c0f8eb976d35",
+ "holder": "0x27dc23ef4b354122ac352182fccb292327748630",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 9,
+ "bytes": 821652,
+ "lastUpdated": 1795016826,
+ "firstUploaded": 1791094916,
+ "hasIndex": true,
+ "title": "",
+ "description": "",
+ "lang": "",
+ "services": [
+  "taperelay"
+ ],
+ "pure": null,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 9,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x323039673366092756dde111133f24d56063fcab62a8539deab34b93611a225f",
+ "gateway": "https://1-2-168.tapekit.org/",
+ "host": "1-2-168",
+ "fileList": [
+  {
+   "path": "vendor/tapesend.bundle.mjs",
+   "size": 162627,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xab49c91863b9c197813ec772cda874ad49005a57504b659025bd65a540d93f9f",
+   "updatedAt": 1791094916,
+   "chunks": 7,
+   "status": "ok"
+  },
+  {
+   "path": "tools/judge-key-crypto.mjs",
+   "size": 2029,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xffe4d01c3f9c2004a38c46bb6ea3a424fe255eb19ff2fd9519330b0749fbd983",
+   "updatedAt": 1791094931,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tools/judge-api.mjs",
+   "size": 2492,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xce196e58c9c587ea388966659b459cbda6e861da5a63b73afcd9f01ad3331492",
+   "updatedAt": 1791128025,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "app/protocol/scv1-ref.mjs",
+   "size": 1740,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x648ee142b7504a4ee8c980d243755421c7912bb538fa7a2434b129b4dbc5a968",
+   "updatedAt": 1791094968,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "app/protocol/scv1-reveal.mjs",
+   "size": 891,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa261493de7635a0b75b17ca4b70349781a5640ceca6e5fa7c0a3cdc44dfd5f6d",
+   "updatedAt": 1791094979,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "judge-worker/src/protocol.mjs",
+   "size": 3078,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa12266dbbbe6be0ca717cd20cbc4d5a6779cedf70bb54805cac771f0eb83710d",
+   "updatedAt": 1791118065,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 644104,
+   "type": "text/html",
+   "sha": "0x2b26c3f5cea76a4c6e64b12dbdf004052b46c284bdb8c3b73c95cd33d6c06aab",
+   "updatedAt": 1795016826,
+   "chunks": 27,
+   "actualSha": "0x2b26c3f5cea76a4c6e64b12dbdf004052b46c284bdb8c3b73c95cd33d6c06aab",
+   "actualSize": 644104,
+   "status": "ok"
+  },
+  {
+   "path": "app/scoring/rules.mjs",
+   "size": 4105,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x0e9a1d06c106cae8f044f12e44423d90fbc2395340b3cda12ac43dec47c7f47c",
+   "updatedAt": 1791128094,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": ".well-known/taperelay.json",
+   "size": 586,
+   "type": "application/json",
+   "sha": "0x40f5e13aad484ec2d3a51e9baeb63f5c6c319e59169faf0a2ccfb065eea44635",
+   "updatedAt": 1794993511,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "小孩哥",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x323039673366092756dde111133f24d56063fcab62a8539deab34b93611a225f"
+  }
+ ]
+}

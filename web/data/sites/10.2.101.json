@@ -1,0 +1,501 @@
+{
+ "name": "10.2.101.tape",
+ "short": "10.2.101",
+ "label": "#10@2.101",
+ "cpu": 101,
+ "id": 10,
+ "processor": "0x73153e5fd2acac604d49d6ca9fea27b750718f22",
+ "container": "0x985221c6757805a67da97b727d3d62de02fbdd79",
+ "holder": "0x8385ea7f8040636df7a112365b95c38d1880e903",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 47,
+ "bytes": 1775909,
+ "lastUpdated": 1796594803,
+ "firstUploaded": 1796367700,
+ "hasIndex": true,
+ "title": "DeWEB Launchpad: free websites on X Layer",
+ "description": "Put your website on the blockchain for free. One shared building on X Layer, one room per wallet, and a public rule anyone can check.",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 47,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x9e586e7073f7b87f0c4a09d68abe0aef4c8220ce0d13c8ddfe819cee1ca727e0",
+ "gateway": "https://10-2-101.tapekit.org/",
+ "host": "10-2-101",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 22730,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xeebf7dfd51013ce7f0114794d1ea0f9c2c584a00384b347d4d9a48ab07a8d649",
+   "updatedAt": 1796464465,
+   "chunks": 1,
+   "actualSha": "0xeebf7dfd51013ce7f0114794d1ea0f9c2c584a00384b347d4d9a48ab07a8d649",
+   "actualSize": 22730,
+   "status": "ok"
+  },
+  {
+   "path": "hello/index.html",
+   "size": 698,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x3914a4af13c6dc1bc421477e2fd35a5d5f5a066ae4db8b753b7dbaff41472bd3",
+   "updatedAt": 1796367700,
+   "chunks": 1,
+   "actualSha": "0x3914a4af13c6dc1bc421477e2fd35a5d5f5a066ae4db8b753b7dbaff41472bd3",
+   "actualSize": 698,
+   "status": "ok"
+  },
+  {
+   "path": "freshdiet/index.html",
+   "size": 698,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x3914a4af13c6dc1bc421477e2fd35a5d5f5a066ae4db8b753b7dbaff41472bd3",
+   "updatedAt": 1796370600,
+   "chunks": 1,
+   "actualSha": "0x3914a4af13c6dc1bc421477e2fd35a5d5f5a066ae4db8b753b7dbaff41472bd3",
+   "actualSize": 698,
+   "status": "ok"
+  },
+  {
+   "path": "launchpad/app.js",
+   "size": 114631,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x531d9d1f3bc3a8da9d5d2504b9381497be43e2884ba770010fba3ee628958f0f",
+   "updatedAt": 1796540896,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "path": "launchpad/index.html",
+   "size": 5679,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xcd75603ba57d3e8cdfa61b7208623274c1c36781f5cf32afad22a07ee1794054",
+   "updatedAt": 1796540914,
+   "chunks": 1,
+   "actualSha": "0xcd75603ba57d3e8cdfa61b7208623274c1c36781f5cf32afad22a07ee1794054",
+   "actualSize": 5679,
+   "status": "ok"
+  },
+  {
+   "path": "launchpad/style.css",
+   "size": 11855,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x2ee7a0fed550ef57a629f66c666f5b4acb19e913df98be525d38142f16c780aa",
+   "updatedAt": 1796540920,
+   "chunks": 1,
+   "actualSha": "0x2ee7a0fed550ef57a629f66c666f5b4acb19e913df98be525d38142f16c780aa",
+   "actualSize": 11855,
+   "status": "ok"
+  },
+  {
+   "path": "launchpad/home.js",
+   "size": 72354,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x6881b1ec14cd5d61fa2e172cc4151cc9af55326ea56bcba5e0f8900d24330611",
+   "updatedAt": 1796540911,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "launchpad/logo.svg",
+   "size": 8269,
+   "type": "image/svg+xml",
+   "sha": "0x4578c63544107b4ba26eb6a3c903bbf7a13b6f196b5b0ac7db01e4455f8d3797",
+   "updatedAt": 1796540917,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "pro-gallery/index.html",
+   "size": 2534,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xe72e035bca19fda078a69dd35c6da06c64d8279592e8ccf7560b38c026e42b5d",
+   "updatedAt": 1796540329,
+   "chunks": 1,
+   "actualSha": "0xe72e035bca19fda078a69dd35c6da06c64d8279592e8ccf7560b38c026e42b5d",
+   "actualSize": 2534,
+   "status": "ok"
+  },
+  {
+   "path": "pro-gallery/style.css",
+   "size": 1106,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xee00ed8644e6c16fdeb9ad5ede3700c8fb82a02d34e93d07645edc3d607c8aa5",
+   "updatedAt": 1796540331,
+   "chunks": 1,
+   "actualSha": "0xee00ed8644e6c16fdeb9ad5ede3700c8fb82a02d34e93d07645edc3d607c8aa5",
+   "actualSize": 1106,
+   "status": "ok"
+  },
+  {
+   "path": "pro-gallery/img/04-tide.jpg",
+   "size": 93191,
+   "type": "image/jpeg",
+   "sha": "0x528cfbcd93ffcf487f4c13a72dfe8909bef2aa2b9eb8a5530c76e514922ba3ec",
+   "updatedAt": 1796540345,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "pro-gallery/img/03-bloom.jpg",
+   "size": 94413,
+   "type": "image/jpeg",
+   "sha": "0xf36b0e10fd97af07e8090565ddb5ef89e6ba311c37c94abdb016baa47c5d4833",
+   "updatedAt": 1796540356,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "pro-gallery/img/02-canopy.jpg",
+   "size": 92739,
+   "type": "image/jpeg",
+   "sha": "0xcdecdb1117cd1f4cab13006118cbc351a26d07e04bf528af7557a306c8fa5c52",
+   "updatedAt": 1796540368,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "pro-gallery/img/08-lagoon.jpg",
+   "size": 92859,
+   "type": "image/jpeg",
+   "sha": "0xfb7803f2d611d7777f020ca4272903399eb08ad3f87bfb4e57a59f67b1925d7f",
+   "updatedAt": 1796540384,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "pro-gallery/img/05-clay.jpg",
+   "size": 92568,
+   "type": "image/jpeg",
+   "sha": "0x67b6386e6e19b0c3a8c3f2eb13137d806c449ef77f1d744314c1c7eac719ff84",
+   "updatedAt": 1796540396,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "pro-gallery/img/01-dusk.jpg",
+   "size": 96873,
+   "type": "image/jpeg",
+   "sha": "0x913142fac31af6d6363b381592b31345e7f205b6ddbcc148ca8521f1f2c35e35",
+   "updatedAt": 1796540417,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "path": "pro-gallery/img/06-signal.jpg",
+   "size": 98715,
+   "type": "image/jpeg",
+   "sha": "0x3b2fe5bd90b16efccce0b717338874e53e6d6218b1517a3b9a82fea7ada502c2",
+   "updatedAt": 1796540437,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "path": "pro-gallery/img/07-ember.jpg",
+   "size": 92679,
+   "type": "image/jpeg",
+   "sha": "0xad64de23824260a25b2914ac11588f1b143f7156624c335e9b01eab5dd6a488e",
+   "updatedAt": 1796540451,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "block-stacker/game.js",
+   "size": 7504,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x5e396a32d49ca5391a9b88a070dd804489a3a29b952b38fcd9f34b2ebc45ef15",
+   "updatedAt": 1796542174,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "block-stacker/index.html",
+   "size": 1344,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x8700535e18c2fcb9dac4cc824c824f48d08ec6693bffd1ac73e196a4fec8e22d",
+   "updatedAt": 1796542177,
+   "chunks": 1,
+   "actualSha": "0x8700535e18c2fcb9dac4cc824c824f48d08ec6693bffd1ac73e196a4fec8e22d",
+   "actualSize": 1344,
+   "status": "ok"
+  },
+  {
+   "path": "block-stacker/style.css",
+   "size": 2006,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xd0ec15d3c7ff1f721175e816518c56a76780a5c4967a57244ed501f9d23c43a1",
+   "updatedAt": 1796542180,
+   "chunks": 1,
+   "actualSha": "0xd0ec15d3c7ff1f721175e816518c56a76780a5c4967a57244ed501f9d23c43a1",
+   "actualSize": 2006,
+   "status": "ok"
+  },
+  {
+   "path": "mountain/index.html",
+   "size": 2136,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xeaa2fc8e0ae93b49ef1403a7a0996155465bb6a0b7a59de446dcd3bf308ce4d6",
+   "updatedAt": 1796593513,
+   "chunks": 1,
+   "actualSha": "0xeaa2fc8e0ae93b49ef1403a7a0996155465bb6a0b7a59de446dcd3bf308ce4d6",
+   "actualSize": 2136,
+   "status": "ok"
+  },
+  {
+   "path": "mountain/script.js",
+   "size": 1055,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xce94cfccec2f689d72e36dffd1e78fb29ff3bc6734299ffbfa18351ea2dc6343",
+   "updatedAt": 1796593515,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mountain/style.css",
+   "size": 1753,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x55d486968ab99160fb66cccaaff7087fd2493c2df60094e4d863766e2342dd56",
+   "updatedAt": 1796593518,
+   "chunks": 1,
+   "actualSha": "0x55d486968ab99160fb66cccaaff7087fd2493c2df60094e4d863766e2342dd56",
+   "actualSize": 1753,
+   "status": "ok"
+  },
+  {
+   "path": "mountain/img/bg.svg",
+   "size": 960,
+   "type": "image/svg+xml",
+   "sha": "0x6adc3515822cf4e773fc8cd8e56516698fcbf24c14b1d8491606a61327947cbe",
+   "updatedAt": 1796593521,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mountain/img/mountain_left.svg",
+   "size": 471,
+   "type": "image/svg+xml",
+   "sha": "0xff88e75468894fbc0d953c4c9464954ce0792512b5ed218a0e4ca324646698d7",
+   "updatedAt": 1796593523,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mountain/img/clouds_1.svg",
+   "size": 415,
+   "type": "image/svg+xml",
+   "sha": "0xb76093ce02cd900e8824b02468ee10448ed35aa9219357f9a79d666b76d66663",
+   "updatedAt": 1796593526,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mountain/img/clouds_2.svg",
+   "size": 370,
+   "type": "image/svg+xml",
+   "sha": "0x08e0abe2c3b6752815c19801794cb6a55a8cdcdbccea5a6ce30cc296be3460ed",
+   "updatedAt": 1796593529,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mountain/img/mountain_right.svg",
+   "size": 507,
+   "type": "image/svg+xml",
+   "sha": "0x91743a3177328df01597ba8c5593a38599a7e09a7f7b1808c62051c27ca0d73b",
+   "updatedAt": 1796593533,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mountain/img/man.svg",
+   "size": 671,
+   "type": "image/svg+xml",
+   "sha": "0x39248d0ce72d3e8cc6e503897739f63591e0b4fc0f35f0dbeee2d1cdcbf1f46d",
+   "updatedAt": 1796593536,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/index.html",
+   "size": 2534,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xe72e035bca19fda078a69dd35c6da06c64d8279592e8ccf7560b38c026e42b5d",
+   "updatedAt": 1796594691,
+   "chunks": 1,
+   "actualSha": "0xe72e035bca19fda078a69dd35c6da06c64d8279592e8ccf7560b38c026e42b5d",
+   "actualSize": 2534,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/script.js",
+   "size": 1055,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xce94cfccec2f689d72e36dffd1e78fb29ff3bc6734299ffbfa18351ea2dc6343",
+   "updatedAt": 1796594380,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/style.css",
+   "size": 1106,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xee00ed8644e6c16fdeb9ad5ede3700c8fb82a02d34e93d07645edc3d607c8aa5",
+   "updatedAt": 1796594693,
+   "chunks": 1,
+   "actualSha": "0xee00ed8644e6c16fdeb9ad5ede3700c8fb82a02d34e93d07645edc3d607c8aa5",
+   "actualSize": 1106,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/img/bg.svg",
+   "size": 960,
+   "type": "image/svg+xml",
+   "sha": "0x6adc3515822cf4e773fc8cd8e56516698fcbf24c14b1d8491606a61327947cbe",
+   "updatedAt": 1796594384,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/img/mountain_left.svg",
+   "size": 471,
+   "type": "image/svg+xml",
+   "sha": "0xff88e75468894fbc0d953c4c9464954ce0792512b5ed218a0e4ca324646698d7",
+   "updatedAt": 1796594387,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/img/clouds_1.svg",
+   "size": 415,
+   "type": "image/svg+xml",
+   "sha": "0xb76093ce02cd900e8824b02468ee10448ed35aa9219357f9a79d666b76d66663",
+   "updatedAt": 1796594394,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/img/clouds_2.svg",
+   "size": 370,
+   "type": "image/svg+xml",
+   "sha": "0x08e0abe2c3b6752815c19801794cb6a55a8cdcdbccea5a6ce30cc296be3460ed",
+   "updatedAt": 1796594396,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/img/mountain_right.svg",
+   "size": 507,
+   "type": "image/svg+xml",
+   "sha": "0x91743a3177328df01597ba8c5593a38599a7e09a7f7b1808c62051c27ca0d73b",
+   "updatedAt": 1796594398,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/img/man.svg",
+   "size": 671,
+   "type": "image/svg+xml",
+   "sha": "0x39248d0ce72d3e8cc6e503897739f63591e0b4fc0f35f0dbeee2d1cdcbf1f46d",
+   "updatedAt": 1796594401,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/img/04-tide.jpg",
+   "size": 93191,
+   "type": "image/jpeg",
+   "sha": "0x528cfbcd93ffcf487f4c13a72dfe8909bef2aa2b9eb8a5530c76e514922ba3ec",
+   "updatedAt": 1796594705,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/img/03-bloom.jpg",
+   "size": 94413,
+   "type": "image/jpeg",
+   "sha": "0xf36b0e10fd97af07e8090565ddb5ef89e6ba311c37c94abdb016baa47c5d4833",
+   "updatedAt": 1796594719,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/img/02-canopy.jpg",
+   "size": 92739,
+   "type": "image/jpeg",
+   "sha": "0xcdecdb1117cd1f4cab13006118cbc351a26d07e04bf528af7557a306c8fa5c52",
+   "updatedAt": 1796594732,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/img/08-lagoon.jpg",
+   "size": 92859,
+   "type": "image/jpeg",
+   "sha": "0xfb7803f2d611d7777f020ca4272903399eb08ad3f87bfb4e57a59f67b1925d7f",
+   "updatedAt": 1796594745,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/img/05-clay.jpg",
+   "size": 92568,
+   "type": "image/jpeg",
+   "sha": "0x67b6386e6e19b0c3a8c3f2eb13137d806c449ef77f1d744314c1c7eac719ff84",
+   "updatedAt": 1796594759,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/img/01-dusk.jpg",
+   "size": 96873,
+   "type": "image/jpeg",
+   "sha": "0x913142fac31af6d6363b381592b31345e7f205b6ddbcc148ca8521f1f2c35e35",
+   "updatedAt": 1796594774,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/img/06-signal.jpg",
+   "size": 98715,
+   "type": "image/jpeg",
+   "sha": "0x3b2fe5bd90b16efccce0b717338874e53e6d6218b1517a3b9a82fea7ada502c2",
+   "updatedAt": 1796594789,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "path": "mountain-view/img/07-ember.jpg",
+   "size": 92679,
+   "type": "image/jpeg",
+   "sha": "0xad64de23824260a25b2914ac11588f1b143f7156624c335e9b01eab5dd6a488e",
+   "updatedAt": 1796594803,
+   "chunks": 4,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Genesis CPU X",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x9e586e7073f7b87f0c4a09d68abe0aef4c8220ce0d13c8ddfe819cee1ca727e0"
+  }
+ ]
+}

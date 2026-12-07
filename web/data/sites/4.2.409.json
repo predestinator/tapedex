@@ -1,0 +1,125 @@
+{
+ "name": "4.2.409.tape",
+ "short": "4.2.409",
+ "label": "#4@2.409",
+ "cpu": 409,
+ "id": 4,
+ "processor": "0x39e44dba62811e87fde122ca4d6c082568a384d0",
+ "container": "0x5d96417d287f6f10979b63b80504926de4ce92ba",
+ "holder": "0xaf96ca14db35420bf46b6ab8feb513306b7d80f6",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 7,
+ "bytes": 79011,
+ "lastUpdated": 1795194614,
+ "firstUploaded": 1795165003,
+ "hasIndex": true,
+ "title": "Hashfront",
+ "description": "",
+ "lang": "",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 7,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x539a7c1b77c813ce63f92f83e1146bc8a7c7a59e366239cde0bed1ff6e589be5",
+ "gateway": "https://4-2-409.tapekit.org/",
+ "host": "4-2-409",
+ "fileList": [
+  {
+   "path": "releases/v1/assets/index-BNGgKh-G.js",
+   "size": 36211,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x17158e62d1fcd2e85183b6ef5e50bef66e7c3698bded177451a617451db067d5",
+   "updatedAt": 1795165003,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "releases/v1/assets/index-CuJ_pYa4.css",
+   "size": 1596,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xf64399e50bf6569e0fb5ddaaa294a6504a957332cd96dbf10920fe2306f3186f",
+   "updatedAt": 1795165006,
+   "chunks": 1,
+   "actualSha": "0xf64399e50bf6569e0fb5ddaaa294a6504a957332cd96dbf10920fe2306f3186f",
+   "actualSize": 1596,
+   "status": "ok"
+  },
+  {
+   "path": "releases/v1/index.html",
+   "size": 1608,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x8290627461063fe8e6e7ea9fbbe6f6c5e4ef91e2d58efb9fee57f7f32c8531bf",
+   "updatedAt": 1795165013,
+   "chunks": 1,
+   "actualSha": "0x8290627461063fe8e6e7ea9fbbe6f6c5e4ef91e2d58efb9fee57f7f32c8531bf",
+   "actualSize": 1608,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 181,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x5ed18cb46bae120274c847ac32d6be82fdeb2932c1ec8c7eb04a4ce28f874206",
+   "updatedAt": 1795194614,
+   "chunks": 1,
+   "actualSha": "0x5ed18cb46bae120274c847ac32d6be82fdeb2932c1ec8c7eb04a4ce28f874206",
+   "actualSize": 181,
+   "status": "ok"
+  },
+  {
+   "path": "releases/v2/assets/index-CuJ_pYa4.css",
+   "size": 1596,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xf64399e50bf6569e0fb5ddaaa294a6504a957332cd96dbf10920fe2306f3186f",
+   "updatedAt": 1795194527,
+   "chunks": 1,
+   "actualSha": "0xf64399e50bf6569e0fb5ddaaa294a6504a957332cd96dbf10920fe2306f3186f",
+   "actualSize": 1596,
+   "status": "ok"
+  },
+  {
+   "path": "releases/v2/assets/index-CxvcAB4J.js",
+   "size": 36211,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xda7b091f6be084e6b0d00bcf98d86199ac5bd75abb7a6ae1b35a213371c04ee4",
+   "updatedAt": 1795194540,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "releases/v2/index.html",
+   "size": 1608,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x78c006ded8c1338d5ea300d85db1cd3e39a2620dfcfe7d13872a52a3d5319732",
+   "updatedAt": 1795194543,
+   "chunks": 1,
+   "actualSha": "0x78c006ded8c1338d5ea300d85db1cd3e39a2620dfcfe7d13872a52a3d5319732",
+   "actualSize": 1608,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TapeFun",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x539a7c1b77c813ce63f92f83e1146bc8a7c7a59e366239cde0bed1ff6e589be5"
+  }
+ ]
+}

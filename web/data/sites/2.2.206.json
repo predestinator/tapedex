@@ -1,0 +1,315 @@
+{
+ "name": "2.2.206.tape",
+ "short": "2.2.206",
+ "label": "#2@2.206",
+ "cpu": 206,
+ "id": 2,
+ "processor": "0xb00f10bb4b2f32c561bf90e205e543d0a2395971",
+ "container": "0x0a9b3c5b9266da4c4e1e363ba14925328cbcd36e",
+ "holder": "0xb98caf9b4cebb4b6a3609a1672eaf28d9baeed79",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 26,
+ "bytes": 456851,
+ "lastUpdated": 1794479695,
+ "firstUploaded": 1791817586,
+ "hasIndex": true,
+ "title": "Precision Metal Components00000 | NORTHSTAR INDUSTRIAL",
+ "description": "Northstar Industrial Components Co., Ltd. supplies Precision Metal Components00000, Industrial Equipment Parts, Custom OEM Solutions from Dongying, China. Conta",
+ "lang": "en",
+ "services": [],
+ "pure": false,
+ "external": [
+  "images.unsplash.com",
+  "wa.me",
+  "www.googletagmanager.com",
+  "www.youtube.com"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 26,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x96d8fa4ed97f2ae600572dea94fefbcd5307dc5b6bbb6a22ee2f8a551ff2adaf",
+ "gateway": "https://2-2-206.tapekit.org/",
+ "host": "2-2-206",
+ "fileList": [
+  {
+   "path": "style.css",
+   "size": 15964,
+   "type": "text/css",
+   "sha": "0x3edca0b152b07dc560799f67e20d59c13f5907cbf4952152f6098d2f1f021afe",
+   "updatedAt": 1791817586,
+   "chunks": 1,
+   "actualSha": "0x3edca0b152b07dc560799f67e20d59c13f5907cbf4952152f6098d2f1f021afe",
+   "actualSize": 15964,
+   "status": "ok"
+  },
+  {
+   "path": "app.js",
+   "size": 49295,
+   "type": "text/javascript",
+   "sha": "0x807f11465898d7b8c5d6b2e584e88ac4f5c6420044f9d4fd027727db06eb53d4",
+   "updatedAt": 1791817598,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 19894,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x512772c1ebef3c88f0611120a0847154631760ce1dcbb377c5e84c54afb7d948",
+   "updatedAt": 1794479695,
+   "chunks": 1,
+   "actualSha": "0x512772c1ebef3c88f0611120a0847154631760ce1dcbb377c5e84c54afb7d948",
+   "actualSize": 19894,
+   "status": "ok"
+  },
+  {
+   "path": "FEATURES_V1.5.1.txt",
+   "size": 156,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0xdb2b0c0e2300657db235487f0c12d9f518eb797ad7538c4d9d9665a32385eac6",
+   "updatedAt": 1792135402,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "README_V1.5.1.txt",
+   "size": 1264,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0x6e92ffe2f68a37fe2112a3ed864660f15ac9b65568310b45033fd0b4de8a1571",
+   "updatedAt": 1792135408,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "tapeout_deweb_builder_v1_5_1.html",
+   "size": 105258,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xbedc46972763cbd08037904c5e4296fc989278a744e927caef5b26dd692fb75f",
+   "updatedAt": 1792135446,
+   "chunks": 5,
+   "actualSha": "0xbedc46972763cbd08037904c5e4296fc989278a744e927caef5b26dd692fb75f",
+   "actualSize": 105258,
+   "status": "ok"
+  },
+  {
+   "path": "ai-knowledge.txt",
+   "size": 71,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0x22f892038a19e9ac27daf7b11a4f0fb86858ac96fd75af8a49aea429dee62257",
+   "updatedAt": 1794479457,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "llms.txt",
+   "size": 1394,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0x170098096b725061709ba4503f76a373008b7e9a89854922d91eba309195a960",
+   "updatedAt": 1794479464,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "README.txt",
+   "size": 1316,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0x649fb32bbb105d1245444775bb904dcfd71d2b8f58c68cb307a05da2659bb3f2",
+   "updatedAt": 1794479475,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "resource-manifest.txt",
+   "size": 416,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0x1a0ca19c1c124272c8fd63b6fdeea379cec97b72b86117adf55c1b01e65a3465",
+   "updatedAt": 1794479483,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "robots.txt",
+   "size": 286,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0x038829e8b8b8680cb154fcacfeb26635be7477a3df6caad643b4657443859a00",
+   "updatedAt": 1794479489,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "sitemap.xml",
+   "size": 247,
+   "type": "application/xml",
+   "sha": "0x39436cc74952653044ef3d938c83854ce25b41d38158ccd7b17b8c43dd12fd52",
+   "updatedAt": 1794479496,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/image-1.webp",
+   "size": 5238,
+   "type": "image/webp",
+   "sha": "0xc6dd55c60d588c9fe4210924959ec16f3db7745a315083546eff7e710a11cbfb",
+   "updatedAt": 1794479503,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/image-2.webp",
+   "size": 15374,
+   "type": "image/webp",
+   "sha": "0xd20a6c09b10f387df14c1412244ffeeeeff7faaf6219d66d7cb2619f257dd4dd",
+   "updatedAt": 1794479512,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/image-3.webp",
+   "size": 6586,
+   "type": "image/webp",
+   "sha": "0xd4e90e9fefa8f58c53e7d5d35feafe99202ea3faf67152ee0bd50948e512c7c7",
+   "updatedAt": 1794479522,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/image-4.webp",
+   "size": 101046,
+   "type": "image/webp",
+   "sha": "0x52126ec6e271eda9f5c577285a31854131641f8cd75b7403c701251adbcb853e",
+   "updatedAt": 1794479570,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "path": "assets/image-5.webp",
+   "size": 16722,
+   "type": "image/webp",
+   "sha": "0x38f1be9853566e03f3777250546ca8ae00064fda32a9fcfd722262475296a343",
+   "updatedAt": 1794479583,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "404.html",
+   "size": 11331,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x29f28591fc682c3ecb7fa680905b9665e580170863116fb291b90c170fdf7ee2",
+   "updatedAt": 1794479594,
+   "chunks": 1,
+   "actualSha": "0x29f28591fc682c3ecb7fa680905b9665e580170863116fb291b90c170fdf7ee2",
+   "actualSize": 11331,
+   "status": "ok"
+  },
+  {
+   "path": "about.html",
+   "size": 12492,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x64916c88d6c84bdd7775df5c8796f5123e91cfce534ac1b400cf630ace0fd435",
+   "updatedAt": 1794479605,
+   "chunks": 1,
+   "actualSha": "0x64916c88d6c84bdd7775df5c8796f5123e91cfce534ac1b400cf630ace0fd435",
+   "actualSize": 12492,
+   "status": "ok"
+  },
+  {
+   "path": "contact.html",
+   "size": 13119,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x813566baf132c0c26ed808c3c811d168856b6469371cccad4c21ebf9fbf598fd",
+   "updatedAt": 1794479621,
+   "chunks": 1,
+   "actualSha": "0x813566baf132c0c26ed808c3c811d168856b6469371cccad4c21ebf9fbf598fd",
+   "actualSize": 13119,
+   "status": "ok"
+  },
+  {
+   "path": "custom-oem-solutions-3.html",
+   "size": 14314,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xbacc08eb0dbae5b30b361d453745b98325a4fc265087f6cfc289027a5a377223",
+   "updatedAt": 1794479631,
+   "chunks": 1,
+   "actualSha": "0xbacc08eb0dbae5b30b361d453745b98325a4fc265087f6cfc289027a5a377223",
+   "actualSize": 14314,
+   "status": "ok"
+  },
+  {
+   "path": "faq.html",
+   "size": 11841,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x518795749dec35602ff507901480974fcb32202d58d064af8c4951d2d5bf2c22",
+   "updatedAt": 1794479645,
+   "chunks": 1,
+   "actualSha": "0x518795749dec35602ff507901480974fcb32202d58d064af8c4951d2d5bf2c22",
+   "actualSize": 11841,
+   "status": "ok"
+  },
+  {
+   "path": "industrial-equipment-parts-2.html",
+   "size": 14299,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x0282cf3c6ab9efddc9cf031845b30af908a813685bb3ba159a7973ce0cbb9302",
+   "updatedAt": 1794479657,
+   "chunks": 1,
+   "actualSha": "0x0282cf3c6ab9efddc9cf031845b30af908a813685bb3ba159a7973ce0cbb9302",
+   "actualSize": 14299,
+   "status": "ok"
+  },
+  {
+   "path": "precision-metal-components00000-1.html",
+   "size": 14176,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xc0d0a056dd5f42e4e533929549f8697dd029ca990d7b0a83b8cfabf12ddccc90",
+   "updatedAt": 1794479665,
+   "chunks": 1,
+   "actualSha": "0xc0d0a056dd5f42e4e533929549f8697dd029ca990d7b0a83b8cfabf12ddccc90",
+   "actualSize": 14176,
+   "status": "ok"
+  },
+  {
+   "path": "privacy.html",
+   "size": 12015,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x08d3f029c16abdfca3485bbf5c1c8ec0d4c32833f1fa34b52304a0d45dc1be73",
+   "updatedAt": 1794479672,
+   "chunks": 1,
+   "actualSha": "0x08d3f029c16abdfca3485bbf5c1c8ec0d4c32833f1fa34b52304a0d45dc1be73",
+   "actualSize": 12015,
+   "status": "ok"
+  },
+  {
+   "path": "products.html",
+   "size": 12737,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xc83f77c38fcdd7c6c95aaf8b776976880eb04a1f8ebc4ffa6d73e3b8350ff9fb",
+   "updatedAt": 1794479682,
+   "chunks": 1,
+   "actualSha": "0xc83f77c38fcdd7c6c95aaf8b776976880eb04a1f8ebc4ffa6d73e3b8350ff9fb",
+   "actualSize": 12737,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "OKspace",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x96d8fa4ed97f2ae600572dea94fefbcd5307dc5b6bbb6a22ee2f8a551ff2adaf"
+  }
+ ]
+}

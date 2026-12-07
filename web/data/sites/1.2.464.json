@@ -1,0 +1,207 @@
+{
+ "name": "1.2.464.tape",
+ "short": "1.2.464",
+ "label": "#1@2.464",
+ "cpu": 464,
+ "id": 1,
+ "processor": "0xc24719a7f476898a72080b03ab77ff609114f8b5",
+ "container": "0xda22b49723c93f997c808ea83ecf7f96c7191f27",
+ "holder": "0x3707945131b67ce4a8258526c6a550d2a57a0f6b",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 17,
+ "bytes": 2798689,
+ "lastUpdated": 1796266528,
+ "firstUploaded": 1796266354,
+ "hasIndex": true,
+ "title": "HATCHIP",
+ "description": "Hatch a chip. Raise a life. Rules nobody can rewrite. — a gacha + virtual pet whose odds and growth rules are TapeOut circuits on X Layer.",
+ "lang": "ja",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 17,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xd409191c7bd68abcde1045ba6d9b1714c6c075d15f1d5e929ecd24d685b299f8",
+ "gateway": "https://1-2-464.tapekit.org/",
+ "host": "1-2-464",
+ "fileList": [
+  {
+   "path": "assets/brand/app_icon.png",
+   "size": 649,
+   "type": "image/png",
+   "sha": "0x8ac735e9cd2da9f64eda38f13db78fbdd559953639f76d14cc7be006f772540b",
+   "updatedAt": 1796266354,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/brand/og_image.png",
+   "size": 11568,
+   "type": "image/png",
+   "sha": "0xd88c3a5e455b1d51b38195b57130aaf11ea0ea98cb884488b1923b97a27131ab",
+   "updatedAt": 1796266355,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ccip-iTGaANDL.js",
+   "size": 4491,
+   "type": "text/javascript",
+   "sha": "0xe3ce27ac96fd66d707dac14c2208ec2a9e1bb2ac0f8ef2786bfcb1a965f92fa8",
+   "updatedAt": 1796266356,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-eBbleynu.js",
+   "size": 507469,
+   "type": "text/javascript",
+   "sha": "0xdf70de87419233c604df8a44d6b9ed0ed09e0f383ecb2b0886244d95fb83a630",
+   "updatedAt": 1796266384,
+   "chunks": 22,
+   "status": "ok"
+  },
+  {
+   "path": "assets/manifest.json",
+   "size": 21355,
+   "type": "application/json",
+   "sha": "0x3fc323b508bf56b233ada7e02fd895b2889d34730fb513caccbd1493239349ac",
+   "updatedAt": 1796266386,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/scenes-CYqmwa4j.js",
+   "size": 89318,
+   "type": "text/javascript",
+   "sha": "0x0d0b6e5940f87dd68775a6cf2de0940c50ecd4acbb74ba62187a2c013e6c8734",
+   "updatedAt": 1796266391,
+   "chunks": 4,
+   "status": "ok"
+  },
+  {
+   "path": "assets/sheets.pack",
+   "size": 140668,
+   "type": "application/octet-stream",
+   "sha": "0x2c43086efc0d91d56c8b00489e331049a564e71f8338f8772f22027a788002a6",
+   "updatedAt": 1796266399,
+   "chunks": 6,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ui/roulette_layout.json",
+   "size": 2179,
+   "type": "application/json",
+   "sha": "0x5a45fb4b8134fe8f6122772218b770ea20c92ef064a457cdbfd33257bf05957f",
+   "updatedAt": 1796266400,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "bgm/room.wav",
+   "size": 1878550,
+   "type": "audio/wav",
+   "sha": "0x080b378596dc9232d70ced6598b43a090fb8d06a41f73f36b3317be56a672376",
+   "updatedAt": 1796266514,
+   "chunks": 79,
+   "status": "ok"
+  },
+  {
+   "path": "fonts/FusionPixel-OFL.txt",
+   "size": 4418,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0xbc518cf64b8032c07690f33cc270c35c179255a6ac8efa7c165ebae7e8f76a63",
+   "updatedAt": 1796266515,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "fonts/FusionPixel10-zh.woff2",
+   "size": 30424,
+   "type": "font/woff2",
+   "sha": "0x021ee33021531e52cdee39c4ebfda15d2629ccbd2bed359395bed26b79ef4001",
+   "updatedAt": 1796266517,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "fonts/FusionPixel12-zh.woff2",
+   "size": 33464,
+   "type": "font/woff2",
+   "sha": "0x62723430f0d8ace0f4cda1504e2edf7fff32e7c6863418409a281acee61212d8",
+   "updatedAt": 1796266521,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "fonts/PixelMplus-LICENSE_E.txt",
+   "size": 375,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0x907e9f5ac24cba6ce2523cd2a66d6ba143e082c685344dfa8d30ef12f67410a0",
+   "updatedAt": 1796266522,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "fonts/PixelMplus-README.txt",
+   "size": 1159,
+   "type": "text/plain; charset=utf-8",
+   "sha": "0xd48e5ff518eb2a888d0fd27289d1f721d731c70b44a7406469629c505bbc4d1c",
+   "updatedAt": 1796266523,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "fonts/PixelMplus10-sub.woff2",
+   "size": 27456,
+   "type": "font/woff2",
+   "sha": "0x890e63c6bd6f1ce0786d76e9b5a5f711e79bfa2b2567514cbf9bb9668f279dca",
+   "updatedAt": 1796266525,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "fonts/PixelMplus12-sub.woff2",
+   "size": 33840,
+   "type": "font/woff2",
+   "sha": "0xe3bc05c071d3b73a930fdb7b9b9a0b52faacdfea79110735f2f57623c6af30f4",
+   "updatedAt": 1796266527,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 11306,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x03076ae5e09bef7566bff272e003be8f40de4a225f4ba27701759ea70ca2d125",
+   "updatedAt": 1796266528,
+   "chunks": 1,
+   "actualSha": "0x03076ae5e09bef7566bff272e003be8f40de4a225f4ba27701759ea70ca2d125",
+   "actualSize": 11306,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "HATCHIP Chips",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xd409191c7bd68abcde1045ba6d9b1714c6c075d15f1d5e929ecd24d685b299f8"
+  }
+ ]
+}

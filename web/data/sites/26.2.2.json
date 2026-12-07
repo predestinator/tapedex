@@ -1,0 +1,163 @@
+{
+ "name": "26.2.2.tape",
+ "short": "26.2.2",
+ "label": "#26@2.2",
+ "cpu": 2,
+ "id": 26,
+ "processor": "0xe0ef4fffd869cbd24b2f83e6d2d83109937e05ff",
+ "container": "0x5181bc4ee9ff92f63c060059826eb100c32c2aa8",
+ "holder": "0xbbb5686ea51af54d3d51d4fbe67e883531827509",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 11,
+ "bytes": 131061,
+ "lastUpdated": 1795523083,
+ "firstUploaded": 1795473857,
+ "hasIndex": true,
+ "title": "TapeHermes｜为 TapeOut 站点的 API 调用按次收费",
+ "description": "让访客在你的 TapeOut 站点查询数据或运行 AI 任务。你可以设置价格、保护 API 密钥，并收取 USDT。",
+ "lang": "zh-cn",
+ "services": [
+  "tapeapi"
+ ],
+ "pure": false,
+ "external": [
+  "dashboard.tapehermes.xyz"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 11,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x0e3fab6b52b66977bfa1b25de86bbd1c7cf502d87d0d4e36fea0f3df74240315",
+ "gateway": "https://26-2-2.tapekit.org/",
+ "host": "26-2-2",
+ "fileList": [
+  {
+   "path": ".well-known/tapeapi.json",
+   "size": 797,
+   "type": "application/json",
+   "sha": "0xf79b6960f2753446890087fe08177922b1a86e06c36c0d822d519f10324e31f9",
+   "updatedAt": 1795473857,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "app.js",
+   "size": 11836,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb0988678dbb6fbab4b8db414f63a31aa5bd94fd58c6ab259ffb42f404c9ccdab",
+   "updatedAt": 1795522137,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "checks.js",
+   "size": 5501,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x828ff6abd75e559e9e94c9a6838ecac7b44acf892f22ebf4d9c0688e1e8eb955",
+   "updatedAt": 1795522153,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "locale.js",
+   "size": 12264,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x63e1dd3ffbfa83dc6cae74c7ac39a789dd386d1fae687005f013f230eba1a432",
+   "updatedAt": 1795522167,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "main.js",
+   "size": 2855,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xe3ef8508bfb0266c3093acff6061926d2de11944efe2f76da37960c89b181043",
+   "updatedAt": 1795522183,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "playground.css",
+   "size": 2397,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x1768bbef40a1dd22a5a383b2b503e5f6464537e074f7dd34f7f32f28e3e6c3a7",
+   "updatedAt": 1795522200,
+   "chunks": 1,
+   "actualSha": "0x1768bbef40a1dd22a5a383b2b503e5f6464537e074f7dd34f7f32f28e3e6c3a7",
+   "actualSize": 2397,
+   "status": "ok"
+  },
+  {
+   "path": "styles.css",
+   "size": 22903,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x72d120172d25dea501269e6bb34afbfb666840425470ff6941f77423a1078938",
+   "updatedAt": 1795522949,
+   "chunks": 1,
+   "actualSha": "0x72d120172d25dea501269e6bb34afbfb666840425470ff6941f77423a1078938",
+   "actualSize": 22903,
+   "status": "ok"
+  },
+  {
+   "path": "tapehermes.min.js",
+   "size": 51034,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf156851ed98541d368488fd91835aa8bee37376f0a33d38ebb3a19081663d8db",
+   "updatedAt": 1795522989,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "trace.js",
+   "size": 4220,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x06ac2dff0ee9a5a18648bc4d4879940799ace9118e95c483fa38953716b8f2d2",
+   "updatedAt": 1795523000,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 9433,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xce89e3f4f258faf138a9f9faa9977f40cc460d885a31e35be989ea89e437a118",
+   "updatedAt": 1795523063,
+   "chunks": 1,
+   "actualSha": "0xce89e3f4f258faf138a9f9faa9977f40cc460d885a31e35be989ea89e437a118",
+   "actualSize": 9433,
+   "status": "ok"
+  },
+  {
+   "path": "playground.html",
+   "size": 7821,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xaefa0d24b2e45b1cac208fdc7b26b213128df6734639c5e5dc77cee848399953",
+   "updatedAt": 1795523083,
+   "chunks": 1,
+   "actualSha": "0xaefa0d24b2e45b1cac208fdc7b26b213128df6734639c5e5dc77cee848399953",
+   "actualSize": 7821,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Xehemoth",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x0e3fab6b52b66977bfa1b25de86bbd1c7cf502d87d0d4e36fea0f3df74240315"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "name": "1410.2.265.tape",
+ "short": "1410.2.265",
+ "label": "#1410@2.265",
+ "cpu": 265,
+ "id": 1410,
+ "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+ "container": "0xb3780e23d60f56e8d24bc82d0de287c69691cf2b",
+ "holder": "0x03d641161219dff311ba12da996a925ab33eac6a",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 1,
+ "bytes": 105286,
+ "lastUpdated": 1795688962,
+ "firstUploaded": 1795688962,
+ "hasIndex": true,
+ "title": "BotHire on DeWEB",
+ "description": "",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 1,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xd42e1a4d13c50bdec84e9929224d421e4071a36e46e952991096f80a04af5926",
+ "gateway": "https://1410-2-265.tapekit.org/",
+ "host": "1410-2-265",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 105286,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x7c8e2279f549b1f329ed30f34856fece6451e3c71051ddaba1c8284df4978d35",
+   "updatedAt": 1795688962,
+   "chunks": 5,
+   "actualSha": "0x7c8e2279f549b1f329ed30f34856fece6451e3c71051ddaba1c8284df4978d35",
+   "actualSize": 105286,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TAPELIQUID",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xd42e1a4d13c50bdec84e9929224d421e4071a36e46e952991096f80a04af5926"
+  }
+ ]
+}

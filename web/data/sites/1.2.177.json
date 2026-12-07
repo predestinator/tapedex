@@ -1,0 +1,170 @@
+{
+ "name": "1.2.177.tape",
+ "short": "1.2.177",
+ "label": "#1@2.177",
+ "cpu": 177,
+ "id": 1,
+ "processor": "0x44bf1283199f080fd3cfaeaa01b8650859fe63b5",
+ "container": "0x25a1d87789ae72e326b3a987f610f08219aa0764",
+ "holder": "0x05667de34ad47bafe8a8b976c19809cadf7719d2",
+ "active": false,
+ "paidVia": null,
+ "fallback": "index.html",
+ "files": 12,
+ "bytes": 864829,
+ "lastUpdated": 1790585443,
+ "firstUploaded": 1790582047,
+ "hasIndex": true,
+ "title": "Circuit Commons · TapeOut on X Layer",
+ "description": "",
+ "lang": "en",
+ "services": [],
+ "pure": false,
+ "external": [
+  "fonts.googleapis.com"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 12,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x3480b8e3ccd9db2014b5379aef79b606e8e706020df3e92ba443eeff5772cf7a",
+ "gateway": "https://1-2-177.tapekit.org/",
+ "host": "1-2-177",
+ "fileList": [
+  {
+   "path": "assets/app-B4Rynr4Q.js",
+   "size": 188237,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x1216756800663cc9a9868a6faf61ce3955d9967fd9acc86544d717da6ce49886",
+   "updatedAt": 1790582047,
+   "chunks": 8,
+   "status": "ok"
+  },
+  {
+   "path": "assets/app-DLD1Ft_o.css",
+   "size": 32683,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x918251c8ebed3c98d27daa6e4cd10610a39250dd8645c5e61824a109a8dc1f8b",
+   "updatedAt": 1790582055,
+   "chunks": 2,
+   "actualSha": "0x918251c8ebed3c98d27daa6e4cd10610a39250dd8645c5e61824a109a8dc1f8b",
+   "actualSize": 32683,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ccip-CVRFU3ju.js",
+   "size": 2856,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x68bc88bdb74dceb10446c69c3c7baf11b580ac5d0ead8a530bd883344025c204",
+   "updatedAt": 1790582059,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/jsx-runtime-CnxMpglS.js",
+   "size": 488138,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xa0facca3e9fb4de998b268108ea33388afc374cd02ef31912b87d734825da8ea",
+   "updatedAt": 1790582142,
+   "chunks": 21,
+   "status": "ok"
+  },
+  {
+   "path": "assets/publisher-CBinUNo6.js",
+   "size": 47000,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x6d4844e31dfd4cff6e9329a93f5a7f7d8ce6812830e55df021aa747140e3fd97",
+   "updatedAt": 1790582150,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/publisher-UbhvKU2n.css",
+   "size": 6961,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x2c1a76eb519a21e61a52a01bd54fa456196ffb9e8c65df31f132b4e63baf97c6",
+   "updatedAt": 1790582156,
+   "chunks": 1,
+   "actualSha": "0x2c1a76eb519a21e61a52a01bd54fa456196ffb9e8c65df31f132b4e63baf97c6",
+   "actualSize": 6961,
+   "status": "ok"
+  },
+  {
+   "path": "assets/utils-Bpv4vmSW.js",
+   "size": 2194,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x5114638bb111b647e478a947be5beed5558487685dc8284144566df3fc03d851",
+   "updatedAt": 1790582161,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 880,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x97bb5b1442f875565878984700d985c35a517fa2cb6d90e21d6e41280561c8d3",
+   "updatedAt": 1790582166,
+   "chunks": 1,
+   "actualSha": "0x97bb5b1442f875565878984700d985c35a517fa2cb6d90e21d6e41280561c8d3",
+   "actualSize": 880,
+   "status": "ok"
+  },
+  {
+   "path": "manifests/circuit-1-v1.0.1.json",
+   "size": 680,
+   "type": "application/json; charset=utf-8",
+   "sha": "0x461817f0f8698f51cafe336738661a44bf8ada66016467662417a6715dfb7c9e",
+   "updatedAt": 1790582172,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/publisher-CromYy1h.js",
+   "size": 47162,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xcc91780547673f9094eb994042a636ce646aa1f0e140be4651fff66fb1b0a58e",
+   "updatedAt": 1790584360,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "publisher.html",
+   "size": 1026,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x4ba45e8cdf2cd8da47a3df86315d6af0025b3c99ea07f3891ff872eeda2b2e8e",
+   "updatedAt": 1790585443,
+   "chunks": 1,
+   "actualSha": "0x4ba45e8cdf2cd8da47a3df86315d6af0025b3c99ea07f3891ff872eeda2b2e8e",
+   "actualSize": 1026,
+   "status": "ok"
+  },
+  {
+   "path": "assets/publisher-C9Z-Tr3Y.js",
+   "size": 47012,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf3357b0eb8ef45b21982c63cc4d76674f83d7f3ae26fa6b2bbfe621e5a9ecb24",
+   "updatedAt": 1790585439,
+   "chunks": 2,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "1111",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x3480b8e3ccd9db2014b5379aef79b606e8e706020df3e92ba443eeff5772cf7a"
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "name": "745.2.323.tape",
+ "short": "745.2.323",
+ "label": "#745@2.323",
+ "cpu": 323,
+ "id": 745,
+ "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+ "container": "0xb615cca415a883658cdebc4a5e6627a2ff73df37",
+ "holder": "0xe0cb3d9542a786c60605dd55efb9ef79490a3d6c",
+ "active": false,
+ "paidVia": null,
+ "fallback": "index.html",
+ "files": 22,
+ "bytes": 2186244,
+ "lastUpdated": 1793122098,
+ "firstUploaded": 1792676871,
+ "hasIndex": true,
+ "title": "Fab X · TapeOut 算力看板",
+ "description": "TapeOut Proof-of-Design 挖矿公开看板：全网算力、算力排行、题目名额、大户成本与市场。",
+ "lang": "zh-cn",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 22,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xb7d50172502ed51aea065c8e230eac10c5281e7cee47b56451452bd9b1b0dadc",
+ "gateway": "https://745-2-323.tapekit.org/",
+ "host": "745-2-323",
+ "fileList": [
+  {
+   "path": "assets/index-D_dZluZB.css",
+   "size": 19607,
+   "type": "text/css",
+   "sha": "0x39094b84749fa72c184cd50e7c7d2c44635c7efed278cadd04a51c3a14ceb9bb",
+   "updatedAt": 1792676871,
+   "chunks": 1,
+   "actualSha": "0x39094b84749fa72c184cd50e7c7d2c44635c7efed278cadd04a51c3a14ceb9bb",
+   "actualSize": 19607,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-dPHpJF8b.js",
+   "size": 306081,
+   "type": "text/javascript",
+   "sha": "0x9670619c68c39c4ac488734b325cde29e6b6cb3714622069510bdad27ced878e",
+   "updatedAt": 1792676972,
+   "chunks": 13,
+   "status": "ok"
+  },
+  {
+   "path": "assets/lightweight-charts.production-CTrIzyV-.js",
+   "size": 177089,
+   "type": "text/javascript",
+   "sha": "0xffc27eaa423a3d947a3887207ccfcb64172f52b2888195771011950c93eb0867",
+   "updatedAt": 1792676987,
+   "chunks": 8,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ProChart-_SXES1yq.js",
+   "size": 5677,
+   "type": "text/javascript",
+   "sha": "0xb57aaf74c00cbb2b13072334ceba94d6ddbe4e868e412619c1945a23a170b53f",
+   "updatedAt": 1792676989,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ProFlow-BF6nGP0N.js",
+   "size": 3631,
+   "type": "text/javascript",
+   "sha": "0xc66f7670d84277235aa6c8b7130653c8c023bd78a592f35f2572fef9757a0a62",
+   "updatedAt": 1792676991,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "deweb-icon.png",
+   "size": 4368,
+   "type": "image/png",
+   "sha": "0x828a712e11d20646bfba71a801b0ef36d752354191ab4a36056a8a5dda3a9f5f",
+   "updatedAt": 1792677013,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 1311,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x1eb079e367ba6b5512ef92cc617d30702b3665c7ea5ed6652045f3fc28120953",
+   "updatedAt": 1793122098,
+   "chunks": 1,
+   "actualSha": "0x1eb079e367ba6b5512ef92cc617d30702b3665c7ea5ed6652045f3fc28120953",
+   "actualSize": 1311,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-BKuU0cBB.js",
+   "size": 314902,
+   "type": "text/javascript",
+   "sha": "0xf0fccfa1c036020895fc8c6ac735c0f6bae96cbe9f502aed72ad6cf4d532614d",
+   "updatedAt": 1792773506,
+   "chunks": 14,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ProChart-CCp1aZBx.js",
+   "size": 5677,
+   "type": "text/javascript",
+   "sha": "0xf739b4569fedd233e62bc423d475d7bf46c92f37881b759d79b61cd716f1f87f",
+   "updatedAt": 1792773508,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ProFlow-4KU_zQrE.js",
+   "size": 3631,
+   "type": "text/javascript",
+   "sha": "0x39efdc1266357899314cff200be21755d51a2b19a2594b98b383f4af382433de",
+   "updatedAt": 1792773509,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-Yz2SsQm8.js",
+   "size": 322301,
+   "type": "text/javascript",
+   "sha": "0x238c1784bcf13ce9d1427706a77f71f42ae8a1edafef6b0659aea3aaef4b6956",
+   "updatedAt": 1792857758,
+   "chunks": 14,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ProChart-BQ7mQFx7.js",
+   "size": 5677,
+   "type": "text/javascript",
+   "sha": "0x5bb7ad81a3c392a27125d84c143cb021ee18a84b36f0f10df27d5b1e91274aa1",
+   "updatedAt": 1792857761,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ProFlow-CM-od6gH.js",
+   "size": 3631,
+   "type": "text/javascript",
+   "sha": "0xb8bc8a9bf3cd287ce05dc731573d445da9a716d93aa7324e9d5b7d9e274e995c",
+   "updatedAt": 1792857763,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-BTIw_1NH.js",
+   "size": 323672,
+   "type": "text/javascript",
+   "sha": "0x8f5ec3a9190837d6fd3d28ae48ebe1ebfb732b82a45520e4dc18d8a82840cd1f",
+   "updatedAt": 1792859059,
+   "chunks": 14,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ProChart-DicZK_D1.js",
+   "size": 5677,
+   "type": "text/javascript",
+   "sha": "0x76df7ec0f28a5be11217902de168647019daa88714a11dc7a5863aef8f6ba6a1",
+   "updatedAt": 1792859062,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ProFlow-k6RPWN99.js",
+   "size": 3631,
+   "type": "text/javascript",
+   "sha": "0xa5e00b6dd02402c67a4db6449457caf885285234389bef3585f851888eb17f09",
+   "updatedAt": 1792859064,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-C2ok5bRi.js",
+   "size": 329018,
+   "type": "text/javascript",
+   "sha": "0xfa0684412b82fe54ddd0b1c23bef78362999f3c176739cd0eb1568bb39d6eb12",
+   "updatedAt": 1793108782,
+   "chunks": 14,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ProChart-BexsJNVc.js",
+   "size": 5677,
+   "type": "text/javascript",
+   "sha": "0x9c055443c9f87b2d57574f54271b3c5313f57a31216cfc421e5cd2e39fd10bdb",
+   "updatedAt": 1793108789,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ProFlow-DrUJJFY0.js",
+   "size": 3631,
+   "type": "text/javascript",
+   "sha": "0x50401c50da282df281fa140bce11003681f27cbffdd892fb095ab4fc21f13afc",
+   "updatedAt": 1793108794,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-BR11vuPr.js",
+   "size": 332047,
+   "type": "text/javascript",
+   "sha": "0x0c40a028eb9ab580bd7384287649c78143d591f7969975c778e0c9e3f74855cb",
+   "updatedAt": 1793122027,
+   "chunks": 14,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ProChart-B5qS4xhY.js",
+   "size": 5677,
+   "type": "text/javascript",
+   "sha": "0x9e15db41def2850c0161469c4277debe89483dc22b9ef1393c00ae148ec09147",
+   "updatedAt": 1793122037,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ProFlow-CIrqoNj0.js",
+   "size": 3631,
+   "type": "text/javascript",
+   "sha": "0x305068cc7923bdb4de998628b1df809b91823c5b7c19b4c8f7a2908fd451de28",
+   "updatedAt": 1793122042,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "FAB-Genisis",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xb7d50172502ed51aea065c8e230eac10c5281e7cee47b56451452bd9b1b0dadc"
+  }
+ ]
+}

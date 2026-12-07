@@ -1,0 +1,72 @@
+{
+ "name": "2.2.478.tape",
+ "short": "2.2.478",
+ "label": "#2@2.478",
+ "cpu": 478,
+ "id": 2,
+ "processor": "0x5817b9cd1c6bff45934f4c184734be5d95e20e5a",
+ "container": "0x5902e8e9ca83f7cff3b03ab30e2d3900ecaa06ed",
+ "holder": "0x2d8035480831ae699d1bf678d6fcb006b9c6448a",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 2,
+ "bytes": 7824,
+ "lastUpdated": 1796319590,
+ "firstUploaded": 1796318138,
+ "hasIndex": true,
+ "title": "Xing · Replay mainnet decisions",
+ "description": "",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 2,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x0344638c15157b4f8fb242239089d837e0cbaa18e157ac0fe6081a6e333d81fe",
+ "gateway": "https://2-2-478.tapekit.org/",
+ "host": "2-2-478",
+ "fileList": [
+  {
+   "path": "README.md",
+   "size": 474,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x91dcb099bdaf0716d45ef6b09dc21ebaca90411e7ee171972e3714c078277b8c",
+   "updatedAt": 1796318138,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 7350,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x0ee6a562e6b1770add7132916c910306e2a164fcf1b29d0b57f0cdaf386f961a",
+   "updatedAt": 1796319590,
+   "chunks": 1,
+   "actualSha": "0x0ee6a562e6b1770add7132916c910306e2a164fcf1b29d0b57f0cdaf386f961a",
+   "actualSize": 7350,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Xing",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x0344638c15157b4f8fb242239089d837e0cbaa18e157ac0fe6081a6e333d81fe"
+  }
+ ]
+}

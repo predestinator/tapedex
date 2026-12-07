@@ -1,0 +1,72 @@
+{
+ "name": "4889.2.323.tape",
+ "short": "4889.2.323",
+ "label": "#4889@2.323",
+ "cpu": 323,
+ "id": 4889,
+ "processor": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+ "container": "0x72e911e473652cbdc856b0d2fdd6acc7be175aa5",
+ "holder": "0x77db7c6dd5f349c1657f50cff41c6c791e6bcc13",
+ "active": false,
+ "paidVia": null,
+ "fallback": "",
+ "files": 2,
+ "bytes": 193936,
+ "lastUpdated": 1792486243,
+ "firstUploaded": 1792486199,
+ "hasIndex": false,
+ "title": "",
+ "description": "",
+ "lang": "",
+ "services": [],
+ "pure": null,
+ "external": [],
+ "verdict": "incomplete",
+ "fileCounts": {
+  "ok": 1,
+  "noHash": 0,
+  "incomplete": 1,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x5852d5d70ebfee79debd974ef556eefbb77b1ea4b4ba1c5a1403778854190e63",
+ "gateway": "https://4889-2-323.tapekit.org/",
+ "host": "4889-2-323",
+ "fileList": [
+  {
+   "path": "assets/img-01.webp",
+   "size": 97936,
+   "type": "image/webp",
+   "sha": "0x963af0600373921503609dabb4a6ebd250e84a0ef7829f3d314ad0acd3ef66d0",
+   "updatedAt": 1792486199,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "path": "assets/img-02.webp",
+   "size": 96000,
+   "type": "image/webp",
+   "sha": "0x0cf06a6697a6b070d46f739a09ff8c66b77c4d51653badcdb1ec6de271f55eaa",
+   "updatedAt": 1792486243,
+   "chunks": 4,
+   "actualSha": "0xf2ace53e183375a246d7c7c0c37b5d4e14c96c8f32e5005a4cc10ae634f18eab",
+   "actualSize": 96000,
+   "status": "incomplete"
+  }
+ ],
+ "cpuName": "FAB-Genisis",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x5852d5d70ebfee79debd974ef556eefbb77b1ea4b4ba1c5a1403778854190e63"
+  }
+ ]
+}

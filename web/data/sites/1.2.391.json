@@ -1,0 +1,310 @@
+{
+ "name": "1.2.391.tape",
+ "short": "1.2.391",
+ "label": "#1@2.391",
+ "cpu": 391,
+ "id": 1,
+ "processor": "0x06c6100a5875762163fe6d63e3a9ba79b2652f35",
+ "container": "0x36d0dd4febc8c4d7df6963e5acc2b2105edcfd49",
+ "holder": "0x12b8d5debe643799472b30410853a2744aa32312",
+ "active": false,
+ "paidVia": null,
+ "fallback": "",
+ "files": 27,
+ "bytes": 396361,
+ "lastUpdated": 1793948112,
+ "firstUploaded": 1792849998,
+ "hasIndex": true,
+ "title": "Lino的奇幻漂流 · Lino的个人直播台",
+ "description": "Lino的奇幻漂流，Lino的个人直播台。在这里看直播、聊想法，体验像素应援与创作实验。",
+ "lang": "zh-cn",
+ "services": [],
+ "pure": false,
+ "external": [
+  "1-2-391.tapekit.org",
+  "live.bankdatabase.top"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 27,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x1c9ea0f4cbfadce3668a80b018fff4170946f5c350196b5748b28b9dde99421c",
+ "gateway": "https://1-2-391.tapekit.org/",
+ "host": "1-2-391",
+ "fileList": [
+  {
+   "path": "player.js",
+   "size": 23677,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xfd9a2acf25e7faf8a5fdb40cad61616658cdf18dbf8defb1ccb52792fa8ddfc7",
+   "updatedAt": 1792849998,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "style.css",
+   "size": 8013,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x7b4a3faf0921d2c8dd2c17e96770aec5367fbade5d3fa542065529651c113c11",
+   "updatedAt": 1793365863,
+   "chunks": 1,
+   "actualSha": "0x7b4a3faf0921d2c8dd2c17e96770aec5367fbade5d3fa542065529651c113c11",
+   "actualSize": 8013,
+   "status": "ok"
+  },
+  {
+   "path": "channel.json",
+   "size": 185,
+   "type": "application/json; charset=utf-8",
+   "sha": "0x7656798eea67abe4d5f4eac6ea7fc4a44b65d39384fdd3f7381ae414ed8f413d",
+   "updatedAt": 1793943845,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 10317,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xf50778b20ecd97bd809fca2bdc636eaabc2dd2d24f433d2b2c850b8efc001056",
+   "updatedAt": 1793686965,
+   "chunks": 1,
+   "actualSha": "0xf50778b20ecd97bd809fca2bdc636eaabc2dd2d24f433d2b2c850b8efc001056",
+   "actualSize": 10317,
+   "status": "ok"
+  },
+  {
+   "path": "live-events.js",
+   "size": 16311,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x99cca6882e1163320fd350b53301d0b166c002beb0338f0cfdf72a95eedf17ef",
+   "updatedAt": 1793365563,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "community.js",
+   "size": 10698,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xe3cb564c9da9f50922226888101ab4cad62e73f6452642373cdc9b98639a6292",
+   "updatedAt": 1793365811,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "hls-data-0.bin",
+   "size": 24000,
+   "type": "application/octet-stream",
+   "sha": "0x4e59f7c44fa32b14fa33b7305fb314356cba154ca220c55cabac6ae1b98e552b",
+   "updatedAt": 1793685159,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "hls-data-1.bin",
+   "size": 24000,
+   "type": "application/octet-stream",
+   "sha": "0xe9141c648b5bf5c44e0b7dbec5a9d7a733fe89aa209c2d0f36b8d7cc860fa027",
+   "updatedAt": 1793685210,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "hls-data-2.bin",
+   "size": 24000,
+   "type": "application/octet-stream",
+   "sha": "0x41743f88c219c280452dffb1a0a098ecd7f537ff877c30e00306ff8194a1ffaf",
+   "updatedAt": 1793685247,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "hls-data-3.bin",
+   "size": 24000,
+   "type": "application/octet-stream",
+   "sha": "0x529a5e5f38a31564177cd3d914cf7e13eb3816df989175bc8a8f7d9edf1f0ac4",
+   "updatedAt": 1793685311,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "hls-data-4.bin",
+   "size": 24000,
+   "type": "application/octet-stream",
+   "sha": "0xf23022d20039700afdb830188276a777a11bce09fc44ac3ed287f2aa56a83cef",
+   "updatedAt": 1793685421,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "hls-data-5.bin",
+   "size": 24000,
+   "type": "application/octet-stream",
+   "sha": "0x597d2eca48294d4615d953cee06a5d38321608e32f0be3fed32e75d1a662b1ed",
+   "updatedAt": 1793685751,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "hls-data-6.bin",
+   "size": 24000,
+   "type": "application/octet-stream",
+   "sha": "0x8e56395358426f3da90c42867b32ab39c0d11e049178657e12274b120fb01acf",
+   "updatedAt": 1793686385,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "hls-data-7.bin",
+   "size": 20659,
+   "type": "application/octet-stream",
+   "sha": "0x0d791449f38e38db008fc4ceb762c183b395eda53984fea0c66425f46b97b6bf",
+   "updatedAt": 1793686417,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lino-hls.js",
+   "size": 8729,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xaf12abff5a7546247a0bd59f197a879d7458f5dd8d25536c2848a917f9055d73",
+   "updatedAt": 1793686452,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lino-config.js",
+   "size": 915,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x032d1e8c053bb75a804bad8b12aaf9dc8d8bb34b677738b519945d18429fee0d",
+   "updatedAt": 1793686474,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lino-chain.js",
+   "size": 13388,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x8bb57232d26dd255d7e0cff54e5558c196a30acc766c39ac147c6197121a115e",
+   "updatedAt": 1793686498,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lino-effects.js",
+   "size": 9971,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x3e232be37b2da9671497152527bef690d2bf6099eba710bdd8b01fda27a78e30",
+   "updatedAt": 1793686680,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lino-events.js",
+   "size": 16470,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xeab0d4d6c2d1e339a13eda2d38c4c34f5a8194ed5c1dc8a9a829893fa5f15a17",
+   "updatedAt": 1793686708,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lino-watch.js",
+   "size": 19804,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x82e635df4facba4de68838e2bd9d3461df7d97054f76e0993e8c18df82e78535",
+   "updatedAt": 1793948112,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lino-app.js",
+   "size": 12521,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x05d43ac21643302daa4a817d843ac16b5f646a3a78d5c3a3eb59ccef495dca45",
+   "updatedAt": 1793686769,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "lino-base.css",
+   "size": 17997,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x332bca64bdaf2ed8a92f3f9b4f38115d4f1207ffe2efaec2ebb9305b56ff3f1c",
+   "updatedAt": 1793686792,
+   "chunks": 1,
+   "actualSha": "0x332bca64bdaf2ed8a92f3f9b4f38115d4f1207ffe2efaec2ebb9305b56ff3f1c",
+   "actualSize": 17997,
+   "status": "ok"
+  },
+  {
+   "path": "lino-mobile.css",
+   "size": 12212,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xad6da3101aac783ca9f39ecb753fd272fdde16dd12428f2bf272441e4e84debf",
+   "updatedAt": 1793686816,
+   "chunks": 1,
+   "actualSha": "0xad6da3101aac783ca9f39ecb753fd272fdde16dd12428f2bf272441e4e84debf",
+   "actualSize": 12212,
+   "status": "ok"
+  },
+  {
+   "path": "lino-pixel.png",
+   "size": 11810,
+   "type": "image/png",
+   "sha": "0x1e5612c1b2e263aa30d228ff2d2ef553a7694576088951027352746dc8b35175",
+   "updatedAt": 1793686843,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "platform/style.css",
+   "size": 9225,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x73ad94050bc08d4c3c77a645a1d649290c2950ac9e46d249d5e313e336e710d5",
+   "updatedAt": 1793686870,
+   "chunks": 1,
+   "actualSha": "0x73ad94050bc08d4c3c77a645a1d649290c2950ac9e46d249d5e313e336e710d5",
+   "actualSize": 9225,
+   "status": "ok"
+  },
+  {
+   "path": "platform/app.js",
+   "size": 727,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf686e6617822b783923f160a6342b229479a6946a2f68e49141c260578746adc",
+   "updatedAt": 1793686892,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "platform/index.html",
+   "size": 4732,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x4f5e2ba5f51ec6c66b4e57652b3ae2842ba1df673778893817614858a862d0cc",
+   "updatedAt": 1793686914,
+   "chunks": 1,
+   "actualSha": "0x4f5e2ba5f51ec6c66b4e57652b3ae2842ba1df673778893817614858a862d0cc",
+   "actualSize": 4732,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Live Lab",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x1c9ea0f4cbfadce3668a80b018fff4170946f5c350196b5748b28b9dde99421c"
+  }
+ ]
+}

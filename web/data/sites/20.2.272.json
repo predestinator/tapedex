@@ -1,0 +1,139 @@
+{
+ "name": "20.2.272.tape",
+ "short": "20.2.272",
+ "label": "#20@2.272",
+ "cpu": 272,
+ "id": 20,
+ "processor": "0x57f319cf056f72f48cf1dbb670f2a3db007aa355",
+ "container": "0xb078da6de46795656187052322dda3a7e249c288",
+ "holder": "0x8b0b474f86be342e5a5329cc2e25016aa274594e",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "civicord/uk-2024-25/holborn-and-st-pancras/audit-2026-09-07-export-2026-11/index.html",
+ "files": 8,
+ "bytes": 41879,
+ "lastUpdated": 1795634172,
+ "firstUploaded": 1795633869,
+ "hasIndex": true,
+ "title": "Civicord evidence mirror — Holborn and St Pancras",
+ "description": "",
+ "lang": "en",
+ "services": [],
+ "pure": false,
+ "external": [
+  "www.andrewfeinstein.org",
+  "civicord.pages.dev",
+  "www.givemebackelmo.co.uk",
+  "camden.greenparty.org.uk",
+  "jepoynton.com",
+  "www.keirstarmer.com",
+  "www.nickdelves.co.uk",
+  "www.socialism2024.org.uk"
+ ],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 8,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x968783772ca19c0899dae2dba64eb5295360fa85ada365e7a0147ef3688cf529",
+ "gateway": "https://20-2-272.tapekit.org/",
+ "host": "20-2-272",
+ "fileList": [
+  {
+   "path": "civicord/uk-2024-25/holborn-and-st-pancras/audit-2026-09-07-export-2026-11/candidates.json",
+   "size": 9321,
+   "type": "application/json; charset=utf-8",
+   "sha": "0x4d8ae1eeaf4be659c562029d8dc97a41e618e233db979c37448f7dbc5a5e29cf",
+   "updatedAt": 1795633869,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "civicord/uk-2024-25/holborn-and-st-pancras/audit-2026-09-07-export-2026-11/caveats.md",
+   "size": 1131,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0xae59dfd6edbcdc23976a96cbddf2e5c3cf6a8c42cfe0a2c935f0acceb2d7b3fe",
+   "updatedAt": 1795633873,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "civicord/uk-2024-25/holborn-and-st-pancras/audit-2026-09-07-export-2026-11/index.html",
+   "size": 11621,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x7aa9a87a8c2f95e5e4b4dbb20cc97880d6c25e32522f0948a878fa2f824a8c39",
+   "updatedAt": 1795633876,
+   "chunks": 1,
+   "actualSha": "0x7aa9a87a8c2f95e5e4b4dbb20cc97880d6c25e32522f0948a878fa2f824a8c39",
+   "actualSize": 11621,
+   "status": "ok"
+  },
+  {
+   "path": "civicord/uk-2024-25/holborn-and-st-pancras/audit-2026-09-07-export-2026-11/manifest.json",
+   "size": 3088,
+   "type": "application/json; charset=utf-8",
+   "sha": "0x2993bbce8d018be26a1664abcb586f5b034cbb6fd7732c4a17e056e877465901",
+   "updatedAt": 1795633879,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "civicord/uk-2024-25/holborn-and-st-pancras/audit-2026-09-07-export-2026-11/methodology.md",
+   "size": 2430,
+   "type": "text/markdown; charset=utf-8",
+   "sha": "0x1c317813a7544915d4f4dec5305d69a6612dccced5e523db98754fe120a71aa6",
+   "updatedAt": 1795633882,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "civicord/uk-2024-25/holborn-and-st-pancras/audit-2026-09-07-export-2026-11/sources.json",
+   "size": 985,
+   "type": "application/json; charset=utf-8",
+   "sha": "0xb307c77d62452cacc042dfd93295fc66b68cae9317eb616b4b11c3c6f6d457ed",
+   "updatedAt": 1795633886,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "civicord/uk-2024-25/holborn-and-st-pancras/audit-2026-09-07-export-2026-11/verify.html",
+   "size": 1682,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x6219dd12ea4117b7f65ce37cc50f833954b6d756315bb418e3a6ca3d11c9a4e7",
+   "updatedAt": 1795633890,
+   "chunks": 1,
+   "actualSha": "0x6219dd12ea4117b7f65ce37cc50f833954b6d756315bb418e3a6ca3d11c9a4e7",
+   "actualSize": 1682,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 11621,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x7aa9a87a8c2f95e5e4b4dbb20cc97880d6c25e32522f0948a878fa2f824a8c39",
+   "updatedAt": 1795634172,
+   "chunks": 1,
+   "actualSha": "0x7aa9a87a8c2f95e5e4b4dbb20cc97880d6c25e32522f0948a878fa2f824a8c39",
+   "actualSize": 11621,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "OrderGuard",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x968783772ca19c0899dae2dba64eb5295360fa85ada365e7a0147ef3688cf529"
+  }
+ ]
+}

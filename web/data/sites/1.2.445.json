@@ -1,0 +1,330 @@
+{
+ "name": "1.2.445.tape",
+ "short": "1.2.445",
+ "label": "#1@2.445",
+ "cpu": 445,
+ "id": 1,
+ "processor": "0x80bf3aa74171b3711b5946d9f39b84f464b4cc0b",
+ "container": "0xe59459ab06c8a6166a8620cffc6cffea3de7ff4b",
+ "holder": "0x87c48ce1c38bea32b7ba55a0e91c5904780bdf40",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "",
+ "files": 30,
+ "bytes": 3631098,
+ "lastUpdated": 1796201469,
+ "firstUploaded": 1795800298,
+ "hasIndex": true,
+ "title": "Sworn: stock funds that keep their word",
+ "description": "Launch a stock fund on X Layer whose rules nobody can change. The rules are sealed in a TapeOut chip.",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 30,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x03b113b8d0067251ed92f33d0d939b1856d8fb7f934f88801991668a57312cfa",
+ "gateway": "https://1-2-445.tapekit.org/",
+ "host": "1-2-445",
+ "fileList": [
+  {
+   "path": "apple-touch-icon.png",
+   "size": 2454,
+   "type": "image/png",
+   "sha": "0x9fc905dc00c72439f9d656732343299aa1d22b207204fa4e193fb87b912e788c",
+   "updatedAt": 1795800298,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ccip-NvAxX2IQ.js",
+   "size": 4397,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x8d1335955d01b8d36bd97c63faaf18fabf2e8964f6a9a4ad109a0e38df788d51",
+   "updatedAt": 1795800303,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/foundry-CQpGtIEJ.webp",
+   "size": 275178,
+   "type": "image/webp",
+   "sha": "0xda46e51079af7c9b71cb4ced593cbc58d3d51e1acdaf8e51bc97f74234684179",
+   "updatedAt": 1795800366,
+   "chunks": 12,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-BVX8B_fq.js",
+   "size": 697389,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xb06ee42749cd5920629d8cec0f512c02ab186d2ada502c329e2cf7a7c243c297",
+   "updatedAt": 1795800512,
+   "chunks": 30,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-BWg7Dria.css",
+   "size": 18612,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xe467156a22b64c10d8132de86f9dc8ec1774acfaa8055b9bab3fcb3854fbf13c",
+   "updatedAt": 1795800517,
+   "chunks": 1,
+   "actualSha": "0xe467156a22b64c10d8132de86f9dc8ec1774acfaa8055b9bab3fcb3854fbf13c",
+   "actualSize": 18612,
+   "status": "ok"
+  },
+  {
+   "path": "assets/inter-tight-latin-400-normal-BLrFJfvD.woff",
+   "size": 28248,
+   "type": "font/woff",
+   "sha": "0xd31e5249a330dd72303ae493d7a3cd0d50b1bbda58a677d31105205af253902b",
+   "updatedAt": 1795800527,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/inter-tight-latin-400-normal-iW8qmuJY.woff2",
+   "size": 22016,
+   "type": "font/woff2",
+   "sha": "0x6f32da94d4f26e98cb6ccd97034d306aa38945322c816f54a93c7d15dc0905b8",
+   "updatedAt": 1795800534,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/inter-tight-latin-500-normal-BFXNXuvF.woff2",
+   "size": 22616,
+   "type": "font/woff2",
+   "sha": "0x6c0019f88d5bc179f2c972998ed8c14e779254566da9081c5e29f364a0a0aeb6",
+   "updatedAt": 1795800541,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/inter-tight-latin-500-normal-pobXraBK.woff",
+   "size": 28940,
+   "type": "font/woff",
+   "sha": "0x4dd64e50b64fd1bfd517e7e4872bddeded0ecf771e8a236b3523f0e03d98d124",
+   "updatedAt": 1795800554,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/inter-tight-latin-600-normal-BgSTtRxb.woff2",
+   "size": 22660,
+   "type": "font/woff2",
+   "sha": "0xdb1a039d03ed646ef6a899f9ff92bf2f6fe382a49f1b0992066e85caf88b5be9",
+   "updatedAt": 1795800559,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/inter-tight-latin-600-normal-D7bG6gX1.woff",
+   "size": 29052,
+   "type": "font/woff",
+   "sha": "0xe46b7e400dc11a1737bd03222d48e1ebe3990a9df721f1183f4dc00c82e1f560",
+   "updatedAt": 1795800568,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/inter-tight-latin-700-normal-BZKd_v_8.woff2",
+   "size": 22748,
+   "type": "font/woff2",
+   "sha": "0x9c4f02f38678f2628292d66c4f7a1a6a06af7ffac4d279359b09074e7d0f1fe0",
+   "updatedAt": 1795800573,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/inter-tight-latin-700-normal-DvYAVZQd.woff",
+   "size": 29056,
+   "type": "font/woff",
+   "sha": "0xc725b4f8b92197d2b1fd05fb03df3eb5efb43afd7d2cc48a4e67661bdcc7dfa5",
+   "updatedAt": 1795800586,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/jetbrains-mono-latin-500-normal-BWZEU5yA.woff2",
+   "size": 21832,
+   "type": "font/woff2",
+   "sha": "0xcb182feeed4d798ff6961d3c79f7026279448fca0676438aaecb21f3fc39553a",
+   "updatedAt": 1795800592,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/jetbrains-mono-latin-500-normal-CJOVTJB7.woff",
+   "size": 28208,
+   "type": "font/woff",
+   "sha": "0xa270dd0bf13d91053b8999b7c120ffadb59680cfd63fe1a6b388a13bf2809fe1",
+   "updatedAt": 1795800603,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "favicon.svg",
+   "size": 342,
+   "type": "image/svg+xml",
+   "sha": "0x62982dc14ab6d6742d851f562093f818e549bc2472a4de393a8bec776388e811",
+   "updatedAt": 1795800608,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "og.png",
+   "size": 65745,
+   "type": "image/png",
+   "sha": "0x012bda0d583c73528bbce50dc82c363894b2e9a3e3c0cd743bdacfee7b0171b7",
+   "updatedAt": 1795800623,
+   "chunks": 3,
+   "status": "ok"
+  },
+  {
+   "path": "index.html",
+   "size": 1266,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xee99fbef0a828353c62e49fb6c0866d7f5d5e2740e9867e05c8a4402234caff5",
+   "updatedAt": 1796201469,
+   "chunks": 1,
+   "actualSha": "0xee99fbef0a828353c62e49fb6c0866d7f5d5e2740e9867e05c8a4402234caff5",
+   "actualSize": 1266,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ccip-BHnTh9ey.js",
+   "size": 4397,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x54e16903871b03f165322abd50895b53f2c37bbc2c8f8ea590f5d693e1ac0bdc",
+   "updatedAt": 1795803125,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-6q_FkL9U.css",
+   "size": 25229,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xbb7253d31b223028cf729a919d80f0ec830d021ae161cbb0e52e13a50fe97128",
+   "updatedAt": 1795803133,
+   "chunks": 2,
+   "actualSha": "0xbb7253d31b223028cf729a919d80f0ec830d021ae161cbb0e52e13a50fe97128",
+   "actualSize": 25229,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-DmSyNCjO.js",
+   "size": 724072,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x902212867dcf49df8daadae4e626f72aae78dfbe780ae3675f22a012e33f363e",
+   "updatedAt": 1795803317,
+   "chunks": 31,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ccip-DM-qWN7L.js",
+   "size": 4397,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x4778ac60bf61747f14afadcefb17fed2cbeb76457b03c3092dc0c7f45a697f9b",
+   "updatedAt": 1796130269,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-PLa7_rkX.js",
+   "size": 724211,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x99d801d892197ef0f533f2e4878e4b31ac1113cfaffe15e8a5105dd22d76d9a4",
+   "updatedAt": 1796130435,
+   "chunks": 31,
+   "status": "ok"
+  },
+  {
+   "path": "assets/article-CKsUGtvt.webp",
+   "size": 11170,
+   "type": "image/webp",
+   "sha": "0xc55dd40806a7d4e823a965baa42081541a55288a6eb4cf73fb2af7f286321450",
+   "updatedAt": 1796201280,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/banner-BSLn3B8k.webp",
+   "size": 10780,
+   "type": "image/webp",
+   "sha": "0x93784fdb344e888d0c9274f0d784f5efe14fccca7ae63f5dc7e00bc4625ebee5",
+   "updatedAt": 1796201287,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ccip-BVISdcPP.js",
+   "size": 4397,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x4c8d1ce5e54b786a513357089a03ec4e55513404ab50b6da94c4a461c79dbb0d",
+   "updatedAt": 1796201293,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-DNV0ok7O.css",
+   "size": 30396,
+   "type": "text/css; charset=utf-8",
+   "sha": "0x4312852ac0e58607296a20dbecf972d73a14fa15737152a5076e5e1e3548d37d",
+   "updatedAt": 1796201301,
+   "chunks": 2,
+   "actualSha": "0x4312852ac0e58607296a20dbecf972d73a14fa15737152a5076e5e1e3548d37d",
+   "actualSize": 30396,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-iIw8yUQ6.js",
+   "size": 733234,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x7ce715c011db6f398aaca9d69a07721e5e807adbbb9df97713f63091411f7838",
+   "updatedAt": 1796201452,
+   "chunks": 31,
+   "status": "ok"
+  },
+  {
+   "path": "assets/post-chip-CvfN6b8Y.webp",
+   "size": 18098,
+   "type": "image/webp",
+   "sha": "0x715b5183dc800bc5e0e638514ceca5572415817a4ebfc6cea3bcc755ffcb0572",
+   "updatedAt": 1796201460,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/post-lab-isBZhsTj.webp",
+   "size": 19958,
+   "type": "image/webp",
+   "sha": "0x96b8a08667e3602e0c3e80b3ae8643012140950ec9023e073ef5074fa200a628",
+   "updatedAt": 1796201466,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "Fundry",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x03b113b8d0067251ed92f33d0d939b1856d8fb7f934f88801991668a57312cfa"
+  }
+ ]
+}

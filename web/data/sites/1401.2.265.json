@@ -1,0 +1,72 @@
+{
+ "name": "1401.2.265.tape",
+ "short": "1401.2.265",
+ "label": "#1401@2.265",
+ "cpu": 265,
+ "id": 1401,
+ "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+ "container": "0x5d0925dc06943b481cd9ed39ad93a5a9a8e5a97f",
+ "holder": "0x755d3c0730d40603f74e32d5f057e61af37adf3b",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 2,
+ "bytes": 26252,
+ "lastUpdated": 1795448522,
+ "firstUploaded": 1795448519,
+ "hasIndex": true,
+ "title": "",
+ "description": "",
+ "lang": "",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 2,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xbad9137cddb81c0d3f327999a38f186ec1a9d2257ea28e2ce683320c29be6e9d",
+ "gateway": "https://1401-2-265.tapekit.org/",
+ "host": "1401-2-265",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 26073,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x595852e48c6d6421a485bcc04c022d0804a9ecfea9f4c4cf2859172e484e5a7f",
+   "updatedAt": 1795448519,
+   "chunks": 2,
+   "actualSha": "0x595852e48c6d6421a485bcc04c022d0804a9ecfea9f4c4cf2859172e484e5a7f",
+   "actualSize": 26073,
+   "status": "ok"
+  },
+  {
+   "path": "shop.json",
+   "size": 179,
+   "type": "application/json",
+   "sha": "0xf85bcd29d4ad3c13cd23b161ccb1fe22409352d4024bd7d4ec1da80a07bed470",
+   "updatedAt": 1795448522,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TAPELIQUID",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xbad9137cddb81c0d3f327999a38f186ec1a9d2257ea28e2ce683320c29be6e9d"
+  }
+ ]
+}

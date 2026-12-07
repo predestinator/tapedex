@@ -1,0 +1,200 @@
+{
+ "name": "32.2.272.tape",
+ "short": "32.2.272",
+ "label": "#32@2.272",
+ "cpu": 272,
+ "id": 32,
+ "processor": "0x57f319cf056f72f48cf1dbb670f2a3db007aa355",
+ "container": "0x4b7389abe3c5119614901ebf321beb7f53c20663",
+ "holder": "0xad8b04f81bade0a7854ef9b7a7dd90ea4b1192ee",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 16,
+ "bytes": 767996,
+ "lastUpdated": 1796565425,
+ "firstUploaded": 1796416181,
+ "hasIndex": true,
+ "title": "ChipShop",
+ "description": "",
+ "lang": "en",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "verified",
+ "fileCounts": {
+  "ok": 16,
+  "noHash": 0,
+  "incomplete": 0,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0xade2f71a6e97dd3913d09195c4e4ffb77d981dd9ada8af6a307c87f3b4c734a0",
+ "gateway": "https://32-2-272.tapekit.org/",
+ "host": "32-2-272",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 931,
+   "type": "text/html; charset=utf-8",
+   "sha": "0xc80cfceab139dfe11c344cfac4cc184693e30a6c9c38def68be7b3b3c3894b51",
+   "updatedAt": 1796565425,
+   "chunks": 1,
+   "actualSha": "0xc80cfceab139dfe11c344cfac4cc184693e30a6c9c38def68be7b3b3c3894b51",
+   "actualSize": 931,
+   "status": "ok"
+  },
+  {
+   "path": "files/a68bc06c41b94c60f10a8af7ac1c958a1c3e72fd112a78c3f3126ba265f672f3.bin",
+   "size": 870,
+   "type": "application/octet-stream",
+   "sha": "0xa68bc06c41b94c60f10a8af7ac1c958a1c3e72fd112a78c3f3126ba265f672f3",
+   "updatedAt": 1796416181,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "files/cdb95aeb2e1a7bf7194225213da9429f2dade8732319608bd53fe5df02fffcdb.bin",
+   "size": 619,
+   "type": "application/octet-stream",
+   "sha": "0xcdb95aeb2e1a7bf7194225213da9429f2dade8732319608bd53fe5df02fffcdb",
+   "updatedAt": 1796507878,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/ccip-CNS6jzHd.js",
+   "size": 4696,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0xf1f5e4aae96dacddad65360264d4e0672c0059c08d615532326fa8cfff8e8335",
+   "updatedAt": 1796565174,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-Bw94-hcR.css",
+   "size": 9934,
+   "type": "text/css; charset=utf-8",
+   "sha": "0xb99713ffcefd195346ae917f7267fa40a2289d92ace9abb07589f49717077ac5",
+   "updatedAt": 1796565180,
+   "chunks": 1,
+   "actualSha": "0xb99713ffcefd195346ae917f7267fa40a2289d92ace9abb07589f49717077ac5",
+   "actualSize": 9934,
+   "status": "ok"
+  },
+  {
+   "path": "assets/index-DT9WgGG-.js",
+   "size": 562294,
+   "type": "text/javascript; charset=utf-8",
+   "sha": "0x2c275009cea9603f60ae9b950b60f850217d5c9e813ae5aa984c1fdae5ba799c",
+   "updatedAt": 1796565335,
+   "chunks": 24,
+   "status": "ok"
+  },
+  {
+   "path": "assets/jetbrains-mono-latin-400-normal-6-qcROiO.woff",
+   "size": 27496,
+   "type": "font/woff",
+   "sha": "0x658b9ee07b0249cf910a8d6f3d812d46c962bae81d7379a0355b1db35c61586f",
+   "updatedAt": 1796565349,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/jetbrains-mono-latin-400-normal-V6pRDFza.woff2",
+   "size": 21168,
+   "type": "font/woff2",
+   "sha": "0x14425ba9c695763c1547f48a206b7aa60350a33ae23de09f0407877f3fcd89eb",
+   "updatedAt": 1796565356,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/jetbrains-mono-latin-600-normal-BfsvjouI.woff",
+   "size": 28180,
+   "type": "font/woff",
+   "sha": "0x3f4ad0687bcb0edc596c7c85138c5140ba3a9c5a3ce2ee944f27608c0f18bab9",
+   "updatedAt": 1796565373,
+   "chunks": 2,
+   "status": "ok"
+  },
+  {
+   "path": "assets/jetbrains-mono-latin-600-normal-C8RAYTDA.woff2",
+   "size": 21860,
+   "type": "font/woff2",
+   "sha": "0x400c6bfda18d5d14acad1c15d6dcb9f8e13c015e7286317e0b9a482539bef147",
+   "updatedAt": 1796565379,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/space-grotesk-latin-400-normal-BnQMeOim.woff",
+   "size": 17004,
+   "type": "font/woff",
+   "sha": "0xd3fcfce61e3792f35b7c95c2f7f4f26c8d19c93998c03ad77d7bf0cd6d334e35",
+   "updatedAt": 1796565385,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/space-grotesk-latin-400-normal-CJ-V5oYT.woff2",
+   "size": 13388,
+   "type": "font/woff2",
+   "sha": "0x65fd17fcbd2e2f522940b5f67ead3d23329e02891aa5495e74d11a499c0b0673",
+   "updatedAt": 1796565391,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/space-grotesk-latin-500-normal-CNSSEhBt.woff",
+   "size": 16988,
+   "type": "font/woff",
+   "sha": "0xaa3f2941f6db6ca253c9f55bb173e1a1ade690dcc50e501119814a4414027df3",
+   "updatedAt": 1796565398,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/space-grotesk-latin-500-normal-lFbtlQH6.woff2",
+   "size": 13312,
+   "type": "font/woff2",
+   "sha": "0x1b1a8131d9edf975d9decee81e2f2bf504812f7a4f498e5500f28a613e22e64c",
+   "updatedAt": 1796565408,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/space-grotesk-latin-700-normal-CwsQ-cCU.woff",
+   "size": 16416,
+   "type": "font/woff",
+   "sha": "0x145016049aa47932e2d116f70151edc5a53df894cb367514c52ea2d11289bee7",
+   "updatedAt": 1796565414,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "assets/space-grotesk-latin-700-normal-RjhwGPKo.woff2",
+   "size": 12840,
+   "type": "font/woff2",
+   "sha": "0x35f8aec56cfd5cbfdb03cc68733a54a0b05bb3617ffcd5fd332badc0b045ca55",
+   "updatedAt": 1796565419,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "OrderGuard",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0xade2f71a6e97dd3913d09195c4e4ffb77d981dd9ada8af6a307c87f3b4c734a0"
+  }
+ ]
+}

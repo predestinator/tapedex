@@ -1,0 +1,146 @@
+{
+ "name": "1413.2.265.tape",
+ "short": "1413.2.265",
+ "label": "#1413@2.265",
+ "cpu": 265,
+ "id": 1413,
+ "processor": "0x69f663931209096037474d7c20402232e5c762ca",
+ "container": "0x01edae1f6bdb93b1831defa4c979f2b96e04c76c",
+ "holder": "0xefb34b989daff0d94f0d493b5640f33965428fbf",
+ "active": true,
+ "paidVia": "name",
+ "fallback": "index.html",
+ "files": 10,
+ "bytes": 738414,
+ "lastUpdated": 1795708436,
+ "firstUploaded": 1795706502,
+ "hasIndex": true,
+ "title": "",
+ "description": "",
+ "lang": "",
+ "services": [],
+ "pure": true,
+ "external": [],
+ "verdict": "incomplete",
+ "fileCounts": {
+  "ok": 9,
+  "noHash": 0,
+  "incomplete": 1,
+  "mismatch": 0,
+  "unread": 0,
+  "tooLarge": 0
+ },
+ "manifest": "0x61516a6c1cb9935d4634ac0315ab0b1ffc407eb472920a9e698ea502e9320ae3",
+ "gateway": "https://1413-2-265.tapekit.org/",
+ "host": "1413-2-265",
+ "fileList": [
+  {
+   "path": "index.html",
+   "size": 26073,
+   "type": "text/html; charset=utf-8",
+   "sha": "0x595852e48c6d6421a485bcc04c022d0804a9ecfea9f4c4cf2859172e484e5a7f",
+   "updatedAt": 1795706502,
+   "chunks": 2,
+   "actualSha": "0x595852e48c6d6421a485bcc04c022d0804a9ecfea9f4c4cf2859172e484e5a7f",
+   "actualSize": 26073,
+   "status": "ok"
+  },
+  {
+   "path": "shop.json",
+   "size": 181,
+   "type": "application/json",
+   "sha": "0xf0d32780b8a91bf1334ff7f82cfa8e2ce12901b336decbaa2a5f60008b8feb95",
+   "updatedAt": 1795708436,
+   "chunks": 1,
+   "status": "ok"
+  },
+  {
+   "path": "img/67796d80-0.jpg",
+   "size": 108943,
+   "type": "image/jpeg",
+   "sha": "0x6d575f605c82ea3499e54d9de0317f4cc215debb1c6c7af2b153da35c5b8f6ed",
+   "updatedAt": 1795706779,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "path": "img/67796d80-1.jpg",
+   "size": 120988,
+   "type": "image/jpeg",
+   "sha": "0xc438608dcdc472b507292ecc96003a2bd9eb75b32094b03c58a7646b39c77e0b",
+   "updatedAt": 1795706812,
+   "chunks": 6,
+   "status": "ok"
+  },
+  {
+   "path": "img/67796d80-2.jpg",
+   "size": 24000,
+   "type": "image/jpeg",
+   "sha": "0x9037dbf91a75b758dd1fd4703245903cfa0791a071130fd2aae08277819aa975",
+   "updatedAt": 1795706817,
+   "chunks": 1,
+   "actualSha": "0x136fda60d0cf4273bbfe35a6b7af08bb5dc1ede02216b87d72f006ccce8fc930",
+   "actualSize": 24000,
+   "status": "incomplete"
+  },
+  {
+   "path": "img/d705504b-0.jpg",
+   "size": 108943,
+   "type": "image/jpeg",
+   "sha": "0x6d575f605c82ea3499e54d9de0317f4cc215debb1c6c7af2b153da35c5b8f6ed",
+   "updatedAt": 1795706864,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "path": "img/d705504b-1.jpg",
+   "size": 120988,
+   "type": "image/jpeg",
+   "sha": "0xc438608dcdc472b507292ecc96003a2bd9eb75b32094b03c58a7646b39c77e0b",
+   "updatedAt": 1795706905,
+   "chunks": 6,
+   "status": "ok"
+  },
+  {
+   "path": "img/d705504b-2.jpg",
+   "size": 120489,
+   "type": "image/jpeg",
+   "sha": "0x9037dbf91a75b758dd1fd4703245903cfa0791a071130fd2aae08277819aa975",
+   "updatedAt": 1795706945,
+   "chunks": 6,
+   "status": "ok"
+  },
+  {
+   "path": "img/d705504b-3.jpg",
+   "size": 106976,
+   "type": "image/jpeg",
+   "sha": "0x3eb712526e6f8626951cdca4411e04c8f228d1300995fd91a1ca5ba37b85bfa9",
+   "updatedAt": 1795706978,
+   "chunks": 5,
+   "status": "ok"
+  },
+  {
+   "path": "products.json",
+   "size": 833,
+   "type": "application/json",
+   "sha": "0xc1e1ce9859a657d9f36990f62a9b4d7fa86cbe1f998d9823139988f33f1da66f",
+   "updatedAt": 1795706984,
+   "chunks": 1,
+   "status": "ok"
+  }
+ ],
+ "cpuName": "TAPELIQUID",
+ "changes": 0,
+ "changedAt": null,
+ "block": 77847263,
+ "blockHash": "0x4157a7d1fc7a3829d39a154cb4e7136f13e67272f976bc2d6b26591388afbb8c",
+ "at": 1796616299,
+ "history": [
+  {
+   "kind": "first-seen",
+   "block": 77845672,
+   "at": 1796614708,
+   "manifest": "0x61516a6c1cb9935d4634ac0315ab0b1ffc407eb472920a9e698ea502e9320ae3"
+  }
+ ]
+}
